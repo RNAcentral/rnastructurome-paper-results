@@ -115,11 +115,11 @@ _READABLE = None
 
 
 def readable_bases(ds):
-    # bases a dataset's own profiles report (jackknife/readable_bases.tsv: AC for DMS without four-base mode, else ACGU)
+    # bases a dataset's own profiles report (structures/readable_bases.tsv: AC for DMS without four-base mode, else ACGU)
     global _READABLE
     if _READABLE is None:
         import os
-        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "jackknife", "readable_bases.tsv")
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "structures", "readable_bases.tsv")
         _READABLE = {l.split("\t")[0]: l.split("\t")[1].strip() for l in open(path) if not l.startswith("\t")}
     return set(_READABLE.get(ds if str(ds).startswith("rnastruct") else f"rnastruct{ds}") or "ACGU")
 

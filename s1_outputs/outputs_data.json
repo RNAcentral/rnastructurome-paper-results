@@ -1,0 +1,56 @@
+{
+ "stop_counts": {
+  "curated": 140,
+  "run": 80,
+  "stopped": 37,
+  "completed": 43,
+  "not_completed": [],
+  "transcripts_with_profile": 1190,
+  "transcripts_distinct_ids": 1110,
+  "species": 14,
+  "left_out": [
+   "00064",
+   "00090"
+  ],
+  "no biological replicates": 25,
+  "replicate correlation < 0.5": 11,
+  "read depth < 100x": 1
+ },
+ "igv": {
+  "file": "igv_7SL.png",
+  "rows": [
+   62,
+   478
+  ],
+  "cols": [
+   171,
+   1359
+  ]
+ },
+ "r2dt": {
+  "file": "r2dt_7SL.png",
+  "pixels": [
+   3904,
+   1265
+  ]
+ },
+ "viennarna": {
+  "file": "viennarna_7SL.png",
+  "pixels": [
+   1808,
+   1482
+  ]
+ },
+ "rdat": {
+  "lines": [
+   "NAME",
+   "SEQUENCE",
+   "STRUCTURE",
+   "ANNOTATION_DATA:1",
+   "REACTIVITY",
+   "REACTIVITY_ERROR",
+   "COMMENT"
+  ],
+  "values_shown": 90
+ }
+}

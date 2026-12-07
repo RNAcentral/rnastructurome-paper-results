@@ -5,13 +5,12 @@ from docx import Document
 from docx.shared import Cm, Pt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-FIG = os.path.join(HERE, "..", "figures")
-FIG2 = os.path.join(HERE, "..", "figures")
+TOP = os.path.join(HERE, "..")
 
 # each figure: title, images (path, width in cm), legend, methods, results; *x* italic, **x** bold
 FIGURES = [
     ("Supplementary Fig. S1 | The pipeline writes the outputs of a finished analysis for every transcript",
-     [(os.path.join(FIG, "outputs.png"), 16.5)],
+     [(os.path.join(TOP, "s1_outputs", "outputs.png"), 16.5)],
      ["Outputs as written by the pipeline for one RNA, human 7SL RNA (RN7SL1, URS000024083D_9606; 00063, DMS in vivo). "
       "**a**, IGV view in transcript coordinates of the reactivity and Shannon entropy tracks (BigWig) and the base pairs of the rf-fold structure (.bp), "
       "coloured by pair probability: grey 0–10%, yellow 10–40%, blue 40–70%, green 70–100%. "
@@ -28,7 +27,7 @@ FIGURES = [
       "The other 43 completed, giving reactivity profiles for 1,190 transcripts (1,110 distinct) in 14 species."]),
 
     ("Supplementary Fig. S2 | New NAI and DMS folding defaults",
-     [(os.path.join(FIG2, "fold_defaults.png"), 16.5)],
+     [(os.path.join(TOP, "s2_fold_defaults", "fold_defaults.png"), 16.5)],
      ["**a**, The slope and intercept the pipeline used before version 2.0.0, taken from the papers that fitted them, and the data they were fitted on. "
       "**b**, Agreement (mFMI) between each reference structure and the whole transcript refolded by the pipeline, at the published (open circles) and new (diamonds) slope and intercept. "
       "Left, NAI (2.2 / −0.8 to 2.2 / −0.6); right, DMS (4.6 / −2 to 3.0 / −0.6). "
@@ -59,7 +58,7 @@ FIGURES = [
       "These have been the pipeline's defaults since version 2.0.0. Other chemistries keep their defaults, as no setting gained for them."]),
 
     ("Supplementary Fig. S3 | The pipeline is as accurate as standalone RNA Framework and ShapeMapper 2 on the same reads",
-     [(os.path.join(FIG, "accuracy.png"), 16.5)],
+     [(os.path.join(TOP, "s3_accuracy", "accuracy.png"), 16.5)],
      ["**a**, ROC curves for *S. cerevisiae* 18S rRNA probed with DMS in vivo (00035), for the pipeline and the two standalone tools. "
       "**b**, AUROC of the pipeline against standalone RNA Framework (left) and against ShapeMapper 2 (right), computed for both tools over the positions both report (A and C for DMS). "
       "Each point is one structure under one condition, and marker shape gives the dataset. Dashed line, identity; Δ, pipeline minus the other tool."],
@@ -79,7 +78,7 @@ FIGURES = [
       "The largest differences fall on these small shared sets of positions (+0.20 on s2m, over 10 positions)."]),
 
     ("Supplementary Fig. S4 | The pipeline reproduces published reactivity profiles",
-     [(os.path.join(FIG2, "claim2_ab.png"), 17.0), (os.path.join(FIG2, "claim2_c.png"), 17.0)],
+     [(os.path.join(TOP, "s4_published", "agreement_ab.png"), 17.0), (os.path.join(TOP, "s4_published", "agreement_c.png"), 17.0)],
      ["**a**, Left, the 34 published datasets reprocessed, one row per study (20 studies), and how their profiles were produced. "
       "Dots show Spearman ρ between our and the published profile for each molecule or condition, and grey ticks show agreement between our own replicates. "
       "For 00040 there is one dot per RNA class and condition. "
