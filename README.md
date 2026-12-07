@@ -9,7 +9,7 @@ pip install -r requirements.txt
 ./run_all.sh
 ```
 
-This needs Python 3.12 and the Arial font. It rewrites every output listed below. The outputs are committed, and a clean run reproduces them exactly.
+This needs Python 3.12, git and the Arial font. `run_all.sh` first runs `fetch_data.sh`, which clones the reference structures and the dataset metadata into `data/` from their public repositories (see Data). It then rewrites every output listed below. The outputs are committed, and a clean run reproduces them exactly.
 
 ## Figures
 
@@ -43,8 +43,8 @@ Structure rules shared by S2–S4 are in `lib/common.py`:
 | Folder | Contents | Source |
 |---|---|---|
 | `data/release28/` | Pipeline outputs read by the scripts: rf-norm XML and WIG profiles, rf-eval metrics, run parameters, the last execution trace and MultiQC report of each dataset, and the 7SL RNA tracks and drawings | nf-core/rnastructurome release-28 run, 2026-12-04 |
-| `data/references/` | rf-eval reference structures and windows, and the reference sequences used | [RNAcentral/rnacentral-probing-references](https://github.com/RNAcentral/rnacentral-probing-references) `cbfd57e` |
-| `data/metadata/` | Dataset curation (all curated datasets, for the QC counts in S1) | [RNAcentral/rnacentral-probing-metadata](https://github.com/RNAcentral/rnacentral-probing-metadata) `ebb63cc` |
+| `data/references/` (fetched, not committed) | rf-eval reference structures and windows, and the reference sequences used | [RNAcentral/rnacentral-probing-references](https://github.com/RNAcentral/rnacentral-probing-references) at `cbfd57e` |
+| `data/metadata/` (fetched, not committed) | Dataset curation (all curated datasets, for the QC counts in S1) | [RNAcentral/rnacentral-probing-metadata](https://github.com/RNAcentral/rnacentral-probing-metadata) at `ebb63cc` |
 | `rnastruct*/published/`, `gse*/published/` | The authors' processed profiles, as downloaded from GEO or the article's supplement (accession in the file names and in each `compare.py`) | GEO, journal supplements, RASP (00009) |
 | `benchmark/results/` | Standalone RNA Framework (`rf-map -b2 -bs`, `rf-count -m`, `rf-norm -sm 3 -nm 3`, `-rb AC` for DMS) and ShapeMapper 2.3.2 (defaults, `--dms` for DMS) run on the pipeline's input reads for 00025, 00035 and 00140 | EBI cluster |
 | `jackknife/grids/` | rf-jackknife mFMI grids, one reference structure per run: RNA Framework 2.9.8, ViennaRNA 2.7.2, the pipeline's rf-fold settings, slope 0–5.2 and intercept −2.4 to +1.2 in steps of 0.2 | EBI cluster and local |

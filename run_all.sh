@@ -4,6 +4,9 @@ set -euo pipefail
 R=$(cd "$(dirname "$0")" && pwd)
 step() { echo "== $*" >&2; }
 
+step "reference structures and metadata from their repositories"
+"$R/fetch_data.sh"
+
 step "rf-eval metrics restricted to the current reference sets"
 (cd "$R/rfeval" && python3 make_rfeval.py > /dev/null)
 
