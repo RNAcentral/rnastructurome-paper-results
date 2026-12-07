@@ -1,0 +1,6 @@
+structure	coeff_unpaired	coeff_unpaired_baseline_mean	coeff_unpaired_baseline_sd	dsci	dsci_baseline_mean	dsci_baseline_sd	auroc	auroc_baseline_mean	auroc_baseline_sd	baseline_num
+NC_000913.3__16S_rRNA	0.8547	0.4069	0.0347	0.7942	0.4986	0.0285	0.7949	0.4991	0.0287	200
+NC_000913.3__23S_rRNA	0.8661	0.4270	0.0250	0.7925	0.4977	0.0199	0.7921	0.4981	0.0199	200
+NC_000913.3__5S_rRNA	0.7692	0.3882	0.1216	0.7078	0.4864	0.0925	0.7078	0.4877	0.0926	107
+URS000009EE82_511145__tRNA	0.2000	0.4492	0.1301	0.3232	0.5031	0.1173	0.3030	0.5059	0.1139	65
+URS000028467F_511145__tRNA	0.6000	nan	nan	0.5000	nan	nan	0.5500	nan	nan	76

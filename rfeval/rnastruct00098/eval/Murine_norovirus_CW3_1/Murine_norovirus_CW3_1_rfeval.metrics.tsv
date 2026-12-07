@@ -1,0 +1,2 @@
+structure	coeff_unpaired	coeff_unpaired_baseline_mean	coeff_unpaired_baseline_sd	dsci	dsci_baseline_mean	dsci_baseline_sd	auroc	auroc_baseline_mean	auroc_baseline_sd	baseline_num
+MNV_CW3_MNV_3UTR_ncbi	0.7647	0.3299	0.0641	0.8042	0.4836	0.0561	0.8112	0.4967	0.0553	200

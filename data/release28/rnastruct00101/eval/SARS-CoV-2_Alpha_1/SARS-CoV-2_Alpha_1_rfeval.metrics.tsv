@@ -1,0 +1,6 @@
+structure	coeff_unpaired	coeff_unpaired_baseline_mean	coeff_unpaired_baseline_sd	dsci	dsci_baseline_mean	dsci_baseline_sd	auroc	auroc_baseline_mean	auroc_baseline_sd	baseline_num
+Alpha_3UTR_ncbi	0.8182	0.6336	0.0683	0.6364	0.4513	0.0584	0.6961	0.4975	0.0629	200
+Alpha_5UTR_ncbi	0.8444	0.7084	0.0904	0.4962	0.3683	0.0502	0.6746	0.4975	0.0645	200
+Alpha_FSE_ncbi	0.4545	0.3841	0.1380	0.5742	0.4281	0.1251	0.6167	0.4988	0.1244	69
+Alpha_pk3_ncbi	0.8182	0.4688	0.1520	0.6939	0.4402	0.1543	0.7576	0.4745	0.1567	51
+Alpha_s2m_ncbi	0.6250	0.4669	0.1317	0.4345	0.4028	0.1084	0.5060	0.4972	0.1290	34

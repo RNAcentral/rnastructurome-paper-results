@@ -1,0 +1,1611 @@
+{
+ "agreement": [
+  {
+   "dataset": "00025",
+   "unit": "genome",
+   "rho": 0.9434862249318373,
+   "rep_ours": 0.9727477314217531
+  },
+  {
+   "dataset": "00028",
+   "unit": "genome",
+   "rho": 0.9670275592987643,
+   "rep_ours": 0.9973943467850943
+  },
+  {
+   "dataset": "00030",
+   "unit": "genome",
+   "rho": 0.8648191030044375,
+   "rep_ours": 0.9824764229618395
+  },
+  {
+   "dataset": "00046",
+   "unit": "genome",
+   "rho": 0.9052000512169998,
+   "rep_ours": 0.9643840877528864
+  },
+  {
+   "dataset": "00047",
+   "unit": "genome",
+   "rho": 0.8998160500581464,
+   "rep_ours": 0.9707693274842395
+  },
+  {
+   "dataset": "00048",
+   "unit": "genome",
+   "rho": 0.909717463840343,
+   "rep_ours": 0.9817661513326827
+  },
+  {
+   "dataset": "00049",
+   "unit": "genome",
+   "rho": 0.9091667084555076,
+   "rep_ours": 0.9716589777249687
+  },
+  {
+   "dataset": "00051",
+   "unit": "genome",
+   "rho": 0.8772594287430702,
+   "rep_ours": 0.8471886972574535
+  },
+  {
+   "dataset": "00052",
+   "unit": "genome",
+   "rho": 0.8564828070123269,
+   "rep_ours": 0.7740406563227934
+  },
+  {
+   "dataset": "00053",
+   "unit": "genome",
+   "rho": 0.8900718824396144,
+   "rep_ours": 0.8810811814351299
+  },
+  {
+   "dataset": "00072",
+   "unit": "genome",
+   "rho": 0.779274644408501,
+   "rep_ours": 0.8859533256823268
+  },
+  {
+   "dataset": "00101",
+   "unit": "genome",
+   "rho": 0.6452402749876875,
+   "rep_ours": 0.5766494043649246
+  },
+  {
+   "dataset": "00102",
+   "unit": "genome",
+   "rho": 0.669562937335702,
+   "rep_ours": 0.5694809020737749
+  },
+  {
+   "dataset": "00103",
+   "unit": "genome",
+   "rho": 0.6139698024404483,
+   "rep_ours": 0.5807394226091903
+  },
+  {
+   "dataset": "00104",
+   "unit": "genome",
+   "rho": 0.5937119451122481,
+   "rep_ours": 0.6037138179497354
+  },
+  {
+   "dataset": "00074",
+   "unit": "genome",
+   "rho": 0.8642274112424437,
+   "rep_ours": 0.9933169925424267
+  },
+  {
+   "dataset": "00119",
+   "unit": "genome",
+   "rho": 0.9432453461114927,
+   "rep_ours": 0.9796651617561358
+  },
+  {
+   "dataset": "00075",
+   "unit": "genome",
+   "rho": 0.8771810800024125,
+   "rep_ours": 0.9593499647562735
+  },
+  {
+   "dataset": "00105",
+   "unit": "genome",
+   "rho": 0.8718135770311797,
+   "rep_ours": 0.8226144210231136
+  },
+  {
+   "dataset": "00106",
+   "unit": "genome",
+   "rho": 0.8736825034328125,
+   "rep_ours": 0.9512342178250206
+  },
+  {
+   "dataset": "00097",
+   "unit": "genome",
+   "rho": 0.9309121424557605,
+   "rep_ours": 0.8530528320275313
+  },
+  {
+   "dataset": "00098",
+   "unit": "genome",
+   "rho": 0.9828593182262452,
+   "rep_ours": 0.9292618893565563
+  },
+  {
+   "dataset": "00014",
+   "unit": "in_vivo",
+   "rho": 0.6207157001153812,
+   "rep_ours": 0.7716050235241079
+  },
+  {
+   "dataset": "00014",
+   "unit": "in_vitro",
+   "rho": 0.8938932485989177,
+   "rep_ours": 0.9849299117207139
+  },
+  {
+   "dataset": "00009",
+   "unit": "in_vivo",
+   "rho": 0.7228228292948253,
+   "rep_ours": 0.8353923217706366
+  },
+  {
+   "dataset": "00009",
+   "unit": "in_vitro",
+   "rho": 0.7782225020995788,
+   "rep_ours": 0.8443202057921237
+  },
+  {
+   "dataset": "00136",
+   "unit": "C636",
+   "rho": 0.7863620056105851,
+   "rep_ours": 0.8575613219090208
+  },
+  {
+   "dataset": "00136",
+   "unit": "Vero",
+   "rho": 0.8086594310515344,
+   "rep_ours": 0.8618771598577141
+  },
+  {
+   "dataset": "00140",
+   "unit": "Escherichia_coli_K-12_invitro",
+   "rho": 0.9671870142634245,
+   "rep_ours": 0.9991821692009126
+  },
+  {
+   "dataset": "00140",
+   "unit": "Escherichia_coli_K-12",
+   "rho": 0.9145618273420545,
+   "rep_ours": 0.9953596531551923
+  },
+  {
+   "dataset": "00140",
+   "unit": "Escherichia_coli_K-12_Rif",
+   "rho": 0.9150027788960639,
+   "rep_ours": 0.9972741575510871
+  },
+  {
+   "dataset": "00140",
+   "unit": "Escherichia_coli_K-12_Rif_Spc",
+   "rho": 0.9146820170512713,
+   "rep_ours": 0.9977116058771178
+  },
+  {
+   "dataset": "00035",
+   "unit": "18S",
+   "rho": 0.7175914184991432,
+   "rep_ours": 0.9439991481852593
+  },
+  {
+   "dataset": "00035",
+   "unit": "25S",
+   "rho": 0.6653345242152764,
+   "rep_ours": 0.9002590051285193
+  },
+  {
+   "dataset": "00035",
+   "unit": "5.8S",
+   "rho": 0.7819894894445347,
+   "rep_ours": 0.8421313163694253
+  },
+  {
+   "dataset": "00100",
+   "unit": "18S WT",
+   "rho": 0.9411787691356053,
+   "rep_ours": 0.9787096712520037
+  },
+  {
+   "dataset": "00100",
+   "unit": "5.8S WT",
+   "rho": 0.777768285146471,
+   "rep_ours": 0.9529191060842216
+  },
+  {
+   "dataset": "00100",
+   "unit": "25S WT",
+   "rho": 0.9491058363494626,
+   "rep_ours": 0.9795981045041823
+  },
+  {
+   "dataset": "00100",
+   "unit": "18S dbp7KO",
+   "rho": 0.9460714855821664,
+   "rep_ours": 0.9840351955258299
+  },
+  {
+   "dataset": "00100",
+   "unit": "5.8S dbp7KO",
+   "rho": 0.8388971056235045,
+   "rep_ours": 0.9782358525679969
+  },
+  {
+   "dataset": "00100",
+   "unit": "25S dbp7KO",
+   "rho": 0.95410929122635,
+   "rep_ours": 0.9812277518351267
+  },
+  {
+   "dataset": "00071",
+   "unit": "16S",
+   "rho": 0.75865577639068,
+   "rep_ours": 0.7033302579550744
+  },
+  {
+   "dataset": "00071",
+   "unit": "23S",
+   "rho": 0.7702530114589143,
+   "rep_ours": 0.7100897846697073
+  },
+  {
+   "dataset": "00071",
+   "unit": "5S",
+   "rho": 0.651518726851762,
+   "rep_ours": 0.3875242363799379
+  },
+  {
+   "dataset": "00085",
+   "unit": "16S",
+   "rho": 0.9746664584909307,
+   "rep_ours": 0.9464706368888867
+  },
+  {
+   "dataset": "00085",
+   "unit": "23S",
+   "rho": 0.9695257384563465,
+   "rep_ours": 0.9313875080811691
+  },
+  {
+   "dataset": "00085",
+   "unit": "5S",
+   "rho": 0.8883207394044375,
+   "rep_ours": 0.7293367801134233
+  },
+  {
+   "dataset": "00099",
+   "unit": "16S in cell",
+   "rho": 0.7491555600380689,
+   "rep_ours": 0.657171156291448
+  },
+  {
+   "dataset": "00099",
+   "unit": "23S in cell",
+   "rho": 0.7258486306499999,
+   "rep_ours": 0.6392951711809871
+  },
+  {
+   "dataset": "00099",
+   "unit": "16S cell-free",
+   "rho": 0.8610427254685801,
+   "rep_ours": 0.9479344490631202
+  },
+  {
+   "dataset": "00099",
+   "unit": "23S cell-free",
+   "rho": 0.8766325915046826,
+   "rep_ours": 0.947387423003008
+  },
+  {
+   "dataset": "00139",
+   "unit": "16S mature",
+   "rho": 0.8000851029932777,
+   "rep_ours": null
+  },
+  {
+   "dataset": "00139",
+   "unit": "23S mature",
+   "rho": 0.7548571207007044,
+   "rep_ours": null
+  },
+  {
+   "dataset": "00139",
+   "unit": "16S nascent 4sU 10 min",
+   "rho": 0.5843166190169896,
+   "rep_ours": 0.7166371449606951
+  },
+  {
+   "dataset": "00139",
+   "unit": "23S nascent 4sU 10 min",
+   "rho": 0.5905327076325921,
+   "rep_ours": 0.6838212906688836
+  },
+  {
+   "dataset": "00139",
+   "unit": "16S nascent Rif 30 s",
+   "rho": 0.8258947886953347,
+   "rep_ours": null
+  },
+  {
+   "dataset": "00139",
+   "unit": "23S nascent Rif 30 s",
+   "rho": 0.8290315626447035,
+   "rep_ours": null
+  },
+  {
+   "dataset": "00139",
+   "unit": "16S nascent Rif 1 min",
+   "rho": 0.7857528614068133,
+   "rep_ours": null
+  },
+  {
+   "dataset": "00139",
+   "unit": "23S nascent Rif 1 min",
+   "rho": 0.8138706912383457,
+   "rep_ours": null
+  },
+  {
+   "dataset": "00139",
+   "unit": "16S nascent Rif 1.5 min",
+   "rho": 0.8974913503472151,
+   "rep_ours": 0.8438840040628036
+  },
+  {
+   "dataset": "00139",
+   "unit": "23S nascent Rif 1.5 min",
+   "rho": 0.8892432482830805,
+   "rep_ours": 0.8178074756318818
+  },
+  {
+   "dataset": "00139",
+   "unit": "16S nascent Rif 2.5 min",
+   "rho": 0.8256838254379332,
+   "rep_ours": null
+  },
+  {
+   "dataset": "00139",
+   "unit": "23S nascent Rif 2.5 min",
+   "rho": 0.8310769330073733,
+   "rep_ours": null
+  },
+  {
+   "dataset": "00063",
+   "unit": "18S",
+   "rho": 0.8764687273773105,
+   "rep_ours": 0.9688604746507693
+  },
+  {
+   "dataset": "00063",
+   "unit": "28S",
+   "rho": 0.9584559750187042,
+   "rep_ours": 0.9507108960372334
+  },
+  {
+   "dataset": "00040",
+   "unit": "Y in_vivo",
+   "rho": 0.7543174982367118,
+   "rep_ours": 0.9391148129786991
+  },
+  {
+   "dataset": "00040",
+   "unit": "miRNA in_vivo",
+   "rho": 0.22936585546278224,
+   "rep_ours": 0.7223151185146152
+  },
+  {
+   "dataset": "00040",
+   "unit": "rRNA in_vivo",
+   "rho": 0.7929903585168421,
+   "rep_ours": 0.9306106564407624
+  },
+  {
+   "dataset": "00040",
+   "unit": "snRNA in_vivo",
+   "rho": 0.6887904643793796,
+   "rep_ours": 0.7455788863726079
+  },
+  {
+   "dataset": "00040",
+   "unit": "snoRNA in_vivo",
+   "rho": 0.7759591742314406,
+   "rep_ours": 0.9552189091780806
+  },
+  {
+   "dataset": "00040",
+   "unit": "tRNA in_vivo",
+   "rho": 0.4180954357192122,
+   "rep_ours": 0.7803446101679724
+  },
+  {
+   "dataset": "00040",
+   "unit": "Y in_vitro",
+   "rho": 0.5939169602927837,
+   "rep_ours": 0.761103842378966
+  },
+  {
+   "dataset": "00040",
+   "unit": "miRNA in_vitro",
+   "rho": -0.06989909403863408,
+   "rep_ours": 0.5711498795903966
+  },
+  {
+   "dataset": "00040",
+   "unit": "rRNA in_vitro",
+   "rho": 0.7665538753742525,
+   "rep_ours": 0.9196353685889114
+  },
+  {
+   "dataset": "00040",
+   "unit": "snRNA in_vitro",
+   "rho": 0.7467586663582323,
+   "rep_ours": 0.8040075956725281
+  },
+  {
+   "dataset": "00040",
+   "unit": "snoRNA in_vitro",
+   "rho": 0.7702797202797202,
+   "rep_ours": 0.9822400221752277
+  },
+  {
+   "dataset": "00040",
+   "unit": "tRNA in_vitro",
+   "rho": 0.5923490734237269,
+   "rep_ours": 0.7123861863637411
+  }
+ ],
+ "structures": [
+  {
+   "dataset": "00025",
+   "molecule": "genome",
+   "rho": 0.9434862249318373,
+   "rep_ours": 0.9727477314217531,
+   "rep_pub": 0.9816525901359784,
+   "auroc_ours": null,
+   "auroc_pub": null
+  },
+  {
+   "dataset": "00025",
+   "molecule": "FSE",
+   "rho": null,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.5339285714285714,
+   "auroc_pub": 0.5264285714285715
+  },
+  {
+   "dataset": "00025",
+   "molecule": "3UTR",
+   "rho": null,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7210557299843015,
+   "auroc_pub": 0.7433185289075892
+  },
+  {
+   "dataset": "00025",
+   "molecule": "pk3",
+   "rho": null,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6844444444444444,
+   "auroc_pub": 0.6816666666666666
+  },
+  {
+   "dataset": "00025",
+   "molecule": "s2m",
+   "rho": null,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8026315789473685,
+   "auroc_pub": 0.7478070175438597
+  },
+  {
+   "dataset": "00140",
+   "molecule": "16S extracted",
+   "rho": 0.9671870142634245,
+   "rep_ours": 0.9991821692009126,
+   "rep_pub": 0.9988304579913074,
+   "auroc_ours": 0.88853087927162,
+   "auroc_pub": 0.8936744186046511
+  },
+  {
+   "dataset": "00140",
+   "molecule": "16S in cell",
+   "rho": 0.9145618273420545,
+   "rep_ours": 0.9953596531551923,
+   "rep_pub": 0.9937114242496662,
+   "auroc_ours": 0.7572317942688314,
+   "auroc_pub": 0.7801925679832656
+  },
+  {
+   "dataset": "00140",
+   "molecule": "16S in cell, Rif",
+   "rho": 0.9150027788960639,
+   "rep_ours": 0.9972741575510871,
+   "rep_pub": 0.9944253351353438,
+   "auroc_ours": 0.7541529115603189,
+   "auroc_pub": 0.7737633813215209
+  },
+  {
+   "dataset": "00140",
+   "molecule": "16S in cell, Rif+Spc",
+   "rho": 0.9146820170512713,
+   "rep_ours": 0.9977116058771178,
+   "rep_pub": 0.9969248681567671,
+   "auroc_ours": 0.7611209092690574,
+   "auroc_pub": 0.7817383413313646
+  },
+  {
+   "dataset": "00035",
+   "molecule": "18S",
+   "rho": 0.7175914184991432,
+   "rep_ours": 0.9439991481852593,
+   "rep_pub": 0.8806580866287017,
+   "auroc_ours": 0.7816610812293527,
+   "auroc_pub": 0.6950224136927287
+  },
+  {
+   "dataset": "00035",
+   "molecule": "25S",
+   "rho": 0.6653345242152764,
+   "rep_ours": 0.9002590051285193,
+   "rep_pub": 0.8529816185227419,
+   "auroc_ours": 0.7592342833720093,
+   "auroc_pub": 0.6558544355765756
+  },
+  {
+   "dataset": "00035",
+   "molecule": "5.8S",
+   "rho": 0.7819894894445347,
+   "rep_ours": 0.8421313163694253,
+   "rep_pub": 0.8533971291866028,
+   "auroc_ours": 0.5918570009930486,
+   "auroc_pub": 0.5447830101569714
+  },
+  {
+   "dataset": "00009",
+   "molecule": "SLA, in vivo",
+   "rho": 0.8393547035277188,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.711996336996337,
+   "auroc_pub": 0.6987577639751553
+  },
+  {
+   "dataset": "00009",
+   "molecule": "DB, in vivo",
+   "rho": 0.811588564735607,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.847953216374269,
+   "auroc_pub": 0.893640350877193
+  },
+  {
+   "dataset": "00009",
+   "molecule": "3SL, in vivo",
+   "rho": 0.7443578969825545,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6415133779264214,
+   "auroc_pub": 0.6829059829059829
+  },
+  {
+   "dataset": "00009",
+   "molecule": "SLA, in vitro",
+   "rho": 0.8839510772527037,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7252747252747253,
+   "auroc_pub": 0.6656314699792961
+  },
+  {
+   "dataset": "00009",
+   "molecule": "DB, in vitro",
+   "rho": 0.7668267481260842,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7478070175438597,
+   "auroc_pub": 0.8651315789473685
+  },
+  {
+   "dataset": "00009",
+   "molecule": "3SL, in vitro",
+   "rho": 0.7443889383438514,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6358695652173914,
+   "auroc_pub": 0.7042735042735043
+  },
+  {
+   "dataset": "00063",
+   "molecule": "18S",
+   "rho": 0.8764687273773105,
+   "rep_ours": 0.9688604746507693,
+   "rep_pub": 0.9948818022608131,
+   "auroc_ours": 0.7753643822393822,
+   "auroc_pub": 0.8013030888030888
+  },
+  {
+   "dataset": "00063",
+   "molecule": "28S",
+   "rho": 0.9584559750187042,
+   "rep_ours": 0.9507108960372334,
+   "rep_pub": 0.9649245889286661,
+   "auroc_ours": 0.7314926388819731,
+   "auroc_pub": 0.706037237765734
+  },
+  {
+   "dataset": "00040",
+   "molecule": "5.8S rRNA, in vitro",
+   "rho": 0.8329883928365908,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6221238938053097,
+   "auroc_pub": 0.6795045045045045
+  },
+  {
+   "dataset": "00040",
+   "molecule": "5S rRNA, in vitro",
+   "rho": 0.7344594874520374,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7051020408163265,
+   "auroc_pub": 0.699160447761194
+  },
+  {
+   "dataset": "00040",
+   "molecule": "Y RNA, in vitro",
+   "rho": 0.7701835337216406,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7427536231884058,
+   "auroc_pub": 0.634954193093728
+  },
+  {
+   "dataset": "00040",
+   "molecule": "tRNA, in vitro",
+   "rho": 0.8503131707277277,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7513736263736264,
+   "auroc_pub": 0.7554945054945055
+  },
+  {
+   "dataset": "00040",
+   "molecule": "5.8S rRNA, in vivo",
+   "rho": 0.7535029320509857,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.5289823008849558,
+   "auroc_pub": 0.6221846846846847
+  },
+  {
+   "dataset": "00040",
+   "molecule": "5S rRNA, in vivo",
+   "rho": 0.7701790388165495,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7708454810495626,
+   "auroc_pub": 0.8283582089552238
+  },
+  {
+   "dataset": "00040",
+   "molecule": "tRNA, in vivo",
+   "rho": 0.8708635860180597,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7902930402930403,
+   "auroc_pub": 0.815018315018315
+  },
+  {
+   "dataset": "00028",
+   "molecule": "FSE",
+   "rho": 0.9252199413489736,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6041666666666666,
+   "auroc_pub": 0.671875
+  },
+  {
+   "dataset": "00028",
+   "molecule": "3UTR",
+   "rho": 0.9735193114072194,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8020508826583593,
+   "auroc_pub": 0.8000389408099688
+  },
+  {
+   "dataset": "00028",
+   "molecule": "pk3",
+   "rho": 0.9902113459399332,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6,
+   "auroc_pub": 0.6088888888888889
+  },
+  {
+   "dataset": "00028",
+   "molecule": "s2m",
+   "rho": 0.9954827780914738,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8016528925619835,
+   "auroc_pub": 0.8099173553719008
+  },
+  {
+   "dataset": "00030",
+   "molecule": "FSE",
+   "rho": 0.9810283241642316,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6145833333333334,
+   "auroc_pub": 0.6197916666666666
+  },
+  {
+   "dataset": "00030",
+   "molecule": "3UTR",
+   "rho": 0.9771130646936722,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7912772585669782,
+   "auroc_pub": 0.8045820353063343
+  },
+  {
+   "dataset": "00030",
+   "molecule": "pk3",
+   "rho": 0.9875417130144604,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6355555555555555,
+   "auroc_pub": 0.6133333333333333
+  },
+  {
+   "dataset": "00030",
+   "molecule": "s2m",
+   "rho": 0.9841897233201583,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7768595041322314,
+   "auroc_pub": 0.7768595041322314
+  },
+  {
+   "dataset": "00046",
+   "molecule": "cHP",
+   "rho": 0.700041530305992,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8666666666666667,
+   "auroc_pub": 0.8866995073891626
+  },
+  {
+   "dataset": "00046",
+   "molecule": "DB1",
+   "rho": 0.8185404078483466,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8498452012383901,
+   "auroc_pub": 0.8869969040247678
+  },
+  {
+   "dataset": "00046",
+   "molecule": "DB2",
+   "rho": 0.7721707258604003,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8215944272445821,
+   "auroc_pub": 0.7755417956656346
+  },
+  {
+   "dataset": "00046",
+   "molecule": "3SL",
+   "rho": 0.556513481089446,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7577220077220077,
+   "auroc_pub": 0.6682900432900433
+  },
+  {
+   "dataset": "00047",
+   "molecule": "5UTR",
+   "rho": 0.7858541264166627,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6986344871387742,
+   "auroc_pub": 0.6964179104477612
+  },
+  {
+   "dataset": "00047",
+   "molecule": "cHP",
+   "rho": 0.8539816772374911,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7632183908045977,
+   "auroc_pub": 0.8022988505747126
+  },
+  {
+   "dataset": "00047",
+   "molecule": "DB1",
+   "rho": 0.8347113123967186,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8187599364069952,
+   "auroc_pub": 0.8390092879256966
+  },
+  {
+   "dataset": "00047",
+   "molecule": "DB2",
+   "rho": 0.820520781833477,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8883572567783095,
+   "auroc_pub": 0.8465818759936407
+  },
+  {
+   "dataset": "00047",
+   "molecule": "3SL",
+   "rho": 0.5525864521796149,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8095238095238095,
+   "auroc_pub": 0.6747167561121049
+  },
+  {
+   "dataset": "00048",
+   "molecule": "cHP",
+   "rho": 0.8141901911594376,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8146551724137931,
+   "auroc_pub": 0.8254310344827587
+  },
+  {
+   "dataset": "00048",
+   "molecule": "DB1",
+   "rho": 0.9032807840087372,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8498452012383901,
+   "auroc_pub": 0.836687306501548
+  },
+  {
+   "dataset": "00048",
+   "molecule": "DB2",
+   "rho": 0.877136687878048,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8360902255639098,
+   "auroc_pub": 0.8082706766917294
+  },
+  {
+   "dataset": "00048",
+   "molecule": "3SL",
+   "rho": 0.5654527578537561,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7449612403100775,
+   "auroc_pub": 0.6955102040816327
+  },
+  {
+   "dataset": "00049",
+   "molecule": "5UTR",
+   "rho": 0.7921900292839161,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6586976320582878,
+   "auroc_pub": 0.6979949874686717
+  },
+  {
+   "dataset": "00049",
+   "molecule": "cHP",
+   "rho": 0.8837877897461325,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.9461538461538461,
+   "auroc_pub": 0.9794871794871794
+  },
+  {
+   "dataset": "00049",
+   "molecule": "DB1",
+   "rho": 0.7887801786301362,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8436532507739938,
+   "auroc_pub": 0.8312693498452013
+  },
+  {
+   "dataset": "00049",
+   "molecule": "DB2",
+   "rho": 0.7814552862670163,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8397683397683398,
+   "auroc_pub": 0.833976833976834
+  },
+  {
+   "dataset": "00049",
+   "molecule": "3SL",
+   "rho": 0.7475434447099604,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7650462962962963,
+   "auroc_pub": 0.7270531400966184
+  },
+  {
+   "dataset": "00051",
+   "molecule": "DB",
+   "rho": 0.837614069326673,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8249269005847953,
+   "auroc_pub": 0.7945906432748538
+  },
+  {
+   "dataset": "00051",
+   "molecule": "3SL",
+   "rho": 0.4939192294675511,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6372727272727273,
+   "auroc_pub": 0.5772357723577236
+  },
+  {
+   "dataset": "00053",
+   "molecule": "DB",
+   "rho": 0.8596596791113875,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8652402402402403,
+   "auroc_pub": 0.8521021021021021
+  },
+  {
+   "dataset": "00053",
+   "molecule": "3SL",
+   "rho": 0.45890786478385326,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7244152046783626,
+   "auroc_pub": 0.51875
+  },
+  {
+   "dataset": "00072",
+   "molecule": "5UTR",
+   "rho": 0.7827924752412817,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6762880684188569,
+   "auroc_pub": 0.73004773004773
+  },
+  {
+   "dataset": "00072",
+   "molecule": "FSE",
+   "rho": 0.8763983705101197,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6428571428571429,
+   "auroc_pub": 0.5743440233236151
+  },
+  {
+   "dataset": "00072",
+   "molecule": "3UTR",
+   "rho": 0.81240328806889,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6587606837606838,
+   "auroc_pub": 0.6479579486115434
+  },
+  {
+   "dataset": "00072",
+   "molecule": "pk3",
+   "rho": 0.9200381877389863,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7444444444444445,
+   "auroc_pub": 0.7011111111111111
+  },
+  {
+   "dataset": "00072",
+   "molecule": "s2m",
+   "rho": 0.6324675874141831,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6853070175438597,
+   "auroc_pub": 0.7525252525252525
+  },
+  {
+   "dataset": "00074",
+   "molecule": "AJ1102 aCoV-5UTR",
+   "rho": 0.8800370148318245,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6921322218074738,
+   "auroc_pub": 0.7087858535226956
+  },
+  {
+   "dataset": "00074",
+   "molecule": "AJ1102 aCoV-3UTR",
+   "rho": 0.8302855803133505,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6141034910142532,
+   "auroc_pub": 0.598498757965223
+  },
+  {
+   "dataset": "00101",
+   "molecule": "5UTR",
+   "rho": 0.6514891013305348,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.661689082278481,
+   "auroc_pub": 0.6474618295706642
+  },
+  {
+   "dataset": "00101",
+   "molecule": "FSE",
+   "rho": 0.8162943345953141,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.5992857142857143,
+   "auroc_pub": 0.5699708454810496
+  },
+  {
+   "dataset": "00101",
+   "molecule": "3UTR",
+   "rho": 0.7308664733258723,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6344732297063903,
+   "auroc_pub": 0.5713976008093655
+  },
+  {
+   "dataset": "00101",
+   "molecule": "pk3",
+   "rho": 0.892310860877343,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7114942528735633,
+   "auroc_pub": 0.7367816091954023
+  },
+  {
+   "dataset": "00101",
+   "molecule": "s2m",
+   "rho": 0.4626510799581558,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6074561403508771,
+   "auroc_pub": 0.732620320855615
+  },
+  {
+   "dataset": "00102",
+   "molecule": "5UTR",
+   "rho": 0.6974987937261707,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6183419243986255,
+   "auroc_pub": 0.6954915003695491
+  },
+  {
+   "dataset": "00102",
+   "molecule": "FSE",
+   "rho": 0.8466109431067708,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.5735714285714286,
+   "auroc_pub": 0.5087463556851312
+  },
+  {
+   "dataset": "00102",
+   "molecule": "pk3",
+   "rho": 0.8948217012591758,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.71,
+   "auroc_pub": 0.7366666666666667
+  },
+  {
+   "dataset": "00102",
+   "molecule": "s2m",
+   "rho": 0.6449639688063359,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7083333333333334,
+   "auroc_pub": 0.7702020202020202
+  },
+  {
+   "dataset": "00103",
+   "molecule": "FSE",
+   "rho": 0.8097204881305797,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.5892857142857143,
+   "auroc_pub": 0.5670553935860059
+  },
+  {
+   "dataset": "00103",
+   "molecule": "3UTR",
+   "rho": 0.6698151123361594,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6537188701320408,
+   "auroc_pub": 0.6213194444444444
+  },
+  {
+   "dataset": "00103",
+   "molecule": "pk3",
+   "rho": 0.8476689041027471,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7433333333333333,
+   "auroc_pub": 0.7733333333333333
+  },
+  {
+   "dataset": "00104",
+   "molecule": "5UTR",
+   "rho": 0.6667191058820515,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6806340965977565,
+   "auroc_pub": 0.696252319109462
+  },
+  {
+   "dataset": "00104",
+   "molecule": "FSE",
+   "rho": 0.874163757613384,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6175,
+   "auroc_pub": 0.5983965014577259
+  },
+  {
+   "dataset": "00104",
+   "molecule": "3UTR",
+   "rho": 0.7668282926011473,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6877262443438914,
+   "auroc_pub": 0.6611382113821138
+  },
+  {
+   "dataset": "00104",
+   "molecule": "pk3",
+   "rho": 0.8909955255373717,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7238888888888889,
+   "auroc_pub": 0.7155555555555555
+  },
+  {
+   "dataset": "00119",
+   "molecule": "NL43 HIV FE",
+   "rho": 0.9726066470869891,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8392857142857143,
+   "auroc_pub": 0.8571428571428571
+  },
+  {
+   "dataset": "00097",
+   "molecule": "CW3 MNV 3UTR",
+   "rho": 0.9076299088596491,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6785071942446043,
+   "auroc_pub": 0.7140252933804261
+  },
+  {
+   "dataset": "00098",
+   "molecule": "CW3 MNV 3UTR",
+   "rho": 0.9478751585708448,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8393784972022382,
+   "auroc_pub": 0.8406061296570582
+  },
+  {
+   "dataset": "00071",
+   "molecule": "16S rRNA",
+   "rho": 0.75865577639068,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.5967528889321081,
+   "auroc_pub": 0.6577002302193142
+  },
+  {
+   "dataset": "00071",
+   "molecule": "23S rRNA",
+   "rho": 0.7702530114589143,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6204813320677108,
+   "auroc_pub": 0.6560047856351843
+  },
+  {
+   "dataset": "00071",
+   "molecule": "5S rRNA",
+   "rho": 0.651518726851762,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.50537109375,
+   "auroc_pub": 0.5378787878787878
+  },
+  {
+   "dataset": "00085",
+   "molecule": "16S rRNA",
+   "rho": 0.9746664584909307,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8400730942234849,
+   "auroc_pub": 0.8217694025050138
+  },
+  {
+   "dataset": "00085",
+   "molecule": "23S rRNA",
+   "rho": 0.9695257384563465,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.867997487980398,
+   "auroc_pub": 0.859777500640078
+  },
+  {
+   "dataset": "00085",
+   "molecule": "5S rRNA",
+   "rho": 0.8883207394044375,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8463010204081632,
+   "auroc_pub": 0.904320987654321
+  },
+  {
+   "dataset": "00099",
+   "molecule": "in cell 16S rRNA",
+   "rho": 0.7491555600380689,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6014360425240055,
+   "auroc_pub": 0.7144959376554468
+  },
+  {
+   "dataset": "00099",
+   "molecule": "in cell 23S rRNA",
+   "rho": 0.7258486306499999,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.584421109920868,
+   "auroc_pub": 0.7519743589743589
+  },
+  {
+   "dataset": "00099",
+   "molecule": "cell-free 16S rRNA",
+   "rho": 0.8610427254685801,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8732363315696648,
+   "auroc_pub": 0.9156957170253569
+  },
+  {
+   "dataset": "00099",
+   "molecule": "cell-free 23S rRNA",
+   "rho": 0.8766325915046826,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8520990266610241,
+   "auroc_pub": 0.9058551864418668
+  },
+  {
+   "dataset": "00139",
+   "molecule": "mature 16S rRNA",
+   "rho": 0.8033019826297273,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8094794094794094,
+   "auroc_pub": 0.6978708262530319
+  },
+  {
+   "dataset": "00139",
+   "molecule": "mature 23S rRNA",
+   "rho": 0.7549711554711902,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8093737333631122,
+   "auroc_pub": 0.6975379411561432
+  },
+  {
+   "dataset": "00139",
+   "molecule": "nascent 4sU 10 min 16S rRNA",
+   "rho": 0.5891672270025962,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.766028363415744,
+   "auroc_pub": 0.6547281890404194
+  },
+  {
+   "dataset": "00139",
+   "molecule": "nascent 4sU 10 min 23S rRNA",
+   "rho": 0.5905327076325921,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7573908471430576,
+   "auroc_pub": 0.6305244884601156
+  },
+  {
+   "dataset": "00139",
+   "molecule": "nascent Rif 30 s 16S rRNA",
+   "rho": 0.8252741614975944,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7948525957246887,
+   "auroc_pub": 0.7392996674073752
+  },
+  {
+   "dataset": "00139",
+   "molecule": "nascent Rif 30 s 23S rRNA",
+   "rho": 0.8321651660830179,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7747568057175472,
+   "auroc_pub": 0.71817435246958
+  },
+  {
+   "dataset": "00139",
+   "molecule": "nascent Rif 1 min 16S rRNA",
+   "rho": 0.786679476183112,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7709985024665257,
+   "auroc_pub": 0.7133095144728625
+  },
+  {
+   "dataset": "00139",
+   "molecule": "nascent Rif 1 min 23S rRNA",
+   "rho": 0.8167045257596719,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.741311387944512,
+   "auroc_pub": 0.6753403828875527
+  },
+  {
+   "dataset": "00139",
+   "molecule": "nascent Rif 1.5 min 16S rRNA",
+   "rho": 0.8974023727400917,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8391913319238901,
+   "auroc_pub": 0.8286203941730934
+  },
+  {
+   "dataset": "00139",
+   "molecule": "nascent Rif 1.5 min 23S rRNA",
+   "rho": 0.8901611259284224,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8451999560968437,
+   "auroc_pub": 0.8396023140751221
+  },
+  {
+   "dataset": "00139",
+   "molecule": "nascent Rif 2.5 min 16S rRNA",
+   "rho": 0.8261048035811974,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.772540081042988,
+   "auroc_pub": 0.7066649238232176
+  },
+  {
+   "dataset": "00139",
+   "molecule": "nascent Rif 2.5 min 23S rRNA",
+   "rho": 0.8308190369074367,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7788369274801267,
+   "auroc_pub": 0.7325702414492647
+  },
+  {
+   "dataset": "00014",
+   "molecule": "in vivo PR8 NS PK",
+   "rho": 0.6739130434782609,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.575,
+   "auroc_pub": 0.45185185185185184
+  },
+  {
+   "dataset": "00014",
+   "molecule": "in vitro PR8 NS PK",
+   "rho": 0.9130434782608695,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6962962962962963,
+   "auroc_pub": 0.6148148148148148
+  },
+  {
+   "dataset": "00100",
+   "molecule": "18S WT 18S rRNA",
+   "rho": 0.9411787691356053,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.772620364440822,
+   "auroc_pub": 0.7780404028642953
+  },
+  {
+   "dataset": "00100",
+   "molecule": "5.8S WT 5.8S rRNA",
+   "rho": 0.7970525113679936,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6805170821791321,
+   "auroc_pub": 0.6361957525392429
+  },
+  {
+   "dataset": "00100",
+   "molecule": "25S WT 25S rRNA",
+   "rho": 0.9491058363494626,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7673063027556081,
+   "auroc_pub": 0.7742864650047624
+  },
+  {
+   "dataset": "00100",
+   "molecule": "18S dbp7KO 18S rRNA",
+   "rho": 0.9460714855821664,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7802031786691506,
+   "auroc_pub": 0.7973627525179019
+  },
+  {
+   "dataset": "00100",
+   "molecule": "5.8S dbp7KO 5.8S rRNA",
+   "rho": 0.8562776839204379,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6768236380424746,
+   "auroc_pub": 0.6869806094182825
+  },
+  {
+   "dataset": "00100",
+   "molecule": "25S dbp7KO 25S rRNA",
+   "rho": 0.95410929122635,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8040225637993891,
+   "auroc_pub": 0.8180970210529773
+  },
+  {
+   "dataset": "00136",
+   "molecule": "C636 NY99 Flavivirus-5UTR",
+   "rho": 0.7526534649270645,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6782654127481713,
+   "auroc_pub": 0.6798941798941799
+  },
+  {
+   "dataset": "00136",
+   "molecule": "C636 NY99 flavi FSE",
+   "rho": 0.717591168570788,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8022727272727272,
+   "auroc_pub": 0.7931818181818182
+  },
+  {
+   "dataset": "00136",
+   "molecule": "C636 NY99 Flavivirus SLIV1",
+   "rho": 0.6962948785081923,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6231481481481481,
+   "auroc_pub": 0.6925925925925925
+  },
+  {
+   "dataset": "00136",
+   "molecule": "C636 NY99 Flavivirus SLIV2",
+   "rho": 0.5004277407249146,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6458036984352774,
+   "auroc_pub": 0.6522048364153628
+  },
+  {
+   "dataset": "00136",
+   "molecule": "C636 NY99 Flavivirus DB1",
+   "rho": 0.7128222629985591,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8014354066985646,
+   "auroc_pub": 0.8606811145510835
+  },
+  {
+   "dataset": "00136",
+   "molecule": "C636 NY99 Flavivirus DB2",
+   "rho": 0.6770598998633927,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7716503267973857,
+   "auroc_pub": 0.7998366013071896
+  },
+  {
+   "dataset": "00136",
+   "molecule": "C636 NY99 Flavi CRE",
+   "rho": 0.7710886469994316,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6732142857142858,
+   "auroc_pub": 0.7941176470588235
+  },
+  {
+   "dataset": "00136",
+   "molecule": "Vero NY99 Flavivirus-5UTR",
+   "rho": 0.8037537336883926,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.6352785145888594,
+   "auroc_pub": 0.6504812834224599
+  },
+  {
+   "dataset": "00136",
+   "molecule": "Vero NY99 flavi FSE",
+   "rho": 0.8004639000633097,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8295454545454546,
+   "auroc_pub": 0.8125
+  },
+  {
+   "dataset": "00136",
+   "molecule": "Vero NY99 Flavivirus SLIV1",
+   "rho": 0.6741511481032493,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7074074074074074,
+   "auroc_pub": 0.7066666666666667
+  },
+  {
+   "dataset": "00136",
+   "molecule": "Vero NY99 Flavivirus SLIV2",
+   "rho": 0.7147157817741151,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7215504978662873,
+   "auroc_pub": 0.7069701280227596
+  },
+  {
+   "dataset": "00136",
+   "molecule": "Vero NY99 Flavivirus DB1",
+   "rho": 0.7216803912114759,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.726475279106858,
+   "auroc_pub": 0.8119195046439629
+  },
+  {
+   "dataset": "00136",
+   "molecule": "Vero NY99 Flavivirus DB2",
+   "rho": 0.8693464018781134,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.8088235294117647,
+   "auroc_pub": 0.8006535947712419
+  },
+  {
+   "dataset": "00136",
+   "molecule": "Vero NY99 Flavi CRE",
+   "rho": 0.8105390167481726,
+   "rep_ours": null,
+   "rep_pub": null,
+   "auroc_ours": 0.7296296296296296,
+   "auroc_pub": 0.7438867438867439
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+dataset_id: rnastruct00008
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: Zika virus  # RNAcentral has only short fragments (partial sfRNA, PDB constructs, max 325 nt), no genome (checked 2026-09-25)
+  ncbi_taxid: 64320
+  strain: KJ776791_HPF2013  # Paper reports the French Polynesia ZIKV strain as KJ776791_HPF2013.
+
+experiment:
+  method: NAI-MaP
+  principle: MaP
+  obi: OBI:0003886
+  chemical: NAI
+  RT_enzyme: M-MLV
+  context: [in_vitro, denatured]
+  rna_type: total
+  pH: null
+  adapter_3p: null
+  adapter_5p: null
+  umi_pattern: null
+
+publication:
+  doi: 10.1038/s41467-019-09391-8
+  year: 2019
+
+raw_data:
+  repository: GEO
+  accession: GSE106483
+  landing_page: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE106483
+  run_accessions:
+  - accession: GSM2838809
+    sample_name: Zika_French_Polynesia_in_vitro_treated
+    sample_group: ZIKV_KJ776791_HPF2013
+    condition: treated
+    replicate: 1
+  - accession: GSM2838810
+    sample_name: Zika_French_Polynesia_in_vitro_untreated
+    sample_group: ZIKV_KJ776791_HPF2013
+    condition: untreated
+    replicate: 1
+  - accession: GSM2838811
+    sample_name: Zika_French_Polynesia_in_vitro_denatured
+    sample_group: ZIKV_KJ776791_HPF2013
+    condition: denatured
+    replicate: 1
+
+comment: "failed QC: no biological replicates"

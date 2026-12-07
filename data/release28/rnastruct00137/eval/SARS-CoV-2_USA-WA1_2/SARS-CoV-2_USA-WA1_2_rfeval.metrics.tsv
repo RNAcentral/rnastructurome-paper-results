@@ -1,0 +1,5 @@
+structure	coeff_unpaired	coeff_unpaired_baseline_mean	coeff_unpaired_baseline_sd	dsci	dsci_baseline_mean	dsci_baseline_sd	auroc	auroc_baseline_mean	auroc_baseline_sd	baseline_num
+USAWA1_3UTR_ncbi	0.8293	0.6262	0.0771	0.7801	0.4942	0.0733	0.7807	0.4948	0.0733	200
+USAWA1_FSE_ncbi	nan	nan	nan	nan	nan	nan	nan	nan	nan	69
+USAWA1_pk3_ncbi	0.7273	0.4813	0.2043	0.6667	0.4800	0.1743	0.6667	0.4800	0.1743	51
+USAWA1_s2m_ncbi	0.7500	0.4853	0.2036	0.8542	0.4328	0.1942	0.8542	0.4328	0.1942	34

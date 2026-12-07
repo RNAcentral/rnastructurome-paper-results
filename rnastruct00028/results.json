@@ -1,0 +1,110 @@
+{
+ "length": 29890,
+ "aligned_positions": 29890,
+ "mismatches": 1,
+ "offset_check_best": 0,
+ "AC_positions": 14436,
+ "ours_positions": {
+  "1": 14435,
+  "2": 14435
+ },
+ "pub_positions": {
+  "1": 14426,
+  "2": 14424
+ },
+ "pub_raw_on_AC": {
+  "1": 1.0,
+  "2": 0.9999306903243693
+ },
+ "ours_rep1_vs_rep2": [
+  0.9973943467850943,
+  14435
+ ],
+ "pub_rep1_vs_rep2": [
+  0.9972597182813558,
+  14424
+ ],
+ "ours_mean_vs_pub_mean": [
+  0.9670275592987643,
+  14425
+ ],
+ "ours_mean_vs_pub_mean_pearson_w95": 0.9580665100076278,
+ "ours_rep1_vs_pub_rep1": [
+  0.9658947923482787,
+  14425
+ ],
+ "ours_rep2_vs_pub_rep2": [
+  0.9675318688054994,
+  14423
+ ],
+ "windows_100nt": {
+  "n": 596,
+  "median": 0.9722104152143193,
+  "q25": 0.9473903883532802,
+  "frac_gt_0.5": 1.0,
+  "min": 0.6167530526959013,
+  "ours_rep_median": 0.9942592932879479
+ },
+ "elements": [
+  {
+   "structure": "Leiden0002_FSE_ncbi",
+   "start": 13456,
+   "end": 13533,
+   "auroc_ours": 0.6041666666666666,
+   "auroc_pub": 0.671875,
+   "spearman": 0.9252199413489736,
+   "n_ours": 32,
+   "n_pub": 32,
+   "cov_ours": 1.0,
+   "cov_pub": 1.0
+  },
+  {
+   "structure": "Leiden0002_3UTR_ncbi",
+   "start": 29506,
+   "end": 29857,
+   "auroc_ours": 0.8020508826583593,
+   "auroc_pub": 0.8000389408099688,
+   "spearman": 0.9735193114072194,
+   "n_ours": 179,
+   "n_pub": 179,
+   "cov_ours": 1.0,
+   "cov_pub": 1.0
+  },
+  {
+   "structure": "Leiden0002_pk3_ncbi",
+   "start": 29590,
+   "end": 29649,
+   "auroc_ours": 0.6,
+   "auroc_pub": 0.6088888888888889,
+   "spearman": 0.9902113459399332,
+   "n_ours": 30,
+   "n_pub": 30,
+   "cov_ours": 1.0,
+   "cov_pub": 1.0
+  },
+  {
+   "structure": "Leiden0002_s2m_ncbi",
+   "start": 29714,
+   "end": 29756,
+   "auroc_ours": 0.8016528925619835,
+   "auroc_pub": 0.8099173553719008,
+   "spearman": 0.9954827780914738,
+   "n_ours": 22,
+   "n_pub": 22,
+   "cov_ours": 1.0,
+   "cov_pub": 1.0
+  }
+ ],
+ "elements_summary": {
+  "n": 4,
+  "median_auroc_ours": 0.7029097796143251,
+  "median_auroc_pub": 0.7359569704049844,
+  "ours_higher": 1.0,
+  "median_spearman": 0.9818653286735763
+ },
+ "last_100nt_positions": {
+  "ours": 62,
+  "pub": 52,
+  "AC": 62
+ }
+}

@@ -1,0 +1,10 @@
+structure	coeff_unpaired	coeff_unpaired_baseline_mean	coeff_unpaired_baseline_sd	dsci	dsci_baseline_mean	dsci_baseline_sd	auroc	auroc_baseline_mean	auroc_baseline_sd	baseline_num
+HIV1_NL43_HIV-1_DIS_ncbi	nan	nan	nan	nan	nan	nan	nan	nan	nan	31
+HIV1_NL43_HIV-1_SD_ncbi	nan	nan	nan	nan	nan	nan	nan	nan	nan	10
+HIV1_NL43_HIV-1_SL3_ncbi	nan	nan	nan	nan	nan	nan	nan	nan	nan	14
+HIV1_NL43_HIV-1_SL4_ncbi	nan	nan	nan	nan	nan	nan	nan	nan	nan	11
+HIV1_NL43_HIV_FE_ncbi	0.5000	0.3023	0.1933	0.8173	0.4706	0.1709	0.8173	0.4706	0.1709	43
+HIV1_NL43_HIV_PBS_ncbi	nan	nan	nan	nan	nan	nan	nan	nan	nan	90
+HIV1_NL43_HIV_POL-1_SL_ncbi	nan	nan	nan	nan	nan	nan	nan	nan	nan	104
+HIV1_NL43_RRE_ncbi	nan	nan	nan	nan	nan	nan	nan	nan	nan	200
+HIV1_NL43_mir-TAR1_ncbi	nan	nan	nan	nan	nan	nan	nan	nan	nan	52

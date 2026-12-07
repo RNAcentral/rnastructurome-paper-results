@@ -1,0 +1,4 @@
+structure	coeff_unpaired	coeff_unpaired_baseline_mean	coeff_unpaired_baseline_sd	dsci	dsci_baseline_mean	dsci_baseline_sd	auroc	auroc_baseline_mean	auroc_baseline_sd	baseline_num
+MR766_3SL_ncbi	0.8947	0.5352	0.1035	0.3677	0.2184	0.0480	0.6675	0.4925	0.0676	89
+MR766_DB_ncbi	0.9375	0.4952	0.1544	0.6432	0.3366	0.0802	0.7800	0.4866	0.0933	65
+MR766_SLA_ncbi	0.7647	0.4623	0.1317	0.6487	0.3479	0.0713	0.8101	0.4780	0.0823	64

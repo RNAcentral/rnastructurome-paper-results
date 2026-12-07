@@ -1,0 +1,81 @@
+dataset_id: rnastruct00032
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: Saccharomyces cerevisiae
+  ncbi_taxid: 559292
+
+experiment:
+  method: Structure-seq
+  principle: RT-stop
+  obi: OBI:0001015
+  chemical: DMS
+  RT_enzyme: M-MLV
+  context: [in_vivo]
+  rna_type: mRNA
+  pH: null
+  adapter_3p: AGATCGGAAGAGCGGTTCAG
+  adapter_5p: null
+  umi_pattern: null
+
+publication:
+  doi: 10.1534/genetics.119.302058
+  year: 2019
+
+raw_data:
+  repository: GEO
+  accession: GSE106479
+  landing_page: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE106479
+  run_accessions:
+  - accession: GSM2838605
+    sample_name: WT_untreated_r1
+    sample_group: BY4741
+    condition: untreated
+    replicate: 1
+  - accession: GSM2838606
+    sample_name: WT_untreated_r2
+    sample_group: BY4741
+    condition: untreated
+    replicate: 2
+  - accession: GSM2838607
+    sample_name: WT_untreated_r3
+    sample_group: BY4741
+    condition: untreated
+    replicate: 3
+  - accession: GSM2838608
+    sample_name: WT_DMS_treated_r1
+    sample_group: BY4741
+    condition: treated
+    replicate: 1
+  - accession: GSM2838609
+    sample_name: WT_DMS_treated_r2
+    sample_group: BY4741
+    condition: treated
+    replicate: 2
+  - accession: GSM2838610
+    sample_name: WT_DMS_treated_r3
+    sample_group: BY4741
+    condition: treated
+    replicate: 3
+  - accession: GSM2838611
+    sample_name: dbp2_untreated_r1
+    sample_group: BY4741_dbp2delta
+    condition: untreated
+    replicate: 1
+  - accession: GSM2838612
+    sample_name: dbp2_untreated_r2
+    sample_group: BY4741_dbp2delta
+    condition: untreated
+    replicate: 2
+  - accession: GSM2838613
+    sample_name: dbp2_DMS_treated_r1
+    sample_group: BY4741_dbp2delta
+    condition: treated
+    replicate: 1
+  - accession: GSM2838614
+    sample_name: dbp2_DMS_treated_r2
+    sample_group: BY4741_dbp2delta
+    condition: treated
+    replicate: 2
+
+comment: null

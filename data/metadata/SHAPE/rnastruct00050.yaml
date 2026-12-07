@@ -1,0 +1,47 @@
+dataset_id: rnastruct00050
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: Dengue virus
+  ncbi_taxid: 11070
+  strain: EDEN2270  # Dengue serotype 4 is reported as EDEN2270 in the paper, with the Genbank ID GQ398256.1.
+
+experiment:
+  method: NAI-MaP
+  principle: MaP
+  obi: OBI:0003886
+  chemical: NAI
+  RT_enzyme: M-MLV
+  context: [in_vitro, denatured]
+  rna_type: total
+  pH: null
+  adapter_3p: null
+  adapter_5p: null
+  umi_pattern: null
+
+publication:
+  doi: 10.1038/s41467-019-09391-8
+  year: 2019
+
+raw_data:
+  repository: GEO
+  accession: GSE106483
+  landing_page: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE106483
+  run_accessions:
+  - accession: GSM2838806
+    sample_name: dengue_EDEN2270_treated
+    sample_group: dengue_EDEN2270
+    condition: treated
+    replicate: 1
+  - accession: GSM2838807
+    sample_name: dengue_EDEN2270_untreated
+    sample_group: dengue_EDEN2270
+    condition: untreated
+    replicate: 1
+  - accession: GSM2838808
+    sample_name: dengue_EDEN2270_denatured
+    sample_group: dengue_EDEN2270
+    condition: denatured
+    replicate: 1
+
+comment: "failed QC: no biological replicates"

@@ -1,0 +1,42 @@
+dataset_id: rnastruct00016
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: Influenza A virus  # RNAcentral has only short fragments (max 543 nt), no full segments (checked 2026-09-25)
+  ncbi_taxid: 11320
+  strain: A/WSN/1933(H1N1)  # Paper reports influenza A/WSN/33 (WSN).
+
+experiment:
+  method: icSHAPE
+  principle: RT-stop
+  obi: OBI:0003887
+  chemical: NAI-N3
+  RT_enzyme: M-MLV
+  context: [in_vivo, in_virio]
+  rna_type: total
+  pH: null
+  adapter_3p: null
+  adapter_5p: null
+  umi_pattern: null
+
+publication:
+  doi: 10.1016/j.celrep.2024.113833
+  year: 2024
+
+raw_data:
+  repository: SRA
+  accession: PRJNA1080059
+  landing_page: https://www.ncbi.nlm.nih.gov/sra/?term=PRJNA1080059
+  run_accessions:
+  - accession: SRX23731230
+    sample_name: WSN_in_vivo_treated
+    sample_group: IAV_WSN_in_vivo
+    condition: treated
+    replicate: 1
+  - accession: SRX23730931
+    sample_name: WSN_in_virio_treated
+    sample_group: IAV_WSN_in_virio
+    condition: treated
+    replicate: 1
+
+comment: "failed QC: no biological replicates"

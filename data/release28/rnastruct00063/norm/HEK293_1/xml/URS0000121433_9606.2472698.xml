@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data combined="0" maxmutrate="1" norm="Box-plot" normIndependent="0" offset="50" reactive="AC" remap="0" scoring="Zubradt" tool="rf-norm" win="50">
+	<transcript id="URS0000121433_9606.2472698" length="72">
+		<sequence>
+			AGCAGAGTGGCGCAGCGGAAGCGTGCTGGGCCCATAACCCAGAGGTCGATGGATCTAAAC
+			CATCCTCTGCTA
+		</sequence>
+		<reactivity>
+			0.000,NaN,0.112,0.359,NaN,0.054,NaN,NaN,NaN,NaN,0.013,NaN,0.051,3.038,NaN,1.652,NaN,NaN,0.480,0.221,NaN,0.037,NaN,NaN,NaN,0.050,NaN,NaN,NaN,NaN,0.806,1.004,4.423,2.167,NaN,0.144,2.719,0.029,0.015,0.000,0.247,NaN,0.365,NaN,NaN,NaN,0.159,NaN,0.228,NaN,NaN,NaN,0.372,NaN,0.120,NaN,NaN,NaN,NaN,NaN,
+			NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+		</reactivity>
+	</transcript>
+</data>

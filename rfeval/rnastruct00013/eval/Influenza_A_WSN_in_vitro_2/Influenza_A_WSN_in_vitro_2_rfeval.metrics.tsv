@@ -1,0 +1,2 @@
+structure	coeff_unpaired	coeff_unpaired_baseline_mean	coeff_unpaired_baseline_sd	dsci	dsci_baseline_mean	dsci_baseline_sd	auroc	auroc_baseline_mean	auroc_baseline_sd	baseline_num
+IAV_WSN1933_NS_PK	0.8889	0.4843	0.1312	0.7861	0.4477	0.0941	0.7873	0.4506	0.0964	39

@@ -1,0 +1,112 @@
+{
+ "in_vivo": {
+  "counts": {
+   "published": 301,
+   "matched": 202,
+   "profiled": 167
+  },
+  "compared": 159,
+  "median_spearman": 0.5898215766803834,
+  "median_pearson": 0.6879722942981583,
+  "median_rep_spearman": 0.8768656288486483,
+  "by_class": {
+   "RNase": {
+    "n": 1,
+    "median_spearman": 0.6967360368218847,
+    "median_pearson": 0.9608522764876829,
+    "median_rep_spearman": 0.6563939818218084
+   },
+   "Y": {
+    "n": 2,
+    "median_spearman": 0.7543174982367118,
+    "median_pearson": 0.8701765846286121,
+    "median_rep_spearman": 0.9391148129786991
+   },
+   "miRNA": {
+    "n": 10,
+    "median_spearman": 0.22936585546278224,
+    "median_pearson": 0.5579822196700851,
+    "median_rep_spearman": 0.7223151185146152
+   },
+   "rRNA": {
+    "n": 4,
+    "median_spearman": 0.7929903585168421,
+    "median_pearson": 0.9142645548267048,
+    "median_rep_spearman": 0.9306106564407624
+   },
+   "snRNA": {
+    "n": 10,
+    "median_spearman": 0.6887904643793796,
+    "median_pearson": 0.6693183593215201,
+    "median_rep_spearman": 0.7455788863726079
+   },
+   "snoRNA": {
+    "n": 57,
+    "median_spearman": 0.7759591742314406,
+    "median_pearson": 0.7649028092403587,
+    "median_rep_spearman": 0.9552189091780806
+   },
+   "tRNA": {
+    "n": 75,
+    "median_spearman": 0.4180954357192122,
+    "median_pearson": 0.39120040211774126,
+    "median_rep_spearman": 0.7803446101679724
+   }
+  }
+ },
+ "in_vitro": {
+  "counts": {
+   "published": 328,
+   "matched": 231,
+   "profiled": 213
+  },
+  "compared": 206,
+  "median_spearman": 0.7248105802573848,
+  "median_pearson": 0.7055405504053205,
+  "median_rep_spearman": 0.9339605446859485,
+  "by_class": {
+   "RNase": {
+    "n": 1,
+    "median_spearman": 0.8141967916039875,
+    "median_pearson": 0.8810156916034217,
+    "median_rep_spearman": 0.89322782388042
+   },
+   "Y": {
+    "n": 2,
+    "median_spearman": 0.5939169602927837,
+    "median_pearson": 0.6313016023055175,
+    "median_rep_spearman": 0.761103842378966
+   },
+   "miRNA": {
+    "n": 7,
+    "median_spearman": -0.06989909403863408,
+    "median_pearson": -0.025452811550176063,
+    "median_rep_spearman": 0.5711498795903966
+   },
+   "rRNA": {
+    "n": 4,
+    "median_spearman": 0.7665538753742525,
+    "median_pearson": 0.7726305642928305,
+    "median_rep_spearman": 0.9196353685889114
+   },
+   "snRNA": {
+    "n": 7,
+    "median_spearman": 0.7467586663582323,
+    "median_pearson": 0.40617424077503733,
+    "median_rep_spearman": 0.8040075956725281
+   },
+   "snoRNA": {
+    "n": 115,
+    "median_spearman": 0.7702797202797202,
+    "median_pearson": 0.7239715083385123,
+    "median_rep_spearman": 0.9822400221752277
+   },
+   "tRNA": {
+    "n": 70,
+    "median_spearman": 0.5923490734237269,
+    "median_pearson": 0.6725117330592614,
+    "median_rep_spearman": 0.7123861863637411
+   }
+  }
+ }
+}

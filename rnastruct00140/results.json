@@ -1,0 +1,114 @@
+{
+ "Escherichia_coli_K-12_invitro": {
+  "published_sheet": "Extracted RNA",
+  "spearman_AC": [
+   0.9671870142634245,
+   719
+  ],
+  "spearman_all": [
+   0.9671870142634245,
+   719
+  ],
+  "pearson_w95_AC": 0.955682088180569,
+  "ours_rep_AC": 0.9991821692009126,
+  "pub_rep_AC": 0.9988304579913074,
+  "windows_100nt_AC": {
+   "n": 29,
+   "median": 0.9667886335820259,
+   "min": 0.8073400188756855
+  },
+  "auroc_AC_ours": 0.88853087927162,
+  "auroc_AC_pub": 0.8936744186046511,
+  "positions_AC": {
+   "ours": 729,
+   "pub": 719,
+   "of": 743
+  },
+  "cov_ours": 0.9811574697173621,
+  "cov_pub": 0.9676985195154778
+ },
+ "Escherichia_coli_K-12": {
+  "published_sheet": "In Cell RNA (untreated)",
+  "spearman_AC": [
+   0.9145618273420545,
+   720
+  ],
+  "spearman_all": [
+   0.9145618273420545,
+   720
+  ],
+  "pearson_w95_AC": 0.9746316003311224,
+  "ours_rep_AC": 0.9953596531551923,
+  "pub_rep_AC": 0.9937114242496662,
+  "windows_100nt_AC": {
+   "n": 29,
+   "median": 0.9252245528284933,
+   "min": 0.7881574031440872
+  },
+  "auroc_AC_ours": 0.7572317942688314,
+  "auroc_AC_pub": 0.7801925679832656,
+  "positions_AC": {
+   "ours": 729,
+   "pub": 722,
+   "of": 743
+  },
+  "cov_ours": 0.9811574697173621,
+  "cov_pub": 0.971736204576043
+ },
+ "Escherichia_coli_K-12_Rif": {
+  "published_sheet": "In cell Rif",
+  "spearman_AC": [
+   0.9150027788960639,
+   720
+  ],
+  "spearman_all": [
+   0.9150027788960639,
+   720
+  ],
+  "pearson_w95_AC": 0.97447204246106,
+  "ours_rep_AC": 0.9972741575510871,
+  "pub_rep_AC": 0.9944253351353438,
+  "windows_100nt_AC": {
+   "n": 29,
+   "median": 0.9230769230769232,
+   "min": 0.7628079153588807
+  },
+  "auroc_AC_ours": 0.7541529115603189,
+  "auroc_AC_pub": 0.7737633813215209,
+  "positions_AC": {
+   "ours": 729,
+   "pub": 722,
+   "of": 743
+  },
+  "cov_ours": 0.9811574697173621,
+  "cov_pub": 0.971736204576043
+ },
+ "Escherichia_coli_K-12_Rif_Spc": {
+  "published_sheet": "In cell RifSpc",
+  "spearman_AC": [
+   0.9146820170512713,
+   720
+  ],
+  "spearman_all": [
+   0.9146820170512713,
+   720
+  ],
+  "pearson_w95_AC": 0.973718066036571,
+  "ours_rep_AC": 0.9977116058771178,
+  "pub_rep_AC": 0.9969248681567671,
+  "windows_100nt_AC": {
+   "n": 29,
+   "median": 0.9171171171171172,
+   "min": 0.7532092105415993
+  },
+  "auroc_AC_ours": 0.7611209092690574,
+  "auroc_AC_pub": 0.7817383413313646,
+  "positions_AC": {
+   "ours": 729,
+   "pub": 722,
+   "of": 743
+  },
+  "cov_ours": 0.9811574697173621,
+  "cov_pub": 0.971736204576043
+ }
+}

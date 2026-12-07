@@ -1,0 +1,42 @@
+dataset_id: rnastruct00015
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: Influenza A virus  # no RNAcentral record >=60 nt at >=99% identity to this strain (release 27, checked 2026-09-25)
+  ncbi_taxid: 11320
+  strain: A/Puerto Rico/8/1934(H1N1)  # PR8 abbreviation for A/Puerto Rico/8/1934(H1N1).
+
+experiment:
+  method: SHAPE-MaP
+  principle: MaP
+  obi: OBI:0003885
+  chemical: 1M7
+  RT_enzyme: M-MLV
+  context: [in_virio]
+  rna_type: total
+  pH: 8.0
+  adapter_3p: null
+  adapter_5p: null
+  umi_pattern: null
+
+publication:
+  doi: 10.1038/s41564-019-0513-7
+  year: 2019
+
+raw_data:
+  repository: SRA
+  accession: SRP150677
+  landing_page: https://www.ncbi.nlm.nih.gov/sra?term=SRP150677
+  run_accessions:
+  - accession: SRX4223900
+    sample_name: PR8_in_virio_treated
+    sample_group: IAV_PR8
+    condition: treated
+    replicate: 1
+  - accession: SRX4223899
+    sample_name: PR8_in_virio_untreated
+    sample_group: IAV_PR8
+    condition: untreated
+    replicate: 1
+
+comment: "failed QC: no biological replicates"

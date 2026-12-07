@@ -1,0 +1,4 @@
+structure	coeff_unpaired	coeff_unpaired_baseline_mean	coeff_unpaired_baseline_sd	dsci	dsci_baseline_mean	dsci_baseline_sd	auroc	auroc_baseline_mean	auroc_baseline_sd	baseline_num
+PEDV_AJ1102_Corona_FSE_ncbi	nan	nan	nan	nan	nan	nan	nan	nan	nan	66
+PEDV_AJ1102_aCoV-3UTR_ncbi	0.8250	0.7084	0.0726	0.5637	0.4877	0.0644	0.5774	0.4986	0.0666	200
+PEDV_AJ1102_aCoV-5UTR_ncbi	0.9070	0.5013	0.0946	0.7462	0.4965	0.0504	0.7487	0.4986	0.0506	200

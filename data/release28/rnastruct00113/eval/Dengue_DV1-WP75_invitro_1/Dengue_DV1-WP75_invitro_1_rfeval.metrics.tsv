@@ -1,0 +1,7 @@
+structure	coeff_unpaired	coeff_unpaired_baseline_mean	coeff_unpaired_baseline_sd	dsci	dsci_baseline_mean	dsci_baseline_sd	auroc	auroc_baseline_mean	auroc_baseline_sd	baseline_num
+DENV1_WP75_3SL_ncbi	1.0000	0.4591	0.1194	0.7849	0.4399	0.0806	0.8099	0.4811	0.0829	84
+DENV1_WP75_5UTR_ncbi	nan	nan	nan	nan	nan	nan	nan	nan	nan	137
+DENV1_WP75_DB1_ncbi	0.7619	0.5503	0.1316	0.7726	0.4853	0.1163	0.7774	0.4893	0.1141	63
+DENV1_WP75_DB2_ncbi	0.7368	0.4536	0.1212	0.9161	0.4673	0.1065	0.9139	0.4709	0.1033	63
+DENV1_WP75_SLA_ncbi	nan	nan	nan	nan	nan	nan	nan	nan	nan	62
+DENV1_WP75_cHP_ncbi	nan	nan	nan	nan	nan	nan	nan	nan	nan	36

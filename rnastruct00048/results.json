@@ -1,0 +1,150 @@
+{
+ "published": "DEN3",
+ "record": "EU081190.1",
+ "length": 10706,
+ "published_length": 10706,
+ "aligned": 10706,
+ "mismatches": 0,
+ "offset_check_best": 0,
+ "ours_positions": {
+  "1": 10631,
+  "2": 10622
+ },
+ "ours_mean_positions": 10639,
+ "pub_positions": 10611,
+ "spearman": [
+  0.909717463840343,
+  10576
+ ],
+ "pearson_w95": 0.8816971644736005,
+ "per_replicate_vs_pub": {
+  "1": 0.9033330184410375,
+  "2": 0.9079941372587148
+ },
+ "ours_replicates": [
+  0.9817661513326827
+ ],
+ "ours_replicates_median": 0.9817661513326827,
+ "windows_100nt": {
+  "n": 213,
+  "median": 0.9044449385152952,
+  "q25": 0.8755036476266935,
+  "frac_gt_0.5": 1.0,
+  "min": 0.6880635498921251
+ },
+ "ends": {
+  "ours_first_100": 83,
+  "pub_first_100": 52,
+  "ours_last_100": 96,
+  "pub_last_100": 78
+ },
+ "elements": [
+  {
+   "structure": "DENV3_SLA_ncbi",
+   "start": 1,
+   "end": 71,
+   "auroc_ours": 0.3830882352941177,
+   "auroc_pub": 0.3125,
+   "auroc_ours_reps": [
+    0.33676470588235297,
+    0.4007352941176471
+   ],
+   "spearman": 0.6798418972332015,
+   "n_ours": 54,
+   "n_pub": 26,
+   "cov_ours": 0.7605633802816901,
+   "cov_pub": 0.36619718309859156
+  },
+  {
+   "structure": "DENV3_cHP_ncbi",
+   "start": 95,
+   "end": 139,
+   "auroc_ours": 0.8146551724137931,
+   "auroc_pub": 0.8254310344827587,
+   "auroc_ours_reps": [
+    0.8103448275862069,
+    0.8168103448275862
+   ],
+   "spearman": 0.8141901911594376,
+   "n_ours": 45,
+   "n_pub": 45,
+   "cov_ours": 1.0,
+   "cov_pub": 1.0
+  },
+  {
+   "structure": "DENV3_DB1_ncbi",
+   "start": 10441,
+   "end": 10512,
+   "auroc_ours": 0.8498452012383901,
+   "auroc_pub": 0.836687306501548,
+   "auroc_ours_reps": [
+    0.8525541795665634,
+    0.843266253869969
+   ],
+   "spearman": 0.9032807840087372,
+   "n_ours": 72,
+   "n_pub": 72,
+   "cov_ours": 1.0,
+   "cov_pub": 1.0
+  },
+  {
+   "structure": "DENV3_DB2_ncbi",
+   "start": 10525,
+   "end": 10597,
+   "auroc_ours": 0.8360902255639098,
+   "auroc_pub": 0.8082706766917294,
+   "auroc_ours_reps": [
+    0.7947368421052632,
+    0.8582706766917293
+   ],
+   "spearman": 0.877136687878048,
+   "n_ours": 73,
+   "n_pub": 73,
+   "cov_ours": 1.0,
+   "cov_pub": 1.0
+  },
+  {
+   "structure": "DENV3_3SL_ncbi",
+   "start": 10615,
+   "end": 10706,
+   "auroc_ours": 0.7449612403100775,
+   "auroc_pub": 0.6955102040816327,
+   "auroc_ours_reps": [
+    0.7217054263565892,
+    0.7883458646616541
+   ],
+   "spearman": 0.5654527578537561,
+   "n_ours": 88,
+   "n_pub": 70,
+   "cov_ours": 0.9565217391304348,
+   "cov_pub": 0.7608695652173914
+  }
+ ],
+ "lowest_windows": [
+  [
+   0.6880635498921251,
+   10601,
+   84
+  ],
+  [
+   0.7889576295229321,
+   9251,
+   100
+  ],
+  [
+   0.7938056984488981,
+   3151,
+   99
+  ],
+  [
+   0.7958886446413375,
+   3101,
+   99
+  ],
+  [
+   0.8073339994386394,
+   10001,
+   100
+  ]
+ ]
+}

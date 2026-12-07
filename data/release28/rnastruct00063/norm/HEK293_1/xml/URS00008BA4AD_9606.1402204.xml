@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data combined="0" maxmutrate="1" norm="Box-plot" normIndependent="0" offset="50" reactive="AC" remap="0" scoring="Zubradt" tool="rf-norm" win="50">
+	<transcript id="URS00008BA4AD_9606.1402204" length="226">
+		<sequence>
+			CGCTCATCAGACCCCAGAAAAGGTGTTGGTTGATATAGACAGCAGGACGGTGGCCATGGA
+			AGTCAGAATCCACTAAGGAGTGTGTAACAACTCACCTGCCGAATCAACTAGCCCTGAAAA
+			TGGATGGCACTGGAGCATCAGGCCCATACCCGGCCATCGCCAGCAGTCAATGGAATGTGT
+			TTGAACTGATGTCTGATGAGGATGAATCCAGCGACTACCTCTGCCT
+		</sequence>
+		<reactivity>
+			NaN,NaN,0.000,NaN,0.215,0.325,NaN,1.771,0.378,NaN,0.246,0.388,0.243,0.171,0.211,1.529,NaN,1.145,0.451,0.533,0.134,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,0.265,NaN,5.932,NaN,2.961,NaN,0.438,0.689,35.511,NaN,0.021,0.110,NaN,NaN,0.080,0.035,NaN,NaN,NaN,NaN,NaN,0.105,0.137,0.354,NaN,NaN,NaN,2.285,
+			6.365,NaN,NaN,0.131,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,
+			NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,
+			NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+		</reactivity>
+	</transcript>
+</data>

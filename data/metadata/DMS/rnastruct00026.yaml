@@ -1,0 +1,51 @@
+dataset_id: rnastruct00026
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: SARS-CoV-2
+  ncbi_taxid: 2697049
+  strain: USA-WA1/2020  # GEO reports SARS-CoV-2 strain USA-WA1/2020, passage 6.
+
+experiment:
+  method: DMS-MaPseq
+  principle: MaP
+  obi: OBI:0001015
+  chemical: DMS
+  RT_enzyme: Group II intron
+  context: [in_vivo]
+  rna_type: total
+  pH: null
+  adapter_3p: null
+  adapter_5p: null
+  umi_pattern: null
+
+publication:
+  doi: 10.1038/s41467-022-28603-2
+  year: 2022
+
+raw_data:
+  repository: GEO
+  accession: GSE153851
+  landing_page: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153851
+  # Excluded from this curation:
+  # - GSM4656063/GSM4656064 (283nt and 85nt in vitro-transcribed fragments): structural validation controls only, not full-genome infected-cell samples.
+  # - GSM4656062 (ex_virio_treated): genomic RNA extracted from virions and refolded before probing; a single
+  #   library with no replicate and no ex-virio untreated, so the arm is dropped.
+  run_accessions:
+  - accession: GSM4656059
+    sample_name: SARS-CoV-2_USA-WA1_treated_r1
+    sample_group: SARS-CoV-2_USA-WA1
+    condition: treated
+    replicate: 1
+  - accession: GSM4656060
+    sample_name: SARS-CoV-2_USA-WA1_treated_r2
+    sample_group: SARS-CoV-2_USA-WA1
+    condition: treated
+    replicate: 2
+  - accession: GSM4656061
+    sample_name: SARS-CoV-2_USA-WA1_untreated_r1
+    sample_group: SARS-CoV-2_USA-WA1
+    condition: untreated
+    replicate: 1
+
+comment: "failed QC: mean read depth of SARS-CoV-2_USA-WA1_untreated_r1 is 96.3x on URS0002915722_2697049 (< 100x)"

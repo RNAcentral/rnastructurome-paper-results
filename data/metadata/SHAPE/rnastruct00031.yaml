@@ -1,0 +1,53 @@
+dataset_id: rnastruct00031
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: SARS-CoV-2
+  ncbi_taxid: 2697049
+  strain: USA-WA1/2020  # GEO reports SARS-CoV-2 isolate USA-WA1/2020, BEI Resources NR-52281.
+
+experiment:
+  method: SHAPE-MaP
+  principle: MaP
+  obi: OBI:0003886
+  chemical: NAI
+  RT_enzyme: Group II intron
+  context: [in_vivo]
+  rna_type: total
+  pH: null
+  adapter_3p: null
+  adapter_5p: null
+  umi_pattern: null
+
+publication:
+  doi: 10.1016/j.molcel.2020.12.041
+  year: 2021
+
+raw_data:
+  repository: GEO
+  accession: GSE154171
+  landing_page: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE154171
+  # In vivo SHAPE-MaP on infected cells; unmodified samples are DMSO/minus-reagent controls.
+  run_accessions:
+  - accession: GSM4665449
+    sample_name: usa_wa1_in_vivo_treated_r1
+    sample_group: SARS-CoV-2_USA-WA1
+    condition: treated
+    replicate: 1
+  - accession: GSM4665451
+    sample_name: usa_wa1_in_vivo_treated_r2
+    sample_group: SARS-CoV-2_USA-WA1
+    condition: treated
+    replicate: 2
+  - accession: GSM4665450
+    sample_name: usa_wa1_in_vivo_untreated_r1
+    sample_group: SARS-CoV-2_USA-WA1
+    condition: untreated
+    replicate: 1
+  - accession: GSM4665452
+    sample_name: usa_wa1_in_vivo_untreated_r2
+    sample_group: SARS-CoV-2_USA-WA1
+    condition: untreated
+    replicate: 2
+
+comment: "failed QC: Replicate correlation (Spearman) on SARS-CoV-2_USA-WA1 is 0.406 (< 0.5)"

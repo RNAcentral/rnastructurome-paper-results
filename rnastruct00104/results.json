@@ -1,0 +1,134 @@
+{
+ "published": "XBB",
+ "record": "EPI_ISL_14917728",
+ "length": 29847,
+ "published_length": 29847,
+ "aligned": 29847,
+ "mismatches": 0,
+ "offset_check_best": 0,
+ "ours_positions": {
+  "1": 17444,
+  "2": 19315
+ },
+ "ours_mean_positions": 19438,
+ "pub_positions": 23076,
+ "pub_positions_own_coords": 23076,
+ "spearman": [
+  0.5937119451122481,
+  19194
+ ],
+ "pearson_w95": 0.6594833167326926,
+ "per_replicate_vs_pub": [
+  0.5263342710586558,
+  0.5421577071789409
+ ],
+ "ours_rep1_vs_rep2": 0.6037138179497354,
+ "windows_100nt": {
+  "n": 472,
+  "median": 0.5795100850235397,
+  "q25": 0.4833869831383053,
+  "frac_gt_0.5": 0.7203389830508474,
+  "min": -0.11587244366483038
+ },
+ "lowest_windows": [
+  [
+   -0.11587244366483038,
+   4501,
+   20
+  ],
+  [
+   -0.11518939897578118,
+   10251,
+   33
+  ],
+  [
+   0.007281542603262762,
+   16001,
+   34
+  ],
+  [
+   0.08643979978427573,
+   10451,
+   48
+  ],
+  [
+   0.10348986397055975,
+   19851,
+   51
+  ]
+ ],
+ "ends": {
+  "ours_first_100": 74,
+  "pub_first_100": 87,
+  "ours_last_100": 100,
+  "pub_last_100": 90
+ },
+ "only_ours": 244,
+ "only_pub": 3882,
+ "elements": [
+  {
+   "structure": "OmicronXBB_5UTR_ncbi",
+   "start": 1,
+   "end": 300,
+   "auroc_ours": 0.6806340965977565,
+   "auroc_pub": 0.696252319109462,
+   "auroc_ours_reps": [
+    0.629332541097247,
+    0.7030783582089553
+   ],
+   "spearman": 0.6667191058820515,
+   "n_ours": 228,
+   "n_pub": 252,
+   "cov_ours": 0.76,
+   "cov_pub": 0.84
+  },
+  {
+   "structure": "OmicronXBB_FSE_ncbi",
+   "start": 13460,
+   "end": 13537,
+   "auroc_ours": 0.6175,
+   "auroc_pub": 0.5983965014577259,
+   "auroc_ours_reps": [
+    0.5796428571428571,
+    0.6385714285714286
+   ],
+   "spearman": 0.874163757613384,
+   "n_ours": 78,
+   "n_pub": 77,
+   "cov_ours": 1.0,
+   "cov_pub": 0.9871794871794872
+  },
+  {
+   "structure": "OmicronXBB_3UTR_ncbi",
+   "start": 29489,
+   "end": 29814,
+   "auroc_ours": 0.6877262443438914,
+   "auroc_pub": 0.6611382113821138,
+   "auroc_ours_reps": [
+    0.6764140271493213,
+    0.693288084464555
+   ],
+   "spearman": 0.7668282926011473,
+   "n_ours": 326,
+   "n_pub": 314,
+   "cov_ours": 1.0,
+   "cov_pub": 0.9631901840490797
+  },
+  {
+   "structure": "OmicronXBB_pk3_ncbi",
+   "start": 29573,
+   "end": 29632,
+   "auroc_ours": 0.7238888888888889,
+   "auroc_pub": 0.7155555555555555,
+   "auroc_ours_reps": [
+    0.7255555555555555,
+    0.7344444444444445
+   ],
+   "spearman": 0.8909955255373717,
+   "n_ours": 60,
+   "n_pub": 60,
+   "cov_ours": 1.0,
+   "cov_pub": 1.0
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "length": 28044,
+ "offset_check_best": 0,
+ "ours_positions": {
+  "1": 12909,
+  "2": 12909
+ },
+ "ours_mean_positions": 12909,
+ "pub_positions": {
+  "1": 27751,
+  "2": 27751
+ },
+ "pub_mean_positions": 27751,
+ "spearman": [
+  0.8642274112424437,
+  12855
+ ],
+ "pearson_w95": 0.9000161149265826,
+ "per_replicate": {
+  "1": 0.8665825701234426,
+  "2": 0.857964092974386
+ },
+ "rep_ours": [
+  0.9933169925424267
+ ],
+ "rep_pub": [
+  0.9913016306891895
+ ],
+ "windows_100nt": {
+  "n": 261,
+  "median": 0.8694173003657664,
+  "q25": 0.8281507998085771,
+  "frac_gt_0.5": 1.0,
+  "min": 0.6185062396057379
+ },
+ "lowest_windows": [
+  [
+   0.6185062396057379,
+   6701,
+   72
+  ],
+  [
+   0.7348978071341513,
+   6651,
+   99
+  ],
+  [
+   0.7356387367822478,
+   6351,
+   100
+  ],
+  [
+   0.73572714196621,
+   6151,
+   98
+  ],
+  [
+   0.7541393311066559,
+   1651,
+   98
+  ]
+ ],
+ "only_ours": 54,
+ "only_pub": 14896,
+ "ends": {
+  "ours_first_100": 94,
+  "pub_first_100": 77,
+  "ours_last_100": 100,
+  "pub_last_100": 83
+ },
+ "elements": [
+  {
+   "structure": "PEDV_AJ1102_aCoV-5UTR_ncbi",
+   "start": 1,
+   "end": 320,
+   "auroc_ours": 0.6921322218074738,
+   "auroc_pub": 0.7087858535226956,
+   "auroc_ours_reps": [
+    0.6956575836755008,
+    0.6892082451992866
+   ],
+   "auroc_pub_reps": [
+    0.7141696834679291,
+    0.7043070639561868
+   ],
+   "spearman": 0.8800370148318245,
+   "n_ours": 312,
+   "n_pub": 295,
+   "cov_ours": 0.975,
+   "cov_pub": 0.921875
+  },
+  {
+   "structure": "PEDV_AJ1102_Corona_FSE_ncbi",
+   "start": 12617,
+   "end": 12691,
+   "auroc_ours": NaN,
+   "auroc_pub": 0.6079626972740315,
+   "auroc_ours_reps": [
+    NaN,
+    NaN
+   ],
+   "auroc_pub_reps": [
+    0.603299856527977,
+    0.6230272596843616
+   ],
+   "spearman": NaN,
+   "n_ours": 0,
+   "n_pub": 75,
+   "cov_ours": 0.0,
+   "cov_pub": 1.0
+  },
+  {
+   "structure": "PEDV_AJ1102_aCoV-3UTR_ncbi",
+   "start": 27735,
+   "end": 28035,
+   "auroc_ours": 0.6141034910142532,
+   "auroc_pub": 0.598498757965223,
+   "auroc_ours_reps": [
+    0.6163499277008883,
+    0.6091974798595332
+   ],
+   "auroc_pub_reps": [
+    0.5998217950102603,
+    0.595771681607085
+   ],
+   "spearman": 0.8302855803133505,
+   "n_ours": 300,
+   "n_pub": 291,
+   "cov_ours": 0.9966777408637874,
+   "cov_pub": 0.9667774086378738
+  }
+ ],
+ "alignment": {
+  "1": {
+   "published_length": 28044,
+   "aligned": 28044,
+   "mismatches": 0
+  },
+  "2": {
+   "published_length": 28044,
+   "aligned": 28044,
+   "mismatches": 0
+  }
+ }
+}

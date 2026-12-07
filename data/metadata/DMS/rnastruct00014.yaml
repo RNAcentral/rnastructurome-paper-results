@@ -1,0 +1,87 @@
+dataset_id: rnastruct00014
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: Influenza A virus  # no RNAcentral record >=60 nt at >=99% identity to this strain (release 27, checked 2026-09-25)
+  ncbi_taxid: 11320
+  strain: A/Puerto Rico/8/1934(H1N1)
+
+experiment:
+  method: RAPiD-MaPseq
+  principle: MaP
+  obi: OBI:0001015
+  chemical: DMS
+  RT_enzyme: Group II intron
+  context: [in_vivo, in_vitro, denatured]
+  rna_type: mRNA_polyA
+  pH: null
+  adapter_3p: null
+  adapter_5p: null
+  umi_pattern: null
+
+publication:
+  doi: 10.1093/nar/gkz318
+  year: 2019
+
+raw_data:
+  repository: GEO
+  accession: GSE122286
+  landing_page: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122286
+  # Excluded from this curation:
+  # - GSM3463243 (DMS_MaPseq_on_in_vivo_Influenza_A_vmRNA_mutated_structural_motifs): targeted motif-disruption validation sample, not part of the main wild-type vmRNA comparison set.
+  # - GSM3463239/GSM3463240 (in vivo spliced segment 7/8 vmRNAs r1/r2) and GSM3463241/GSM3463242 (in vivo
+  #   probe pairing regions r1/r2): oligo(dT)-primed PCR amplicons of selected regions, not the whole-vmRNA
+  #   capture library; they had been merged into the in vivo treated replicates.
+  run_accessions:
+  - accession: GSM3463231
+    sample_name: Influenza_A_PR8_in_vivo_denatured_r1
+    sample_group: Influenza_A_PR8_in_vivo
+    condition: denatured
+    replicate: 1
+  - accession: GSM3463232
+    sample_name: Influenza_A_PR8_in_vivo_denatured_r2  # max-reactivity control for in vivo-purified vmRNA
+    sample_group: Influenza_A_PR8_in_vivo
+    condition: denatured
+    replicate: 2
+  - accession: GSM3463233
+    sample_name: Influenza_A_PR8_in_vitro_denatured_r1  # max-reactivity control for in vitro-transcribed vmRNA
+    sample_group: Influenza_A_PR8_in_vitro
+    condition: denatured
+    replicate: 1
+  - accession: GSM3463234
+    sample_name: Influenza_A_PR8_in_vitro_denatured_r2  # max-reactivity control for in vitro-transcribed vmRNA
+    sample_group: Influenza_A_PR8_in_vitro
+    condition: denatured
+    replicate: 2
+  - accession: GSM3463235
+    sample_name: Influenza_A_PR8_in_vivo_treated_r1  # native in-cell vmRNA purified after probing
+    sample_group: Influenza_A_PR8_in_vivo
+    condition: treated
+    replicate: 1
+  - accession: GSM3463236
+    sample_name: Influenza_A_PR8_in_vivo_treated_r2  # native in-cell vmRNA purified after probing
+    sample_group: Influenza_A_PR8_in_vivo
+    condition: treated
+    replicate: 2
+  - accession: GSM3463237
+    sample_name: Influenza_A_PR8_in_vitro_treated_r1  # in vitro-transcribed vmRNA refolded before probing
+    sample_group: Influenza_A_PR8_in_vitro
+    condition: treated
+    replicate: 1
+  - accession: GSM3463238
+    sample_name: Influenza_A_PR8_in_vitro_treated_r2  # in vitro-transcribed vmRNA refolded before probing
+    sample_group: Influenza_A_PR8_in_vitro
+    condition: treated
+    replicate: 2
+  - accession: GSM3463244
+    sample_name: Influenza_A_PR8_in_vivo_untreated_r1  # untreated in vivo-purified background control
+    sample_group: Influenza_A_PR8_in_vivo
+    condition: untreated
+    replicate: 1
+  - accession: GSM3463245
+    sample_name: Influenza_A_PR8_in_vitro_untreated_r1  # untreated in vitro-transcribed background control
+    sample_group: Influenza_A_PR8_in_vitro
+    condition: untreated
+    replicate: 1
+
+comment: null

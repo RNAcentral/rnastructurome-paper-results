@@ -1,0 +1,269 @@
+{
+ "length": 9709,
+ "offset_check_best": 0,
+ "ours_positions": {
+  "1": 154,
+  "2": 154
+ },
+ "ours_mean_positions": 154,
+ "pub_positions": {
+  "1": 131,
+  "2": 131
+ },
+ "pub_mean_positions": 131,
+ "spearman": [
+  0.9432453461114927,
+  131
+ ],
+ "pearson_w95": 0.9554038452891773,
+ "per_replicate": {
+  "1": 0.949659221221373,
+  "2": 0.9360238086539069
+ },
+ "rep_ours": [
+  0.9796651617561358
+ ],
+ "rep_pub": [
+  0.9782736347621844
+ ],
+ "windows_100nt": {
+  "n": 5,
+  "median": 0.9356021242870858,
+  "q25": 0.93041682781118,
+  "frac_gt_0.5": 1.0,
+  "min": 0.9092192040691988
+ },
+ "lowest_windows": [
+  [
+   0.9092192040691988,
+   2001,
+   48
+  ],
+  [
+   0.93041682781118,
+   1951,
+   50
+  ],
+  [
+   0.9356021242870858,
+   1901,
+   38
+  ],
+  [
+   0.9388486907434104,
+   2051,
+   52
+  ],
+  [
+   0.9765143784736907,
+   2101,
+   45
+  ]
+ ],
+ "only_ours": 23,
+ "only_pub": 0,
+ "ends": {
+  "ours_first_100": 0,
+  "pub_first_100": 0,
+  "ours_last_100": 0,
+  "pub_last_100": 0
+ },
+ "elements": [
+  {
+   "structure": "HIV1_NL43_mir-TAR1_ncbi",
+   "start": 454,
+   "end": 514,
+   "auroc_ours": NaN,
+   "auroc_pub": NaN,
+   "auroc_ours_reps": [
+    NaN,
+    NaN
+   ],
+   "auroc_pub_reps": [
+    NaN,
+    NaN
+   ],
+   "spearman": NaN,
+   "n_ours": 0,
+   "n_pub": 0,
+   "cov_ours": 0.0,
+   "cov_pub": 0.0
+  },
+  {
+   "structure": "HIV1_NL43_HIV_PBS_ncbi",
+   "start": 579,
+   "end": 677,
+   "auroc_ours": NaN,
+   "auroc_pub": NaN,
+   "auroc_ours_reps": [
+    NaN,
+    NaN
+   ],
+   "auroc_pub_reps": [
+    NaN,
+    NaN
+   ],
+   "spearman": NaN,
+   "n_ours": 0,
+   "n_pub": 0,
+   "cov_ours": 0.0,
+   "cov_pub": 0.0
+  },
+  {
+   "structure": "HIV1_NL43_HIV-1_DIS_ncbi",
+   "start": 694,
+   "end": 733,
+   "auroc_ours": NaN,
+   "auroc_pub": NaN,
+   "auroc_ours_reps": [
+    NaN,
+    NaN
+   ],
+   "auroc_pub_reps": [
+    NaN,
+    NaN
+   ],
+   "spearman": NaN,
+   "n_ours": 0,
+   "n_pub": 0,
+   "cov_ours": 0.0,
+   "cov_pub": 0.0
+  },
+  {
+   "structure": "HIV1_NL43_HIV-1_SD_ncbi",
+   "start": 736,
+   "end": 754,
+   "auroc_ours": NaN,
+   "auroc_pub": NaN,
+   "auroc_ours_reps": [
+    NaN,
+    NaN
+   ],
+   "auroc_pub_reps": [
+    NaN,
+    NaN
+   ],
+   "spearman": NaN,
+   "n_ours": 0,
+   "n_pub": 0,
+   "cov_ours": 0.0,
+   "cov_pub": 0.0
+  },
+  {
+   "structure": "HIV1_NL43_HIV-1_SL3_ncbi",
+   "start": 763,
+   "end": 785,
+   "auroc_ours": NaN,
+   "auroc_pub": NaN,
+   "auroc_ours_reps": [
+    NaN,
+    NaN
+   ],
+   "auroc_pub_reps": [
+    NaN,
+    NaN
+   ],
+   "spearman": NaN,
+   "n_ours": 0,
+   "n_pub": 0,
+   "cov_ours": 0.0,
+   "cov_pub": 0.0
+  },
+  {
+   "structure": "HIV1_NL43_HIV-1_SL4_ncbi",
+   "start": 791,
+   "end": 810,
+   "auroc_ours": NaN,
+   "auroc_pub": NaN,
+   "auroc_ours_reps": [
+    NaN,
+    NaN
+   ],
+   "auroc_pub_reps": [
+    NaN,
+    NaN
+   ],
+   "spearman": NaN,
+   "n_ours": 0,
+   "n_pub": 0,
+   "cov_ours": 0.0,
+   "cov_pub": 0.0
+  },
+  {
+   "structure": "HIV1_NL43_HIV_FE_ncbi",
+   "start": 2085,
+   "end": 2136,
+   "auroc_ours": 0.8392857142857143,
+   "auroc_pub": 0.8571428571428571,
+   "auroc_ours_reps": [
+    0.8482142857142857,
+    0.8303571428571429
+   ],
+   "auroc_pub_reps": [
+    0.8660714285714286,
+    0.8482142857142857
+   ],
+   "spearman": 0.9726066470869891,
+   "n_ours": 22,
+   "n_pub": 22,
+   "cov_ours": 1.0,
+   "cov_pub": 1.0
+  },
+  {
+   "structure": "HIV1_NL43_HIV_POL-1_SL_ncbi",
+   "start": 2466,
+   "end": 2578,
+   "auroc_ours": NaN,
+   "auroc_pub": NaN,
+   "auroc_ours_reps": [
+    NaN,
+    NaN
+   ],
+   "auroc_pub_reps": [
+    NaN,
+    NaN
+   ],
+   "spearman": NaN,
+   "n_ours": 0,
+   "n_pub": 0,
+   "cov_ours": 0.0,
+   "cov_pub": 0.0
+  },
+  {
+   "structure": "HIV1_NL43_RRE_ncbi",
+   "start": 7709,
+   "end": 8045,
+   "auroc_ours": NaN,
+   "auroc_pub": NaN,
+   "auroc_ours_reps": [
+    NaN,
+    NaN
+   ],
+   "auroc_pub_reps": [
+    NaN,
+    NaN
+   ],
+   "spearman": NaN,
+   "n_ours": 0,
+   "n_pub": 0,
+   "cov_ours": 0.0,
+   "cov_pub": 0.0
+  }
+ ],
+ "amplicon_start": 1910,
+ "amplicon_length": 286,
+ "aligned": 286,
+ "mismatches": 0,
+ "published_depth": {
+  "1": {
+   "length": 286,
+   "treated_median_cov": 1027902.5,
+   "untreated_median_cov": 564778.5
+  },
+  "2": {
+   "length": 286,
+   "treated_median_cov": 1057961.5,
+   "untreated_median_cov": 420456.0
+  }
+ }
+}

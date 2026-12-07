@@ -1,0 +1,63 @@
+dataset_id: rnastruct00030
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: SARS-CoV-2
+  ncbi_taxid: 2697049
+  strain: Leiden-0002  # Paper reports SARS-CoV-2/Leiden-0002, GenBank MT510999.
+
+experiment:
+  method: DMS-MaPseq
+  principle: MaP
+  obi: OBI:0001015
+  chemical: DMS
+  RT_enzyme: Group II intron
+  context: [in_vitro]
+  rna_type: total
+  pH: 7.9
+  adapter_3p: null
+  adapter_5p: null
+  umi_pattern: null
+
+publication:
+  doi: 10.1093/nar/gkaa1053
+  year: 2020
+
+raw_data:
+  repository: GEO
+  accession: GSE151327
+  landing_page: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE151327
+  # Odd/even/extra are amplicon tiling pools from the same in vitro DMS condition, treat them as the same sample and group them by replicate.
+  run_accessions:
+  - accession: GSM4892117
+    sample_name: leiden_0002_in_vitro_DMS_r1
+    sample_group: SARS-CoV-2_Leiden-0002_in_vitro
+    condition: treated
+    replicate: 1
+  - accession: GSM4892120
+    sample_name: leiden_0002_in_vitro_DMS_r2
+    sample_group: SARS-CoV-2_Leiden-0002_in_vitro
+    condition: treated
+    replicate: 2
+  - accession: GSM4892118
+    sample_name: leiden_0002_in_vitro_DMS_r1
+    sample_group: SARS-CoV-2_Leiden-0002_in_vitro
+    condition: treated
+    replicate: 1
+  - accession: GSM4892121
+    sample_name: leiden_0002_in_vitro_DMS_r2
+    sample_group: SARS-CoV-2_Leiden-0002_in_vitro
+    condition: treated
+    replicate: 2
+  - accession: GSM4892119
+    sample_name: leiden_0002_in_vitro_DMS_r1
+    sample_group: SARS-CoV-2_Leiden-0002_in_vitro
+    condition: treated
+    replicate: 1
+  - accession: GSM4892122
+    sample_name: leiden_0002_in_vitro_DMS_r2
+    sample_group: SARS-CoV-2_Leiden-0002_in_vitro
+    condition: treated
+    replicate: 2
+
+comment: null

@@ -1,0 +1,118 @@
+{
+ "published": "DELTA",
+ "record": "EPI_ISL_2621925",
+ "length": 29840,
+ "published_length": 29868,
+ "aligned": 29840,
+ "mismatches": 0,
+ "offset_check_best": 0,
+ "ours_positions": {
+  "1": 18541,
+  "2": 20009
+ },
+ "ours_mean_positions": 20255,
+ "pub_positions": 22072,
+ "pub_positions_own_coords": 22078,
+ "spearman": [
+  0.6139698024404483,
+  20105
+ ],
+ "pearson_w95": 0.6470101895303886,
+ "per_replicate_vs_pub": [
+  0.5468114890854594,
+  0.5675589641445297
+ ],
+ "ours_rep1_vs_rep2": 0.5807394226091903,
+ "windows_100nt": {
+  "n": 469,
+  "median": 0.6180349851195,
+  "q25": 0.51828181595824,
+  "frac_gt_0.5": 0.7782515991471215,
+  "min": 0.0
+ },
+ "lowest_windows": [
+  [
+   0.0,
+   8351,
+   33
+  ],
+  [
+   0.07874805971714358,
+   13751,
+   28
+  ],
+  [
+   0.12314888797410081,
+   13951,
+   55
+  ],
+  [
+   0.15032683611483744,
+   19751,
+   21
+  ],
+  [
+   0.1714214319924053,
+   6201,
+   24
+  ]
+ ],
+ "ends": {
+  "ours_first_100": 81,
+  "pub_first_100": 91,
+  "ours_last_100": 97,
+  "pub_last_100": 93
+ },
+ "only_ours": 150,
+ "only_pub": 1967,
+ "elements": [
+  {
+   "structure": "Delta_FSE_ncbi",
+   "start": 13458,
+   "end": 13535,
+   "auroc_ours": 0.5892857142857143,
+   "auroc_pub": 0.5670553935860059,
+   "auroc_ours_reps": [
+    0.5828571428571429,
+    0.5646428571428571
+   ],
+   "spearman": 0.8097204881305797,
+   "n_ours": 78,
+   "n_pub": 77,
+   "cov_ours": 1.0,
+   "cov_pub": 0.9871794871794872
+  },
+  {
+   "structure": "Delta_3UTR_ncbi",
+   "start": 29489,
+   "end": 29840,
+   "auroc_ours": 0.6537188701320408,
+   "auroc_pub": 0.6213194444444444,
+   "auroc_ours_reps": [
+    0.6482308426506681,
+    0.6474343974594685
+   ],
+   "spearman": 0.6698151123361594,
+   "n_ours": 348,
+   "n_pub": 342,
+   "cov_ours": 0.9886363636363636,
+   "cov_pub": 0.9715909090909091
+  },
+  {
+   "structure": "Delta_pk3_ncbi",
+   "start": 29573,
+   "end": 29632,
+   "auroc_ours": 0.7433333333333333,
+   "auroc_pub": 0.7733333333333333,
+   "auroc_ours_reps": [
+    0.7511111111111111,
+    0.7466666666666667
+   ],
+   "spearman": 0.8476689041027471,
+   "n_ours": 60,
+   "n_pub": 60,
+   "cov_ours": 1.0,
+   "cov_pub": 1.0
+  }
+ ]
+}

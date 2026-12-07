@@ -1,0 +1,92 @@
+{
+ "in_vivo": {
+  "offset_check_best": 0,
+  "spearman": 0.7228228292948253,
+  "rep_ours": 0.8353923217706366,
+  "ours_values": 10779,
+  "pub_values": 10759,
+  "elements": [
+   {
+    "structure": "MR766_SLA_ncbi",
+    "start": 1,
+    "end": 73,
+    "auroc_ours": 0.711996336996337,
+    "auroc_pub": 0.6987577639751553,
+    "spearman": 0.8393547035277188,
+    "ours_values": 73,
+    "pub_values": 67,
+    "cov_ours": 1.0,
+    "cov_pub": 0.9178082191780822
+   },
+   {
+    "structure": "MR766_DB_ncbi",
+    "start": 10605,
+    "end": 10678,
+    "auroc_ours": 0.847953216374269,
+    "auroc_pub": 0.893640350877193,
+    "spearman": 0.811588564735607,
+    "ours_values": 74,
+    "pub_values": 74,
+    "cov_ours": 1.0,
+    "cov_pub": 1.0
+   },
+   {
+    "structure": "MR766_3SL_ncbi",
+    "start": 10697,
+    "end": 10794,
+    "auroc_ours": 0.6415133779264214,
+    "auroc_pub": 0.6829059829059829,
+    "spearman": 0.7443578969825545,
+    "ours_values": 98,
+    "pub_values": 69,
+    "cov_ours": 1.0,
+    "cov_pub": 0.7040816326530612
+   }
+  ]
+ },
+ "in_vitro": {
+  "offset_check_best": 0,
+  "spearman": 0.7782225020995788,
+  "rep_ours": 0.8443202057921237,
+  "ours_values": 10791,
+  "pub_values": 10759,
+  "elements": [
+   {
+    "structure": "MR766_SLA_ncbi",
+    "start": 1,
+    "end": 73,
+    "auroc_ours": 0.7252747252747253,
+    "auroc_pub": 0.6656314699792961,
+    "spearman": 0.8839510772527037,
+    "ours_values": 73,
+    "pub_values": 67,
+    "cov_ours": 1.0,
+    "cov_pub": 0.9178082191780822
+   },
+   {
+    "structure": "MR766_DB_ncbi",
+    "start": 10605,
+    "end": 10678,
+    "auroc_ours": 0.7478070175438597,
+    "auroc_pub": 0.8651315789473685,
+    "spearman": 0.7668267481260842,
+    "ours_values": 74,
+    "pub_values": 74,
+    "cov_ours": 1.0,
+    "cov_pub": 1.0
+   },
+   {
+    "structure": "MR766_3SL_ncbi",
+    "start": 10697,
+    "end": 10794,
+    "auroc_ours": 0.6358695652173914,
+    "auroc_pub": 0.7042735042735043,
+    "spearman": 0.7443889383438514,
+    "ours_values": 98,
+    "pub_values": 69,
+    "cov_ours": 1.0,
+    "cov_pub": 0.7040816326530612
+   }
+  ]
+ }
+}

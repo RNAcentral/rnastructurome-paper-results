@@ -1,0 +1,42 @@
+dataset_id: rnastruct00058
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: Mus musculus
+  ncbi_taxid: 10090
+experiment:
+  method: SHAPE
+  principle: RT-stop
+  obi: OBI:0003886
+  chemical: NAI
+  RT_enzyme: M-MLV
+  context: [in_vivo, in_vitro]
+  rna_type: total
+  pH: null
+  adapter_3p: TCGTATGCCGTCTTCTGCTTG
+  adapter_5p: null
+  umi_pattern: NNNNNN
+
+publication:
+  doi: 10.1126/science.aaf5371
+  year: 2016
+
+raw_data:
+  repository: GEO
+  accession: GSE83617
+  landing_page: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE83617
+  # Excluded from this curation:
+  # - GSM2211041 (mESC_NAI_vitro_K0): 0 mM K+ comparison; K150 is the condition closest to physiological ionic strength.
+  run_accessions:
+  - accession: GSM2211040
+    sample_name: mESC_treated_vitro_K150
+    sample_group: mES_vitro
+    condition: treated
+    replicate: 1
+  - accession: GSM2211042
+    sample_name: mESC_treated_vivo
+    sample_group: mES_vivo
+    condition: treated
+    replicate: 1
+
+comment: "failed QC: no biological replicates"

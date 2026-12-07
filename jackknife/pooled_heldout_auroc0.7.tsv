@@ -1,0 +1,37 @@
+chem	left_out	block	units	picked	change
+dms	dataset	rnastruct00028	2	3 / -0.6	0.0805
+dms	dataset	rnastruct00030	2	3 / -0.6	0.1310
+dms	dataset	rnastruct00035	3	3 / -0.6	-0.0013
+dms	dataset	rnastruct00063	6	3 / -0.6	0.0060
+dms	dataset	rnastruct00085	5	3 / -0.6	-0.0086
+dms	dataset	rnastruct00098	1	3 / -0.6	0.0670
+dms	dataset	rnastruct00100	1	3 / -0.6	0.0370
+dms	dataset	rnastruct00119	1	3 / -0.6	0.1080
+dms	dataset	rnastruct00137	2	3 / -0.6	0.0250
+dms	dataset	rnastruct00139	21	1.8 / -0.4	-0.0359
+dms	dataset	rnastruct00140	8	2.6 / -0.4	0.0016
+dms	organism	SARS-CoV-2	6	3 / -0.6	0.0788
+dms	organism	Saccharomyces cerevisiae	4	3 / -0.6	0.0083
+dms	organism	Homo sapiens	6	3 / -0.6	0.0060
+dms	organism	Escherichia coli	34	2 / -0.2	0.0035
+dms	organism	Murine norovirus	1	3 / -0.6	0.0670
+dms	organism	HIV	1	3 / -0.6	0.1080
+nai	dataset	rnastruct00025	3	1.2 / 0	-0.0063
+nai	dataset	rnastruct00046	4	1.2 / 0	0.0000
+nai	dataset	rnastruct00047	5	1.2 / 0	0.0172
+nai	dataset	rnastruct00048	4	1.2 / 0	0.0817
+nai	dataset	rnastruct00049	4	4.4 / -0.6	-0.0262
+nai	dataset	rnastruct00051	1	1.2 / 0	0.0000
+nai	dataset	rnastruct00053	1	1.2 / 0	0.0000
+nai	dataset	rnastruct00072	3	1.2 / 0	0.0230
+nai	dataset	rnastruct00074	1	1.2 / 0	-0.0400
+nai	dataset	rnastruct00101	2	3.6 / -0.4	-0.0355
+nai	dataset	rnastruct00102	1	1.2 / 0	0.0930
+nai	dataset	rnastruct00103	1	1.2 / 0	0.0540
+nai	dataset	rnastruct00104	2	1.2 / 0	0.0320
+nai	dataset	rnastruct00136	8	0.8 / 0	0.0138
+nai	organism	SARS-CoV-2	12	3.6 / -0.4	-0.0091
+nai	organism	Dengue virus	17	4.4 / -0.6	0.0159
+nai	organism	Zika virus	2	1.2 / 0	0.0000
+nai	organism	Porcine epidemic diarrhea virus	1	1.2 / 0	-0.0400
+nai	organism	West Nile virus	8	0.8 / 0	0.0138

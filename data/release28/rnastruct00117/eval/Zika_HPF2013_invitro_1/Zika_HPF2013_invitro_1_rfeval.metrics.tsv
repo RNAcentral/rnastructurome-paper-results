@@ -1,0 +1,4 @@
+structure	coeff_unpaired	coeff_unpaired_baseline_mean	coeff_unpaired_baseline_sd	dsci	dsci_baseline_mean	dsci_baseline_sd	auroc	auroc_baseline_mean	auroc_baseline_sd	baseline_num
+HPF2013_3SL_ncbi	0.9474	0.4880	0.1052	0.6791	0.4630	0.0633	0.7004	0.4899	0.0651	88
+HPF2013_DB_ncbi	0.8261	0.4662	0.0868	0.8940	0.4666	0.1064	0.8940	0.4714	0.1032	65
+HPF2013_SLA_ncbi	nan	nan	nan	nan	nan	nan	nan	nan	nan	64

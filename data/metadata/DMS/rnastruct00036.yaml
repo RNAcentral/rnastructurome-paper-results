@@ -1,0 +1,54 @@
+dataset_id: rnastruct00036
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: Saccharomyces cerevisiae
+  ncbi_taxid: 559292
+
+experiment:
+  method: Mod-seq
+  principle: RT-stop
+  obi: OBI:0001015
+  chemical: DMS
+  RT_enzyme: M-MLV
+  context: [in_vivo]
+  rna_type: total
+  pH: null
+  adapter_3p: CTGTAGGCACCATCAAT
+  adapter_5p: null
+  umi_pattern: null
+
+publication:
+  doi: 10.1261/rna.042218.113
+  year: 2014
+
+raw_data:
+  repository: SRA
+  accession: SRP029192
+  landing_page: https://www.ncbi.nlm.nih.gov/sra/?term=SRP029192
+  # Excluded from this curation:
+  # - the L26 deletion strain, a separate condition from wild-type BY4741 (SRX338799, SRX338801, SRX338798, SRX338800): dropped after it failed the release 28 QC gate on its own
+  #   (replicate correlation 0.459 < 0.5).
+  run_accessions:
+  - accession: SRX338794
+    sample_name: Scer_WT_NoDMS_r1
+    sample_group: BY4741
+    condition: untreated
+    replicate: 1
+  - accession: SRX338796
+    sample_name: Scer_WT_NoDMS_r2
+    sample_group: BY4741
+    condition: untreated
+    replicate: 2
+  - accession: SRX338793
+    sample_name: WT_Rep1_100mM_DMS_r1
+    sample_group: BY4741
+    condition: treated
+    replicate: 1
+  - accession: SRX338795
+    sample_name: WT_Rep1_100mM_DMS_r2
+    sample_group: BY4741
+    condition: treated
+    replicate: 2
+
+comment: "failed QC: Replicate correlation (Spearman) on BY4741, the wild type, is 0.442 (< 0.5), after the JWY6147 group had already failed (0.459) and been dropped"

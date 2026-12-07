@@ -1,0 +1,6 @@
+structure	coeff_unpaired	coeff_unpaired_baseline_mean	coeff_unpaired_baseline_sd	dsci	dsci_baseline_mean	dsci_baseline_sd	auroc	auroc_baseline_mean	auroc_baseline_sd	baseline_num
+DENV4_TVP360_3SL_ncbi	1.0000	0.4611	0.1153	0.7367	0.4363	0.0693	0.7747	0.4834	0.0713	84
+DENV4_TVP360_DB1_ncbi	0.7619	0.5200	0.1292	0.7071	0.4812	0.1088	0.7134	0.4863	0.1082	63
+DENV4_TVP360_DB2_ncbi	0.7500	0.4639	0.1430	0.9037	0.4476	0.1194	0.9037	0.4713	0.1205	64
+DENV4_TVP360_SLA_ncbi	nan	nan	nan	nan	nan	nan	nan	nan	nan	62
+DENV4_TVP360_cHP_ncbi	nan	nan	nan	nan	nan	nan	nan	nan	nan	33

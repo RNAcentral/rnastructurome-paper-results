@@ -1,0 +1,72 @@
+dataset_id: rnastruct00039
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: Homo sapiens
+  ncbi_taxid: 9606
+
+experiment:
+  method: icSHAPE
+  principle: RT-stop
+  obi: OBI:0003887
+  chemical: NAI-N3
+  RT_enzyme: M-MLV
+  context: [in_vivo, in_vitro]
+  rna_type: mRNA
+  pH: 8.0
+  adapter_3p: null
+  adapter_5p: null
+  umi_pattern: null
+
+publication:
+  doi: 10.1093/nar/gkab885
+  year: 2021
+
+raw_data:
+  repository: GEO
+  accession: GSE132099
+  landing_page: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132099
+  # DMSO samples are in vivo icSHAPE vehicle controls; in vitro and in vivo treated samples must remain separate.
+  run_accessions:
+  - accession: GSM3842460
+    sample_name: K562_in_vivo_untreated_r1
+    sample_group: K562_in_vivo
+    condition: untreated
+    replicate: 1
+  - accession: GSM3842461
+    sample_name: K562_in_vivo_untreated_r2
+    sample_group: K562_in_vivo
+    condition: untreated
+    replicate: 2
+  - accession: GSM3842462
+    sample_name: K562_in_vivo_untreated_r3
+    sample_group: K562_in_vivo
+    condition: untreated
+    replicate: 3
+  - accession: GSM3842463
+    sample_name: K562_in_vitro_treated_r1
+    sample_group: K562_in_vitro
+    condition: treated
+    replicate: 1
+  - accession: GSM3842464
+    sample_name: K562_in_vitro_treated_r2
+    sample_group: K562_in_vitro
+    condition: treated
+    replicate: 2
+  - accession: GSM3842465
+    sample_name: K562_in_vivo_treated_r1
+    sample_group: K562_in_vivo
+    condition: treated
+    replicate: 1
+  - accession: GSM3842466
+    sample_name: K562_in_vivo_treated_r2
+    sample_group: K562_in_vivo
+    condition: treated
+    replicate: 2
+  - accession: GSM3842467
+    sample_name: K562_in_vivo_treated_r3
+    sample_group: K562_in_vivo
+    condition: treated
+    replicate: 3
+
+comment: null

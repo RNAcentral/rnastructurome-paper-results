@@ -1,0 +1,42 @@
+dataset_id: rnastruct00021
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: Arabidopsis thaliana
+  ncbi_taxid: 3702
+
+experiment:
+  method: Nuc-SHAPE-Structure-Seq
+  principle: RT-stop
+  obi: OBI:0003886
+  chemical: NAI
+  RT_enzyme: M-MLV
+  context: [in_vivo]
+  rna_type: mRNA_rRNA_depleted
+  pH: 7.5
+  adapter_3p: AGATCGGAAGAGCACACGTCTG
+  adapter_5p: null
+  umi_pattern: null
+
+publication:
+  doi: 10.1186/s13059-020-02236-4
+  year: 2021
+
+raw_data:
+  repository: GEO
+  accession: GSE135711
+  landing_page: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135711
+  # Col-0 is the Columbia-0 Arabidopsis accession/ecotype; GEO reports 5-day seedlings.
+  run_accessions:
+  - accession: GSM4026531
+    sample_name: Col-0_seedling_nuclear_mRNA_untreated
+    sample_group: Col-0_nuclear_mRNA
+    condition: untreated
+    replicate: 1
+  - accession: GSM4026532
+    sample_name: Col-0_seedling_nuclear_mRNA_treated
+    sample_group: Col-0_nuclear_mRNA
+    condition: treated
+    replicate: 1
+
+comment: "failed QC: no biological replicates"

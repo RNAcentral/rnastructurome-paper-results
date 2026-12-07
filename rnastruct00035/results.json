@@ -1,0 +1,118 @@
+{
+ "18S": {
+  "record": "URS00005F2C2D_559292",
+  "orientation_reversed": true,
+  "offset_check_best": 0,
+  "offset0_spearman": 0.7150061961350436,
+  "spearman_listed": [
+   0.7175914184991432,
+   821
+  ],
+  "spearman_missing_as_0": [
+   0.7150061961350436,
+   821
+  ],
+  "pearson_w95": 0.9014820764635607,
+  "rep_ours": 0.9439991481852593,
+  "rep_pub": 0.8806580866287017,
+  "windows_100nt": {
+   "n": 35,
+   "median": 0.7452479099617345,
+   "min": 0.40484519111479533
+  },
+  "auroc_ours": 0.7816610812293527,
+  "auroc_pub_missing_as_0": 0.6950224136927287,
+  "cov_ours": 0.9879663056558363,
+  "cov_pub": 1.0,
+  "AC_positions": 831,
+  "ours_values": 821,
+  "pub_listed": 831
+ },
+ "5.8S": {
+  "record": "URS00001BF64E_559292",
+  "orientation_reversed": true,
+  "offset_check_best": 0,
+  "offset0_spearman": 0.7944573750649456,
+  "spearman_listed": [
+   0.7819894894445347,
+   73
+  ],
+  "spearman_missing_as_0": [
+   0.7944573750649456,
+   73
+  ],
+  "pearson_w95": 0.9565206059341205,
+  "rep_ours": 0.8421313163694253,
+  "rep_pub": 0.8533971291866028,
+  "windows_100nt": {
+   "n": 0,
+   "median": null,
+   "min": null
+  },
+  "auroc_ours": 0.5918570009930486,
+  "auroc_pub_missing_as_0": 0.5447830101569714,
+  "cov_ours": 0.9473684210526315,
+  "cov_pub": 1.0,
+  "AC_positions": 77,
+  "ours_values": 73,
+  "pub_listed": 77
+ },
+ "25S": {
+  "record": "URS000061F377_559292",
+  "orientation_reversed": true,
+  "offset_check_best": 0,
+  "offset0_spearman": 0.669210619028619,
+  "spearman_listed": [
+   0.6653345242152764,
+   1555
+  ],
+  "spearman_missing_as_0": [
+   0.669210619028619,
+   1556
+  ],
+  "pearson_w95": 0.9128548391520979,
+  "rep_ours": 0.9002590051285193,
+  "rep_pub": 0.8529816185227419,
+  "windows_100nt": {
+   "n": 66,
+   "median": 0.7046818936649669,
+   "min": 0.29932641451032505
+  },
+  "auroc_ours": 0.7592342833720093,
+  "auroc_pub_missing_as_0": 0.6558544355765756,
+  "cov_ours": 0.9967969250480462,
+  "cov_pub": 1.0,
+  "AC_positions": 1561,
+  "ours_values": 1556,
+  "pub_listed": 1560
+ },
+ "5S": {
+  "record": "URS000055688D_559292",
+  "orientation_reversed": true,
+  "offset_check_best": -2,
+  "offset0_spearman": -0.04346210869707908,
+  "spearman_listed": [
+   NaN,
+   12
+  ],
+  "spearman_missing_as_0": [
+   -0.04346210869707908,
+   49
+  ],
+  "pearson_w95": NaN,
+  "rep_ours": 0.6933783867567735,
+  "rep_pub": NaN,
+  "windows_100nt": {
+   "n": 0,
+   "median": null,
+   "min": null
+  },
+  "auroc_ours": 0.7525,
+  "auroc_pub_missing_as_0": 0.5535714285714286,
+  "cov_ours": 0.8166666666666667,
+  "cov_pub": 1.0,
+  "AC_positions": 60,
+  "ours_values": 49,
+  "pub_listed": 15
+ }
+}

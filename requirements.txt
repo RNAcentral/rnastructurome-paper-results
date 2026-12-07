@@ -1,0 +1,7 @@
+numpy==2.4.3
+pandas==3.0.3
+scipy==1.18.0
+matplotlib==3.10.8
+PyYAML==6.0.3
+biopython==1.87
+python-docx==1.2.0

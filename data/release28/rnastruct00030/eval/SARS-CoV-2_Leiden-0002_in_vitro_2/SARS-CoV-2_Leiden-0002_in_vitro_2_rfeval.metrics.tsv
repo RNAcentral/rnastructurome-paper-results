@@ -1,0 +1,5 @@
+structure	coeff_unpaired	coeff_unpaired_baseline_mean	coeff_unpaired_baseline_sd	dsci	dsci_baseline_mean	dsci_baseline_sd	auroc	auroc_baseline_mean	auroc_baseline_sd	baseline_num
+Leiden0002_3UTR_ncbi	0.9744	0.6081	0.0861	0.8658	0.4948	0.0640	0.8662	0.4955	0.0639	200
+Leiden0002_FSE_ncbi	0.2857	0.3934	0.1576	0.5800	0.4933	0.1315	0.5867	0.4931	0.1310	69
+Leiden0002_pk3_ncbi	1.0000	0.4314	0.3608	0.6485	0.4850	0.1592	0.6485	0.4850	0.1592	51
+Leiden0002_s2m_ncbi	0.8333	0.4902	0.1965	0.7292	0.4397	0.2249	0.7292	0.4373	0.2294	34

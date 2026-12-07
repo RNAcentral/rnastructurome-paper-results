@@ -1,0 +1,42 @@
+dataset_id: rnastruct00003
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: Mus musculus
+  ncbi_taxid: 10090
+
+experiment:
+  method: icSHAPE
+  principle: RT-stop
+  obi: OBI:0003887
+  chemical: NAI-N3
+  RT_enzyme: M-MLV
+  context: [in_vivo]
+  rna_type: mRNA
+  pH: 7.5
+  adapter_3p: GGAAGAGCACACGTCTGAACTCCAGTCAC
+  adapter_5p: null  # varies by sample; set when known
+  umi_pattern: NNNNNNNNNNNNN
+
+publication:
+  doi: 10.1038/s41422-021-00476-y
+  year: 2021
+
+raw_data:
+  repository: GEO
+  accession: GSE145805
+  landing_page: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE145805
+  # Kept as a special case: high-quality dataset even without biological replicates.
+  run_accessions:
+    - accession: GSM4333265
+      sample_name: mES_untreated_r1
+      sample_group: mES
+      condition: untreated
+      replicate: 1
+    - accession: GSM4333266
+      sample_name: mES_treated_r1
+      sample_group: mES
+      condition: treated
+      replicate: 1
+
+comment: null

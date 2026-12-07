@@ -1,0 +1,41 @@
+dataset_id: rnastruct00055
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: Mus musculus
+  ncbi_taxid: 10090
+
+experiment:
+  method: CIRS-seq
+  principle: RT-stop
+  obi: OBI:0001015
+  chemical: DMS
+  RT_enzyme: M-MLV
+  context: [in_vivo]
+  rna_type: mRNA_rRNA_depleted
+  pH: 7.9
+  adapter_3p: GATCGTCGGACTGTAGAACTCTGAAC
+  adapter_5p: CCTTGGGCACCCGAGAATTCCA
+  umi_pattern: NNNNNNN
+
+publication:
+  doi: 10.1186/s13059-014-0491-2
+  year: 2014
+
+raw_data:
+  repository: GEO
+  accession: GSE54106
+  landing_page: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54106
+  run_accessions:
+  - accession: GSM1464623
+    sample_name: mESC_r1
+    sample_group: mESC
+    condition: treated
+    replicate: 1
+  - accession: GSM1464626
+    sample_name: mESC_r2
+    sample_group: mESC
+    condition: treated
+    replicate: 2
+
+comment: null

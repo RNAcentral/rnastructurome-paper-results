@@ -1,0 +1,134 @@
+{
+ "published": "BETA",
+ "record": "EPI_ISL_1173248",
+ "length": 29789,
+ "published_length": 29789,
+ "aligned": 29789,
+ "mismatches": 0,
+ "offset_check_best": 0,
+ "ours_positions": {
+  "1": 19833,
+  "2": 19818
+ },
+ "ours_mean_positions": 20006,
+ "pub_positions": 21880,
+ "pub_positions_own_coords": 21880,
+ "spearman": [
+  0.669562937335702,
+  19701
+ ],
+ "pearson_w95": 0.6972835317249415,
+ "per_replicate_vs_pub": [
+  0.6155841920502985,
+  0.5833102465764239
+ ],
+ "ours_rep1_vs_rep2": 0.5694809020737749,
+ "windows_100nt": {
+  "n": 454,
+  "median": 0.6659161273573951,
+  "q25": 0.5854085496619053,
+  "frac_gt_0.5": 0.9008810572687225,
+  "min": 0.10048788343090721
+ },
+ "lowest_windows": [
+  [
+   0.10048788343090721,
+   19151,
+   24
+  ],
+  [
+   0.29768727609777484,
+   19751,
+   27
+  ],
+  [
+   0.3327273744785404,
+   23851,
+   23
+  ],
+  [
+   0.38758815624288245,
+   3601,
+   34
+  ],
+  [
+   0.3910874476960087,
+   17501,
+   27
+  ]
+ ],
+ "ends": {
+  "ours_first_100": 82,
+  "pub_first_100": 85,
+  "ours_last_100": 100,
+  "pub_last_100": 96
+ },
+ "only_ours": 305,
+ "only_pub": 2179,
+ "elements": [
+  {
+   "structure": "Beta_5UTR_ncbi",
+   "start": 1,
+   "end": 296,
+   "auroc_ours": 0.6183419243986255,
+   "auroc_pub": 0.6954915003695491,
+   "auroc_ours_reps": [
+    0.6319401316606633,
+    0.6184646539027983
+   ],
+   "spearman": 0.6974987937261707,
+   "n_ours": 278,
+   "n_pub": 280,
+   "cov_ours": 0.9391891891891891,
+   "cov_pub": 0.9459459459459459
+  },
+  {
+   "structure": "Beta_FSE_ncbi",
+   "start": 13456,
+   "end": 13533,
+   "auroc_ours": 0.5735714285714286,
+   "auroc_pub": 0.5087463556851312,
+   "auroc_ours_reps": [
+    0.5271428571428571,
+    0.5807142857142857
+   ],
+   "spearman": 0.8466109431067708,
+   "n_ours": 78,
+   "n_pub": 77,
+   "cov_ours": 1.0,
+   "cov_pub": 0.9871794871794872
+  },
+  {
+   "structure": "Beta_pk3_ncbi",
+   "start": 29581,
+   "end": 29640,
+   "auroc_ours": 0.71,
+   "auroc_pub": 0.7366666666666667,
+   "auroc_ours_reps": [
+    0.7055555555555556,
+    0.7344444444444445
+   ],
+   "spearman": 0.8948217012591758,
+   "n_ours": 60,
+   "n_pub": 60,
+   "cov_ours": 1.0,
+   "cov_pub": 1.0
+  },
+  {
+   "structure": "Beta_s2m_ncbi",
+   "start": 29705,
+   "end": 29747,
+   "auroc_ours": 0.7083333333333334,
+   "auroc_pub": 0.7702020202020202,
+   "auroc_ours_reps": [
+    0.7160087719298246,
+    0.6666666666666666
+   ],
+   "spearman": 0.6449639688063359,
+   "n_ours": 43,
+   "n_pub": 40,
+   "cov_ours": 1.0,
+   "cov_pub": 0.9302325581395349
+  }
+ ]
+}

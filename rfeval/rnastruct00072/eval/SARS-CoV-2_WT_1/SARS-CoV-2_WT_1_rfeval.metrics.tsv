@@ -1,0 +1,6 @@
+structure	coeff_unpaired	coeff_unpaired_baseline_mean	coeff_unpaired_baseline_sd	dsci	dsci_baseline_mean	dsci_baseline_sd	auroc	auroc_baseline_mean	auroc_baseline_sd	baseline_num
+WT_3UTR_ncbi	0.8214	0.6095	0.0659	0.6595	0.4475	0.0563	0.7162	0.4963	0.0622	200
+WT_5UTR_ncbi	0.9322	0.7139	0.0862	0.5579	0.3742	0.0496	0.7295	0.4972	0.0633	200
+WT_FSE_ncbi	0.4400	0.3872	0.1264	0.6022	0.4143	0.1190	0.6667	0.5001	0.1182	69
+WT_pk3_ncbi	0.7917	0.4779	0.1442	0.7121	0.4240	0.1568	0.7788	0.4770	0.1675	51
+WT_s2m_ncbi	0.8571	0.4706	0.1706	0.5714	0.4193	0.1312	0.6161	0.4779	0.1486	34

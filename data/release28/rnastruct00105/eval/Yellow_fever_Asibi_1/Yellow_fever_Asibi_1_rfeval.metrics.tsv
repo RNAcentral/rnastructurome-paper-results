@@ -1,0 +1,2 @@
+structure	coeff_unpaired	coeff_unpaired_baseline_mean	coeff_unpaired_baseline_sd	dsci	dsci_baseline_mean	dsci_baseline_sd	auroc	auroc_baseline_mean	auroc_baseline_sd	baseline_num
+YFV_Asibi_Flavi_CRE_ncbi	1.0000	0.5500	0.3377	0.6206	0.4644	0.1448	0.6719	0.4990	0.1563	90

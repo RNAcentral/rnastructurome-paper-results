@@ -1,0 +1,59 @@
+dataset_id: rnastruct00002
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: Homo sapiens
+  ncbi_taxid: 9606
+
+experiment:
+  method: DMS-seq
+  principle: RT-stop
+  obi: OBI:0001015
+  chemical: DMS
+  RT_enzyme: M-MLV
+  context: [in_vivo, in_vitro]
+  rna_type: mRNA
+  pH: 7.4
+  adapter_3p: null  # not known
+  adapter_5p: null  # not known
+  umi_pattern: null  # not used
+
+publication:
+  doi: 10.1038/nature12894
+  year: 2014
+
+raw_data:
+  repository: GEO
+  accession: GSE45803
+  landing_page: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE45803
+  # Excluded from this curation:
+  # - GSM1297495 (K562_treated_denatured_r1): heat-denatured control with condition: treated; not a physiologically relevant structure.
+  # - GSM1297508 (Fibroblast_treated_denatured_r1): heat-denatured control with condition: treated; not a physiologically relevant structure.
+  run_accessions:
+    - accession: GSM1297493
+      sample_name: K562_treated_vivo_200mM_r1
+      sample_group: K562_vivo # needed to differentiate otherwise all K562 samples get grouped together
+      condition: treated
+      replicate: 1
+    - accession: GSM1297494
+      sample_name: K562_treated_vivo_300mM_r1 # Made sure name differentiates from the previous sample
+      sample_group: K562_vivo
+      condition: treated
+      replicate: 2
+    - accession: GSM1297496
+      sample_name: K562_treated_vitro_r1
+      sample_group: K562_vitro
+      condition: treated
+      replicate: 1
+    - accession: GSM1297506
+      sample_name: Fibroblast_treated_vivo_200mM_r1
+      sample_group: Primaryfibroblasts_vivo
+      condition: treated
+      replicate: 1
+    - accession: GSM1297507
+      sample_name: Fibroblast_treated_vitro_r1
+      sample_group: Primaryfibroblasts_vitro
+      condition: treated
+      replicate: 1
+      
+comment: "failed QC: no biological replicates"

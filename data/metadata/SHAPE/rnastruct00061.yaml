@@ -1,0 +1,47 @@
+dataset_id: rnastruct00061
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: Dengue virus
+  ncbi_taxid: 11060
+  strain: S16803
+
+experiment:
+  method: SHAPE-MaP
+  principle: MaP
+  obi: OBI:0001026
+  chemical: NMIA
+  RT_enzyme: M-MLV
+  context: [ex_virio, in_virio, in_vitro]
+  rna_type: total
+  pH: null
+  adapter_3p: null
+  adapter_5p: null
+  umi_pattern: null
+
+publication:
+  doi: 10.1021/acs.biochem.8b01219
+  year: 2019
+
+raw_data:
+  repository: SRA
+  accession: SRP066015
+  landing_page: https://www.ncbi.nlm.nih.gov/sra/?term=SRP066015
+  run_accessions:
+  - accession: SRX1430832
+    sample_name: dengue_S16803_ex_virio_treated
+    sample_group: dengue_S16803_ex_virio
+    condition: treated
+    replicate: 1
+  - accession: SRX1430835
+    sample_name: dengue_S16803_in_virio_treated
+    sample_group: dengue_S16803_in_virio
+    condition: treated
+    replicate: 1
+  - accession: SRX1430846
+    sample_name: dengue_S16803_in_vitro_treated
+    sample_group: dengue_S16803_in_vitro
+    condition: treated
+    replicate: 1
+
+comment: "failed QC: no biological replicates"

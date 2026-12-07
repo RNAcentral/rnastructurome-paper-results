@@ -1,0 +1,77 @@
+dataset_id: rnastruct00044
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: Mus musculus
+  ncbi_taxid: 10090
+
+experiment:
+  method: icSHAPE
+  principle: RT-stop
+  obi: OBI:0003887
+  chemical: NAI-N3
+  RT_enzyme: M-MLV
+  context: [in_vivo, in_vitro]
+  rna_type: mRNA_rRNA_depleted
+  pH: null
+  adapter_3p: null
+  adapter_5p: null
+  umi_pattern: null
+
+publication:
+  doi: 10.1038/s41594-019-0200-7
+  year: 2019
+
+raw_data:
+  repository: GEO
+  accession: GSE117840
+  landing_page: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117840
+  # Kept as a special case: one mESC sample fractionated into chromatin, nucleoplasm and cytoplasm, no biological replicates.
+  run_accessions:
+  - accession: GSM3310477
+    sample_name: mESC_chromatin_vivo_untreated_r1  # chromatin: nascent RNA still associated with chromosomal DNA
+    sample_group: mESC_chromatin_vivo
+    condition: untreated
+    replicate: 1
+  - accession: GSM3310478
+    sample_name: mESC_chromatin_vivo_treated_r1
+    sample_group: mESC_chromatin_vivo
+    condition: treated
+    replicate: 1
+  - accession: GSM3310479
+    sample_name: mESC_chromatin_vitro_treated_r1
+    sample_group: mESC_chromatin_vitro
+    condition: treated
+    replicate: 1
+  - accession: GSM3310480
+    sample_name: mESC_nucleoplasm_vivo_untreated_r1  # nucleoplasm: RNA free in the nucleus, post-transcriptional but pre-export
+    sample_group: mESC_nucleoplasm_vivo
+    condition: untreated
+    replicate: 1
+  - accession: GSM3310481
+    sample_name: mESC_nucleoplasm_vivo_treated_r1
+    sample_group: mESC_nucleoplasm_vivo
+    condition: treated
+    replicate: 1
+  - accession: GSM3310482
+    sample_name: mESC_nucleoplasm_vitro_treated_r1
+    sample_group: mESC_nucleoplasm_vitro
+    condition: treated
+    replicate: 1
+  - accession: GSM3310483
+    sample_name: mESC_cytoplasm_vivo_untreated_r1  # cytoplasm: mature exported RNA
+    sample_group: mESC_cytoplasm_vivo
+    condition: untreated
+    replicate: 1
+  - accession: GSM3310484
+    sample_name: mESC_cytoplasm_vivo_treated_r1
+    sample_group: mESC_cytoplasm_vivo
+    condition: treated
+    replicate: 1
+  - accession: GSM3310485
+    sample_name: mESC_cytoplasm_vitro_treated_r1
+    sample_group: mESC_cytoplasm_vitro
+    condition: treated
+    replicate: 1
+
+comment: null

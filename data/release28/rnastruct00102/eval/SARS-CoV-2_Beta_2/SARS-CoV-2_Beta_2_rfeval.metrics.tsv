@@ -1,0 +1,5 @@
+structure	coeff_unpaired	coeff_unpaired_baseline_mean	coeff_unpaired_baseline_sd	dsci	dsci_baseline_mean	dsci_baseline_sd	auroc	auroc_baseline_mean	auroc_baseline_sd	baseline_num
+Beta_5UTR_ncbi	0.9149	0.7143	0.0951	0.4700	0.3540	0.0485	0.6679	0.4976	0.0643	200
+Beta_FSE_ncbi	0.3913	0.3907	0.1260	0.5355	0.4254	0.1175	0.6065	0.5049	0.1164	69
+Beta_pk3_ncbi	0.7895	0.4716	0.1575	0.6621	0.3958	0.1446	0.7545	0.4739	0.1489	51
+Beta_s2m_ncbi	1.0000	0.4588	0.2176	0.5119	0.3895	0.1015	0.6190	0.5130	0.1147	34

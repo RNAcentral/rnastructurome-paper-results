@@ -1,0 +1,58 @@
+dataset	organism	chemical	rna_type	in_paper	fig2	note
+rnastruct00009	Zika virus	NAI-N3	total	yes	yes	
+rnastruct00013	Influenza A virus	1M7	total	yes	no	no usable published profile: the sheet's conditions look swapped relative to the reads (decided 2026-11-05)
+rnastruct00014	Influenza A virus	DMS	mRNA_polyA	yes	yes	exception: virus, poly(A)-selected
+rnastruct00024	Rotavirus A	5NIA	total	no	no	failed QC (reported in the text)
+rnastruct00025	SARS-CoV-2	NAI	total	yes	yes	
+rnastruct00026	SARS-CoV-2	DMS	total	no	no	failed QC (reported in the text)
+rnastruct00028	SARS-CoV-2	DMS	total	yes	yes	
+rnastruct00030	SARS-CoV-2	DMS	total	yes	yes	
+rnastruct00031	SARS-CoV-2	NAI	total	no	no	failed QC (reported in the text)
+rnastruct00035	Saccharomyces cerevisiae	DMS	mRNA_rRNA_depleted	yes	yes	exception: rRNA-depleted library, residual rRNA profiled (also claim 1)
+rnastruct00036	Saccharomyces cerevisiae	DMS	total	no	no	failed QC (reported in the text)
+rnastruct00038	Homo sapiens	NAI-N3	mRNA_rRNA_depleted	no	no	failed QC (reported in the text)
+rnastruct00040	Homo sapiens	NAI-N3	sRNA	yes	yes	size-selected small-RNA library
+rnastruct00046	Dengue virus	NAI	total	yes	yes	
+rnastruct00047	Dengue virus	NAI	total	yes	yes	
+rnastruct00048	Dengue virus	NAI	total	yes	yes	rerun 2026-11-16 with the denatured library GSM2838761
+rnastruct00049	Dengue virus	NAI	total	yes	yes	
+rnastruct00051	Zika virus	NAI	total	yes	yes	
+rnastruct00052	Zika virus	NAI	total	yes	yes	no rf-eval windows
+rnastruct00053	Zika virus	NAI	total	yes	yes	
+rnastruct00063	Homo sapiens	DMS	total	yes	yes	
+rnastruct00065	Homo sapiens	DMS	sRNA	no	no	failed QC (reported in the text)
+rnastruct00071	Methanosarcina acetivorans	DMS	total	yes	yes	
+rnastruct00072	SARS-CoV-2	NAI	total	yes	yes	
+rnastruct00074	Porcine epidemic diarrhea virus	NAI	mRNA_polyA	yes	yes	exception: virus, poly(A)-selected
+rnastruct00075	Yellow fever virus	2A3	total	yes	yes	
+rnastruct00077	Bluetongue virus	1M7	total	no	no	failed QC (reported in the text)
+rnastruct00085	Escherichia coli	DMS	total	yes	yes	
+rnastruct00087	Homo sapiens	DMS	mRNA_rRNA_depleted	no	no	release 29: rRNA-depleted mitochondrial library
+rnastruct00088	Homo sapiens	DMS	mRNA	no	no	failed QC (reported in the text)
+rnastruct00089	Homo sapiens	NAI-N3	mRNA	no	no	failed QC (reported in the text)
+rnastruct00090	Saccharomyces cerevisiae	DMS	nascent	no	no	skip: nascent RNA, not in release 28
+rnastruct00097	Murine norovirus	2A3	total	yes	yes	
+rnastruct00098	Murine norovirus	DMS	total	yes	yes	
+rnastruct00099	Escherichia coli	DMS	total	yes	yes	
+rnastruct00100	Saccharomyces cerevisiae	DMS	total	yes	yes	
+rnastruct00101	SARS-CoV-2	NAI	total	yes	yes	
+rnastruct00102	SARS-CoV-2	NAI	total	yes	yes	
+rnastruct00103	SARS-CoV-2	NAI	total	yes	yes	
+rnastruct00104	SARS-CoV-2	NAI	total	yes	yes	
+rnastruct00105	Yellow fever virus	2A3	total	yes	yes	
+rnastruct00106	Yellow fever virus	2A3	total	yes	yes	no rf-eval windows
+rnastruct00108	Saccharomyces cerevisiae	DMS	sRNA	no	no	removed 2026-11-17: tRNA library where only one structure (a tRNA, AUROC 0.50) passes the coverage rule; no published profile
+rnastruct00113	Dengue virus	2A3	total	yes	no	no published profile
+rnastruct00114	Dengue virus	2A3	total	yes	no	no published profile
+rnastruct00115	Dengue virus	2A3	total	yes	no	no published profile
+rnastruct00116	Dengue virus	2A3	total	yes	no	no published profile
+rnastruct00117	Zika virus	2A3	total	yes	no	no published profile
+rnastruct00118	Human bocavirus	DMS	total	yes	no	no published profile; no rf-eval windows
+rnastruct00119	HIV	DMS	total	yes	yes	
+rnastruct00131	Homo sapiens	DMS	mRNA_rRNA_depleted	no	no	release 29: rRNA-depleted mitochondrial library
+rnastruct00133	Homo sapiens	NAI-N3	total	no	no	failed QC (reported in the text)
+rnastruct00136	West Nile virus	NAI	total	yes	yes	
+rnastruct00137	SARS-CoV-2	DMS	total	yes	no	no published profile
+rnastruct00138	Saccharomyces cerevisiae	NAI	mRNA_rRNA_depleted	no	no	failed QC (reported in the text)
+rnastruct00139	Escherichia coli	DMS	total	yes	yes	exception: time course, 4 of 6 groups have one replicate (kept)
+rnastruct00140	Escherichia coli	DMS	total	yes	yes	

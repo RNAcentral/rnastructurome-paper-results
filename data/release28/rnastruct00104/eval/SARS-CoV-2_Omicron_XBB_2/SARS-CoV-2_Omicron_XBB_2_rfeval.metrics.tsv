@@ -1,0 +1,5 @@
+structure	coeff_unpaired	coeff_unpaired_baseline_mean	coeff_unpaired_baseline_sd	dsci	dsci_baseline_mean	dsci_baseline_sd	auroc	auroc_baseline_mean	auroc_baseline_sd	baseline_num
+OmicronXBB_3UTR_ncbi	0.7882	0.5788	0.0604	0.6841	0.4350	0.0493	0.7424	0.4955	0.0549	200
+OmicronXBB_5UTR_ncbi	0.9286	0.7129	0.1004	0.5506	0.3688	0.0532	0.7168	0.4974	0.0691	200
+OmicronXBB_FSE_ncbi	0.5357	0.3841	0.1130	0.5871	0.4025	0.1227	0.6629	0.4995	0.1197	69
+OmicronXBB_pk3_ncbi	0.7600	0.4761	0.1342	0.6864	0.4141	0.1502	0.7583	0.4773	0.1645	51

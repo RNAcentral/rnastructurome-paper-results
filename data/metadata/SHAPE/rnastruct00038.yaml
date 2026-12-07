@@ -1,0 +1,94 @@
+dataset_id: rnastruct00038
+schema_version: "1.0.0"
+
+organism:
+  scientific_name: Homo sapiens
+  ncbi_taxid: 9606
+
+experiment:
+  method: smartSHAPE
+  principle: RT-stop  # GEO: scored from RT stops with icSHAPE-pipe sam2tab and calcSHAPENoCont
+  obi: OBI:0003887
+  chemical: NAI-N3
+  RT_enzyme: M-MLV
+  context: [in_vivo]
+  rna_type: mRNA_rRNA_depleted
+  pH: null
+  adapter_3p: GGAAGAGCACACGTCTGAACTCCAGTCAC  # TruSeq without its leading AGATC, found after the insert in 83% of reads; AGATCGGAAGAGC is in <0.1%
+  adapter_5p: null
+  umi_pattern: NNNNNNNNNN  # GEO: duplicates collapsed, then the first 10 nt removed; positions 1-10 are G-poor and end in C/T
+
+publication:
+  doi: 10.1016/j.fmre.2021.12.007
+  year: 2022
+
+raw_data:
+  repository: GEO
+  accession: GSE155961
+  landing_page: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155961
+  # Excluded from this curation:
+  # - GSM4717164/GSM4717165 (1ng_NAIN3_r1/r2): 1 ng low-input benchmark libraries with reduced complexity.
+  # - GSM4717172/GSM4717173 (1ng_DMSO_r1/r2): matched 1 ng DMSO controls excluded with the 1 ng treated libraries.
+  run_accessions:
+  - accession: GSM4717166
+    sample_name: 5ng-NAIN3-r1  # 5 ng RNA input
+    sample_group: HEK293T
+    condition: treated
+    replicate: 1
+  - accession: GSM4717167
+    sample_name: 5ng-NAIN3-r2  
+    sample_group: HEK293T
+    condition: treated
+    replicate: 2
+  - accession: GSM4717168
+    sample_name: 25ng_NAIN3_r1  # 25 ng RNA input
+    sample_group: HEK293T
+    condition: treated
+    replicate: 3
+  - accession: GSM4717169
+    sample_name: 25ng_NAIN3_r2  
+    sample_group: HEK293T
+    condition: treated
+    replicate: 4
+  - accession: GSM4717170
+    sample_name: 125ng_NAIN3_r1  # 125 ng RNA input
+    sample_group: HEK293T
+    condition: treated
+    replicate: 5
+  - accession: GSM4717171
+    sample_name: 125ng_NAIN3_r2  
+    sample_group: HEK293T
+    condition: treated
+    replicate: 6
+  - accession: GSM4717174
+    sample_name: 5ng_DMSO_r1  # 5 ng RNA input, DMSO control
+    sample_group: HEK293T
+    condition: untreated
+    replicate: 1
+  - accession: GSM4717175
+    sample_name: 5ng_DMSO_r2  
+    sample_group: HEK293T
+    condition: untreated
+    replicate: 2
+  - accession: GSM4717176
+    sample_name: 25ng_DMSO_r1  # 25 ng RNA input, DMSO control
+    sample_group: HEK293T
+    condition: untreated
+    replicate: 3
+  - accession: GSM4717177
+    sample_name: 25ng_DMSO_r2  
+    sample_group: HEK293T
+    condition: untreated
+    replicate: 4
+  - accession: GSM4717178
+    sample_name: 125ng_DMSO_r1  # 125 ng RNA input, DMSO control
+    sample_group: HEK293T
+    condition: untreated
+    replicate: 5
+  - accession: GSM4717179
+    sample_name: 125ng_DMSO_r2  
+    sample_group: HEK293T
+    condition: untreated
+    replicate: 6
+
+comment: "failed QC: Replicate correlation (Pearson) on HEK293T is 0.395 (< 0.5) on the Ensembl route, after 0.412 on the RNAcentral GTF route, as RT-stop with the corrected adapter and UMI. Within one input amount only 5 ng passes (0.516; 25 ng 0.438, 125 ng 0.456), no better than pairs across amounts (0.395-0.476), so no group is kept. Release 27 passed only because it was processed as MaP"
