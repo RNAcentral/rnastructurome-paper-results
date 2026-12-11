@@ -115,7 +115,7 @@ _READABLE = None
 
 
 def readable_bases(ds):
-    # bases a dataset's own profiles report (structures/readable_bases.tsv: AC for DMS without four-base mode, else ACGU)
+    # bases a dataset's own profiles report (structures/readable_bases.tsv: AC for DMS without four-base mode, AGU for 00040, else ACGU)
     global _READABLE
     if _READABLE is None:
         import os

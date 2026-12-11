@@ -52,18 +52,18 @@ Structure rules shared by S2–S4 are in `shared/lib/common.py`:
 
 ## Data
 
-| Folder | Contents | Source |
-|---|---|---|
-| `shared/data/release28/` | Pipeline outputs read by the scripts: rf-norm XML and WIG profiles, rf-eval metrics, run parameters and the last execution trace of each dataset | nf-core/rnastructurome release-28 run, 2026-12-04; 00040 from its rerun with UMI extraction and deduplication, 2026-12-07 |
-| `shared/data/references/` (fetched, not committed) | rf-eval reference structures and windows, and the reference sequences used | [RNAcentral/rnacentral-probing-references](https://github.com/RNAcentral/rnacentral-probing-references) at `cbfd57e` |
-| `shared/data/metadata/` (fetched, not committed) | Dataset curation (organism, chemistry and library of each dataset) | [RNAcentral/rnacentral-probing-metadata](https://github.com/RNAcentral/rnacentral-probing-metadata) at `ebb63cc` |
-| `shared/structures/readable_bases.tsv` | Bases each dataset's profiles report (A and C for DMS without four-base mode) | |
-| `s2_fold_defaults/grids/` | rf-jackknife mFMI grids, one reference structure per run: RNA Framework 2.9.8, ViennaRNA 2.7.2, the pipeline's rf-fold settings, slope 0–5.2 and intercept −2.4 to +1.2 in steps of 0.2 | EBI cluster and local |
-| `s2_fold_defaults/tasks_all.tsv` | Every structure × condition unit, with its paired share, coverage and rf-eval AUROC | from the rf-eval runs |
-| `s2_fold_defaults/refolds/scores.tsv` | mFMI over each reference window of whole transcripts refolded at each chemistry's default and new or pooled-best setting (`rf-fold -w -fw 1000 -pw 1000 -md 600 -dp -sh`, plus `-oc N -ua` with replicates) | EBI cluster and local |
-| `s3_accuracy/standalone/` | Standalone RNA Framework (`rf-map -b2 -bs`, `rf-count -m`, `rf-norm -sm 3 -nm 3`, `-rb AC` for DMS) and ShapeMapper 2.3.2 (defaults, `--dms` for DMS) run on the pipeline's input reads for 00025, 00035 and 00140; for 00025 and 00140 ShapeMapper was given one copy of each scored sequence (`shapemapper_onecopy/`), as it drops reads with mapping quality below 10 | EBI cluster |
-| `s4_published/datasets/*/published/` | The authors' processed profiles, as downloaded from GEO or the article's supplement (accession in the file names and in each `compare.py`) | GEO, journal supplements, RASP (00009) |
-| `s4_published/r2dt/` | R2DT layouts for S4c: 5S rRNA from RNAcentral, 18S rRNA on R2DT's human SSU template | |
+| Folder | Contents |
+|---|---|
+| `shared/data/release28/` | Pipeline outputs read by the scripts, from the release-28 run of 2026-12-04 (00040 from its rerun with UMI extraction and deduplication, 2026-12-07): rf-norm XML profiles, rf-eval metrics, run parameters and the last execution trace of each dataset, plus WIG tracks for 00063 and rf-fold RDAT files for 00040. 00052, 00106 and 00118 have no rf-eval windows, so they have no run parameters. |
+| `shared/data/references/` (fetched, not committed) | rf-eval reference structures and windows, and the reference sequences used, from [RNAcentral/rnacentral-probing-references](https://github.com/RNAcentral/rnacentral-probing-references) at `cbfd57e` |
+| `shared/data/metadata/` (fetched, not committed) | Dataset curation (organism, chemical and probing context of each dataset), from [RNAcentral/rnacentral-probing-metadata](https://github.com/RNAcentral/rnacentral-probing-metadata) at `ebb63cc` |
+| `shared/structures/readable_bases.tsv` | Bases each dataset's profiles report: A and C for DMS without four-base mode, A, G and U for 00040, all four for the rest |
+| `s2_fold_defaults/grids/` | rf-jackknife mFMI grids, one reference structure per run: RNA Framework 2.9.8, ViennaRNA 2.7.2, the pipeline's rf-fold settings, slope 0–5.2 and intercept −2.4 to +1.2 in steps of 0.2. DMS datasets are in `grids_dms2/`, the other chemistries in `grids_wide/`. |
+| `s2_fold_defaults/tasks_all.tsv` | Every structure × condition unit from the rf-eval runs, with its paired share, coverage and rf-eval AUROC |
+| `s2_fold_defaults/refolds/scores.tsv` | mFMI over each reference window of whole transcripts refolded at each chemistry's default and new or pooled-best setting (`rf-fold -w -fw 1000 -pw 1000 -md 600 -dp -sh`, plus `-oc N -ua` with replicates) |
+| `s3_accuracy/standalone/` | Standalone RNA Framework (`rf-map -b2 -bs`, `rf-count -m`, `rf-norm -sm 3 -nm 3`, `-rb AC` for DMS) and ShapeMapper 2.3.2 (defaults, `--dms` for DMS) run on the pipeline's input reads for 00025, 00035 and 00140. For 00025 and 00140, ShapeMapper was given one copy of each scored sequence (`shapemapper_onecopy/`), as it drops reads with mapping quality below 10. |
+| `s4_published/datasets/*/published/` | The authors' processed profiles, as downloaded from GEO, the article's supplement or, for 00009, RASP (accession in the file names and in each `compare.py`) |
+| `s4_published/r2dt/` | R2DT layouts for S4c: 5S rRNA from RNAcentral, 18S rRNA on R2DT's human SSU template |
 
 `shared/datasets.tsv` lists every dataset considered. `in_paper` marks the datasets that passed QC and follow the paper's library rules; `fig2` marks those with a published profile (S4).
 
