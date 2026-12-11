@@ -52,7 +52,7 @@ Structure rules shared by S2–S4 are in `lib/common.py`:
 
 | Folder | Contents | Source |
 |---|---|---|
-| `data/release28/` | Pipeline outputs read by the scripts: rf-norm XML and WIG profiles, rf-eval metrics, run parameters, the last execution trace and MultiQC report of each dataset | nf-core/rnastructurome release-28 run, 2026-12-04; 00040 from its rerun with UMI extraction and deduplication, 2026-12-07 |
+| `data/release28/` | Pipeline outputs read by the scripts: rf-norm XML and WIG profiles, rf-eval metrics, run parameters and the last execution trace of each dataset | nf-core/rnastructurome release-28 run, 2026-12-04; 00040 from its rerun with UMI extraction and deduplication, 2026-12-07 |
 | `data/references/` (fetched, not committed) | rf-eval reference structures and windows, and the reference sequences used | [RNAcentral/rnacentral-probing-references](https://github.com/RNAcentral/rnacentral-probing-references) at `cbfd57e` |
 | `data/metadata/` (fetched, not committed) | Dataset curation (organism, chemistry and library of each dataset) | [RNAcentral/rnacentral-probing-metadata](https://github.com/RNAcentral/rnacentral-probing-metadata) at `ebb63cc` |
 | `structures/readable_bases.tsv` | Bases each dataset's profiles report (A and C for DMS without four-base mode) | |
