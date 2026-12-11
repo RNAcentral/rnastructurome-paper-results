@@ -4,12 +4,12 @@ import gzip, json, os, sys
 import numpy as np
 from Bio import Align
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "lib"))
+sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "shared", "lib"))
 from common import auroc, coverage, pearson_winsor, read_db, readable_bases, spearman, window_spearman
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 
-RES = os.path.join(REPO, "data/release28/rnastruct00063")
-RFE = os.path.join(REPO, "data/references/release28/homo_sapiens/rfeval")
+RES = os.path.join(REPO, "shared/data/release28/rnastruct00063")
+RFE = os.path.join(REPO, "shared/data/references/release28/homo_sapiens/rfeval")
 PUB = os.path.join(HERE, "..", "published")
 FILES = {1: "GSM9050879_HEK_37C_DMS_1_norm.wig.gz", 2: "GSM9050880_HEK_37C_DMS_2_norm.wig.gz"}
 # molecule -> (our rf-eval structure id, published chrom, RefSeq FASTA the published positions are on)

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 # Rebuilds release-28 rf-eval results against the pruned rf-eval sets (rnacentral-probing-reference 4d9ce16) by keeping only the metrics rows of structures still in each run's set, rows are independent (per-structure rotation baselines), so this equals rerunning rf-eval
 import glob, json, os, sys
-REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 import pandas as pd
 
 ROOT = REPO
-RES = f"{ROOT}/data/release28"
-REFS = f"{ROOT}/data/references/release28"
+RES = f"{ROOT}/shared/data/release28"
+REFS = f"{ROOT}/shared/data/references/release28"
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "lib"))
 from common import rfeval_set

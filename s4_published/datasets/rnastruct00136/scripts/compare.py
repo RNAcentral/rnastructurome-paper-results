@@ -2,13 +2,13 @@
 # rnastruct00136: compare our rf-norm profiles on AF404756.1 with the published ShapeMapper profiles (GSE228446), per cell line (C6/36 mosquito, Vero)
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "lib"))
+sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "shared", "lib"))
 from common import read_xml
 from genome_compare import compare, dump, onto, read_shapemapper, show
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 
-RES = os.path.join(REPO, "data/release28/rnastruct00136")
-RFE = os.path.join(REPO, "data/references/release28/west_nile_virus/rfeval/west_nile_elements")
+RES = os.path.join(REPO, "shared/data/release28/rnastruct00136")
+RFE = os.path.join(REPO, "shared/data/references/release28/west_nile_virus/rfeval/west_nile_elements")
 PUB = os.path.join(HERE, "..", "published")
 REC = "AF404756.1"
 

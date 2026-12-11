@@ -3,13 +3,13 @@
 import gzip, os, pickle, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "lib"))
+sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "shared", "lib"))
 from common import read_xml, spearman
 from genome_compare import compare, dump
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 
-RES = os.path.join(REPO, "data/release28/rnastruct00100")
-RFE = os.path.join(REPO, "data/references/release28/saccharomyces_cerevisiae/rfeval/small_rna")
+RES = os.path.join(REPO, "shared/data/release28/rnastruct00100")
+RFE = os.path.join(REPO, "shared/data/references/release28/saccharomyces_cerevisiae/rfeval/small_rna")
 PUB = os.path.join(HERE, "..", "published")
 MOLS = {"18S": "URS00005F2C2D_559292", "5.8S": "URS00001BF64E_559292", "25S": "URS000061F377_559292"}
 FILES = {"WT": ["GSM8037005_rib_wild_1", "GSM8037006_rib_wild_2", "GSM8037007_rib_wild_3"],

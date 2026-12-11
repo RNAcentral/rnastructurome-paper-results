@@ -11,7 +11,7 @@ SETTINGS = {"DMS": ((4.6, -2.0), (3.0, -0.6)), "NAI": ((2.2, -0.8), (2.2, -0.6))
 sc = pd.read_csv(os.path.join(HERE, "scores.tsv"), sep="\t")
 sc["s"], sc["i"] = sc.slope.round(3), sc.intercept.round(3).replace(-0.0, 0.0)
 sc = sc.drop_duplicates(["dataset", "group", "structure", "s", "i"]).set_index(["dataset", "group", "structure", "s", "i"]).mfmi_strict
-ds = pd.read_csv(os.path.join(JK, "..", "datasets.tsv"), sep="\t").set_index("dataset")
+ds = pd.read_csv(os.path.join(JK, "..", "shared", "datasets.tsv"), sep="\t").set_index("dataset")
 tasks = pd.read_csv(os.path.join(JK, "tasks_all.tsv"), sep="\t")
 tasks = tasks[tasks.dataset.isin(ds.index[ds.in_paper == "yes"]) & (tasks.coverage_readable.fillna(0) >= 0.7) & (tasks.auroc >= 0.7)]
 

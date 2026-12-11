@@ -3,7 +3,7 @@ import gzip, math, re
 import numpy as np
 from scipy import stats
 import os
-REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 
 
 def read_xml(path):
@@ -133,7 +133,7 @@ def coverage(profile, seq, bases):
 def rfeval_set(ds):
     # the dataset's rf-eval set (path under release28/), as its pipeline run used it
     import glob, json, os
-    res = os.path.join(REPO, "data/release28")
+    res = os.path.join(REPO, "shared/data/release28")
     ref = json.load(open(sorted(glob.glob(f"{res}/{ds}/pipeline_info/params_*.json"))[-1])).get("rfeval_reference")
     return ref.split("release28/")[1] if ref else None
 
@@ -145,10 +145,10 @@ def replicate_coverage(ds, group, sid, res=None, label_of=None):
     # lowest share of a structure's probe-readable bases measured in any one replicate of a condition group (NaN when the structure or group is missing)
     import glob, os, re
     ds = ds if str(ds).startswith("rnastruct") else f"rnastruct{ds}"
-    res = res or os.path.join(REPO, "data/release28")
+    res = res or os.path.join(REPO, "shared/data/release28")
     if ds not in _REPCOV_WIN:
         rel = rfeval_set(ds)
-        base = os.path.join(REPO, f"data/references/release28/{rel[:-3]}")
+        base = os.path.join(REPO, f"shared/data/references/release28/{rel[:-3]}")
         w = {l.split()[3]: (l.split()[0], int(l.split()[1]), int(l.split()[2])) for l in open(base + ".windows.tsv") if l.strip() and not l.startswith(("#", "ref_seq_id"))}
         _REPCOV_WIN[ds] = (w, read_db(base + ".db"))
     w, db = _REPCOV_WIN[ds]

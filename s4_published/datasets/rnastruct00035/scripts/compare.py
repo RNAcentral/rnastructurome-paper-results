@@ -3,12 +3,12 @@
 import gzip, json, os, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "lib"))
+sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "shared", "lib"))
 from common import auroc, coverage, pearson_winsor, read_db, read_xml, readable_bases, spearman, window_spearman
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 
-RES = os.path.join(REPO, "data/release28/rnastruct00035")
-RFE = os.path.join(REPO, "data/references/release28/saccharomyces_cerevisiae/rfeval")
+RES = os.path.join(REPO, "shared/data/release28/rnastruct00035")
+RFE = os.path.join(REPO, "shared/data/references/release28/saccharomyces_cerevisiae/rfeval")
 PUB = os.path.join(HERE, "..", "published")
 FILES = {1: "GSM2241644_TGIRT_DMSvivo_Yeast_rRNA_COUNTS_Minus_NormSignal_Rep1.txt.gz",
          2: "GSM2241645_TGIRT_DMSvivo_Yeast_rRNA_COUNTS_Minus_NormSignal_Rep2.txt.gz"}

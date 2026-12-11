@@ -3,12 +3,12 @@
 import collections, glob, gzip, json, os, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "lib"))
+sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "shared", "lib"))
 from common import read_xml, read_db, auroc, spearman
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 
-RES = os.path.join(REPO, "data/release28/rnastruct00040")
-RFE = os.path.join(REPO, "data/references/release28/homo_sapiens/rfeval")
+RES = os.path.join(REPO, "shared/data/release28/rnastruct00040")
+RFE = os.path.join(REPO, "shared/data/references/release28/homo_sapiens/rfeval")
 PUB = os.path.join(HERE, "..", "published")
 GROUPS = {"in_vivo": "invivo", "in_vitro": "invitro"}
 

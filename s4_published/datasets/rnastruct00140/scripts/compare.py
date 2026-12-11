@@ -3,12 +3,12 @@
 import json, os, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "lib"))
+sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "shared", "lib"))
 from common import auroc, coverage, pearson_winsor, read_db, read_xlsx, read_xml, readable_bases, spearman, window_spearman
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 
-RES = os.path.join(REPO, "data/release28/rnastruct00140")
-REF = os.path.join(REPO, "data/references/release28/escherichia_coli/rfeval/rrna_common.db")
+RES = os.path.join(REPO, "shared/data/release28/rnastruct00140")
+REF = os.path.join(REPO, "shared/data/references/release28/escherichia_coli/rfeval/rrna_common.db")
 XLSX = os.path.join(HERE, "..", "published", "si", "Supporting_Information", "S1_Data.xlsx")
 REC, OFF = "URS0000801AEA_511145", 2
 GROUPS = {"Extracted RNA": "Escherichia_coli_K-12_invitro", "In Cell RNA (untreated)": "Escherichia_coli_K-12",

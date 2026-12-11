@@ -3,12 +3,12 @@
 import json, os, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "lib"))
+sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "shared", "lib"))
 from common import auroc, coverage, pearson_winsor, read_db, read_wig, read_xml, readable_bases, spearman, window_spearman
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 
-RES = os.path.join(REPO, "data/release28/rnastruct00030")
-REF = os.path.join(REPO, "data/references/release28/sars_cov_2/rfeval")
+RES = os.path.join(REPO, "shared/data/release28/rnastruct00030")
+REF = os.path.join(REPO, "shared/data/references/release28/sars_cov_2/rfeval")
 PUB = os.path.join(HERE, "..", "published")
 OUT = os.path.join(HERE, "..", "results.json")
 

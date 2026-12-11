@@ -3,13 +3,13 @@
 import glob, os, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "lib"))
+sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "shared", "lib"))
 from common import read_xml, spearman
 from genome_compare import compare, dump, onto, read_shapemapper, show
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 
-RES = os.path.join(REPO, "data/release28/rnastruct00099")
-RFE = os.path.join(REPO, "data/references/release28/escherichia_coli/rfeval/rrna_common")
+RES = os.path.join(REPO, "shared/data/release28/rnastruct00099")
+RFE = os.path.join(REPO, "shared/data/references/release28/escherichia_coli/rfeval/rrna_common")
 PUB = os.path.join(HERE, "..", "published")
 MOLS = {"16S": "URS0000801AEA_511145", "23S": "URS0000763AE7_511145"}
 # our group -> published extracted folder per replicate and molecule (main profile only; .txtga is the N7-G track)

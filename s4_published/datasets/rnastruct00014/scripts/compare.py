@@ -4,13 +4,13 @@ import gzip, os, sys
 import numpy as np
 from Bio import Align
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "lib"))
+sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "shared", "lib"))
 from common import read_xml, spearman
 from genome_compare import compare, dump, onto
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 
-RES = os.path.join(REPO, "data/release28/rnastruct00014")
-RFE = os.path.join(REPO, "data/references/release28/influenza_a_virus/rfeval/iav_elements")
+RES = os.path.join(REPO, "shared/data/release28/rnastruct00014")
+RFE = os.path.join(REPO, "shared/data/references/release28/influenza_a_virus/rfeval/iav_elements")
 PUB = os.path.join(HERE, "..", "published")
 RECS = ["NC_002016.1", "NC_002017.1", "NC_002018.1", "NC_002019.1", "NC_002020.1", "NC_002021.1", "NC_002022.1", "NC_002023.1"]
 WIGS = {"in_vivo": ("GSM3463235_Invivo_rep1", "GSM3463236_Invivo_rep2"), "in_vitro": ("GSM3463237_Invitro_rep1", "GSM3463238_Invitro_rep2")}

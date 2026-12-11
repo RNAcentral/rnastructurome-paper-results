@@ -8,7 +8,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "datasets")
-sys.path.insert(0, os.path.join(HERE, "..", "lib"))
+sys.path.insert(0, os.path.join(HERE, "..", "shared", "lib"))
 from common import paired_mask, replicate_coverage, spearman
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
@@ -53,8 +53,8 @@ META = [("00025", "SARS-CoV-2", "genome", "NAI", "MaP", "in vitro", "RNA Framewo
         ("00100", "S. cerevisiae", "rRNA", "DMS", "MaP", "in vivo", "authors' pipeline", True, "rRNA"),
         ("00063", "H. sapiens", "rRNA", "DMS", "MaP", "in vivo", "RNA Framework", False, "rRNA"),
         ("00040", "H. sapiens", "small RNAs", "NAI-N3", "MaP", "in vivo, in vitro", "authors' pipeline", True, "small")]
-# panel a must list exactly the paper's datasets with a published profile (../datasets.tsv: in_paper and fig2 both yes)
-_paper = {l.split("\t")[0][-5:] for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "datasets.tsv")) if l.split("\t")[4] == "yes" and l.split("\t")[5] == "yes"}
+# panel a must list exactly the paper's datasets with a published profile (../shared/datasets.tsv: in_paper and fig2 both yes)
+_paper = {l.split("\t")[0][-5:] for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "shared", "datasets.tsv")) if l.split("\t")[4] == "yes" and l.split("\t")[5] == "yes"}
 assert {d[0] for d in META} == _paper, sorted({d[0] for d in META} ^ _paper)
 INDEP = {d[0]: d[7] for d in META}
 CHEM = {d[0]: (d[3], d[4]) for d in META}
@@ -98,7 +98,7 @@ GROUP_LABEL = {"Escherichia_coli_K12": "in cell", "Escherichia_coli_K12_invitro"
 
 # structures kept in the pruned rf-eval sets (rnacentral-probing-reference 4d9ce16)
 KEEP = set()
-for _db in glob.glob(os.path.join(REPO, "data/references/release28/*/rfeval/*.db")):
+for _db in glob.glob(os.path.join(REPO, "shared/data/references/release28/*/rfeval/*.db")):
     KEEP |= {l[1:].split()[0] for l in open(_db) if l.startswith(">")}
 
 
@@ -141,7 +141,7 @@ COV_DROPPED, COV_MISSING = [], []
 
 
 # our coverage as in rfeval_all and the jackknife: every replicate, from rfeval_coverage.tsv (written by rfeval_all.py after its best-copy and family filters)
-REP_COV = pd.read_csv(os.path.join(HERE, "..", "structures", "rfeval_coverage.tsv"), sep="\t")
+REP_COV = pd.read_csv(os.path.join(HERE, "..", "shared", "structures", "rfeval_coverage.tsv"), sep="\t")
 NOT_IN_RFEVAL_ALL = []
 
 

@@ -3,14 +3,14 @@
 import glob, os, re, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "lib"))
+sys.path.insert(0, os.path.join(HERE, "..", "shared", "lib"))
 from common import auroc, coverage, paired_mask, read_db, read_xml, readable_bases, spearman
 import pandas as pd
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
 RES = os.path.join(HERE, "standalone")
-PIPE = os.path.join(REPO, "data/release28")
-REFS = os.path.join(REPO, "data/references")
+PIPE = os.path.join(REPO, "shared/data/release28")
+REFS = os.path.join(REPO, "shared/data/references")
 # dataset: (organism, rf-eval set, DMS, records scored (None = all), molecules for replicate agreement)
 DATASETS = {"rnastruct00140": ("escherichia_coli", "rrna_common", True, None, {"16S": "URS0000801AEA_511145", "23S": "URS0000763AE7_511145"}),
             "rnastruct00035": ("saccharomyces_cerevisiae", "small_rna", True, None, {"18S": "URS00005F2C2D_559292", "25S": "URS000061F377_559292"}),
@@ -20,7 +20,7 @@ TOOLS = ("pipeline", "rnaframework", "shapemapper")
 MIN_COV = 0.7
 EXCLUDED_FAMILIES = {"U1_snRNA", "U2_snRNA", "U4_snRNA", "U5_snRNA", "U6_snRNA", "7SK_RNA"}
 BEST_COPY = {}
-for f in glob.glob(os.path.join(HERE, "..", "structures", "best_copy_rnastruct*.tsv")):
+for f in glob.glob(os.path.join(HERE, "..", "shared", "structures", "best_copy_rnastruct*.tsv")):
     BEST_COPY["rnastruct" + os.path.basename(f)[-9:-4]] = set(pd.read_csv(f, sep="\t").structure)
 
 

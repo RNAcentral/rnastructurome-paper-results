@@ -5,12 +5,12 @@ import numpy as np
 from Bio import Align
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOP = os.path.join(HERE, "..", "..")
-sys.path.insert(0, os.path.join(TOP, "..", "..", "lib"))
+sys.path.insert(0, os.path.join(TOP, "..", "..", "shared", "lib"))
 from common import auroc, coverage, pearson_winsor, read_db, read_xml, spearman, window_spearman, readable_bases
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 
-RES = os.path.join(REPO, "data/release28")
-REFS = os.path.join(REPO, "data/references/release28")
+RES = os.path.join(REPO, "shared/data/release28")
+REFS = os.path.join(REPO, "shared/data/references/release28")
 PUB = os.path.join(HERE, "..", "published")
 # dataset: (published folder, our genome record, sample group, number of replicates, rf-eval set or None)
 DATASETS = {"rnastruct00046": ("DEN1", "EU081230.1", "Dengue_EDEN2402", 2, "dengue_virus/rfeval/dengue_elements"),

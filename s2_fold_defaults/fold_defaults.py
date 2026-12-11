@@ -12,7 +12,7 @@ REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FIXED = os.path.join(HERE, "refolds", "fixed_per_dataset.tsv")
-META = os.path.join(REPO, "data/metadata")
+META = os.path.join(REPO, "shared/data/metadata")
 INK, MUTED, GRID = "#0b0b0b", "#6f6e69", "#e4e3df"
 # chemistry: (colour, old default, new default)
 PANELS = {"NAI": ("#D55E00", (2.2, -0.8), (2.2, -0.6)), "DMS": ("#0072B2", (4.6, -2.0), (3.0, -0.6))}

@@ -5,12 +5,12 @@ import numpy as np
 from Bio import Align
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOP = os.path.join(HERE, "..", "..")
-sys.path.insert(0, os.path.join(TOP, "..", "..", "lib"))
+sys.path.insert(0, os.path.join(TOP, "..", "..", "shared", "lib"))
 from common import auroc, coverage, pearson_winsor, read_db, read_xml, spearman, window_spearman, readable_bases
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 
-RES = os.path.join(REPO, "data/release28")
-RFE = os.path.join(REPO, "data/references/release28/murine_norovirus/rfeval/norovirus_elements")
+RES = os.path.join(REPO, "shared/data/release28")
+RFE = os.path.join(REPO, "shared/data/references/release28/murine_norovirus/rfeval/norovirus_elements")
 PUB = os.path.join(HERE, "..", "published")
 REC, GROUP = "EF014462.1", "Murine_norovirus_CW3"
 # dataset: (published file stem, base groups to report separately)

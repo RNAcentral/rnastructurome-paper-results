@@ -3,12 +3,12 @@
 import glob, gzip, json, os, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "lib"))
+sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "shared", "lib"))
 from common import read_xml, read_db, spearman, auroc, coverage, readable_bases
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 
-RES = os.path.join(REPO, "data/release28/rnastruct00009")
-REF = os.path.join(REPO, "data/references/release28/zika_virus/rfeval")
+RES = os.path.join(REPO, "shared/data/release28/rnastruct00009")
+REF = os.path.join(REPO, "shared/data/references/release28/zika_virus/rfeval")
 PUB = os.path.join(HERE, "..", "published")
 REC, PUB_CHROM = "AY632535.2", "MR766"
 CONDS = {"in_vivo": "vivo", "in_vitro": "vitro"}

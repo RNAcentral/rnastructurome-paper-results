@@ -5,12 +5,12 @@ import numpy as np
 from Bio import Align
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOP = os.path.join(HERE, "..", "..")
-sys.path.insert(0, os.path.join(TOP, "..", "..", "lib"))
+sys.path.insert(0, os.path.join(TOP, "..", "..", "shared", "lib"))
 from common import auroc, coverage, pearson_winsor, read_db, read_xml, spearman, window_spearman, readable_bases
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 
-RES = os.path.join(REPO, "data/release28")
-RFE = os.path.join(REPO, "data/references/release28/yellow_fever_virus/rfeval/yellow_fever_elements")
+RES = os.path.join(REPO, "shared/data/release28")
+RFE = os.path.join(REPO, "shared/data/references/release28/yellow_fever_virus/rfeval/yellow_fever_elements")
 PUB = os.path.join(HERE, "..", "published")
 # dataset: (published stem, our genome record, sample group)
 DATASETS = {"rnastruct00075": ("17D", "PX660172.1", "Yellow_fever_17D"),

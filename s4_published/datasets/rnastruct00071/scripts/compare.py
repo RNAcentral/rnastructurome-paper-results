@@ -3,13 +3,13 @@
 import gzip, os, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "lib"))
+sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "shared", "lib"))
 from common import read_xml, spearman
 from genome_compare import compare, dump, show
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 
-RES = os.path.join(REPO, "data/release28/rnastruct00071")
-RFE = os.path.join(REPO, "data/references/release28/methanosarcina_acetivorans/rfeval/rrna_common")
+RES = os.path.join(REPO, "shared/data/release28/rnastruct00071")
+RFE = os.path.join(REPO, "shared/data/references/release28/methanosarcina_acetivorans/rfeval/rrna_common")
 PUB = os.path.join(HERE, "..", "published", "GSE229536_M_minus_M_plus_ln_nrm.react.txt.gz")
 GROUP = "Methanosarcina_acetivorans_grown_on_methanol"
 # molecule -> (our record, published copies from the three rRNA operons, matched by length)

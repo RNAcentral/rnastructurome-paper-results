@@ -2,13 +2,13 @@
 # rnastruct00074: compare our rf-norm profiles on MK584552.1 with the published in-cell NAI SHAPE-MaP rf-norm XMLs (GSE271098)
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "lib"))
+sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "shared", "lib"))
 from common import read_xml
 from genome_compare import compare, dump, onto, show
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 
-RES = os.path.join(REPO, "data/release28/rnastruct00074")
-RFE = os.path.join(REPO, "data/references/release28/porcine_epidemic_diarrhea_virus/rfeval/pedv_elements")
+RES = os.path.join(REPO, "shared/data/release28/rnastruct00074")
+RFE = os.path.join(REPO, "shared/data/references/release28/porcine_epidemic_diarrhea_virus/rfeval/pedv_elements")
 PUB = os.path.join(HERE, "..", "published")
 REC = "MK584552.1"
 

@@ -8,12 +8,12 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
-REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = REPO
-RES = f"{ROOT}/data/release28"
-META = f"{ROOT}/data/metadata"
+RES = f"{ROOT}/shared/data/release28"
+META = f"{ROOT}/shared/data/metadata"
 INK, MUTED, GRID = "#0b0b0b", "#6f6e69", "#e4e3df"
 COL = {"DMS": "#0072B2", "SHAPE (NAI, 1M7, 5NIA)": "#D55E00", "2A3": "#009E73"}
 FAILED_COL = "#9a9992"

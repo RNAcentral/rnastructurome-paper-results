@@ -9,13 +9,13 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.patches import FancyBboxPatch
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "lib"))
+sys.path.insert(0, os.path.join(HERE, "..", "shared", "lib"))
 from common import paired_mask, read_db, read_xml
 import yaml
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
-PIPE_RES = os.path.join(REPO, "data/release28")
-REFS = os.path.join(REPO, "data/references")
+PIPE_RES = os.path.join(REPO, "shared/data/release28")
+REFS = os.path.join(REPO, "shared/data/references")
 PIPE, RF, SM, INK, MUTED, GRID = "#2a78d6", "#eb6834", "#1baf7a", "#0b0b0b", "#6f6e69", "#e4e3df"
 TOOLS = [("pipeline", "this pipeline", PIPE, "o"), ("rnaframework", "RNA Framework", RF, "s"), ("shapemapper", "ShapeMapper 2", SM, "D")]
 plt.rcParams.update({"font.family": "Arial", "font.size": 7, "axes.labelsize": 7, "axes.titlesize": 8,

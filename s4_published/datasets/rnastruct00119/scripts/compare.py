@@ -3,13 +3,13 @@
 import os, struct, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "lib"))
+sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "shared", "lib"))
 from common import read_xml
 from genome_compare import compare, dump, onto, show
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 
-RES = os.path.join(REPO, "data/release28/rnastruct00119")
-RFE = os.path.join(REPO, "data/references/release28/hiv/rfeval/hiv_elements")
+RES = os.path.join(REPO, "shared/data/release28/rnastruct00119")
+RFE = os.path.join(REPO, "shared/data/references/release28/hiv/rfeval/hiv_elements")
 PUB = os.path.join(HERE, "..", "published")
 REC = "AF324493.2"
 TREATED = {1: "GSM8656243_mutationMap_DMS_FSE_rep1.rc", 2: "GSM8656244_mutationMap_DMS_FSE_rep2.rc"}

@@ -3,13 +3,13 @@
 import gzip, os, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "lib"))
+sys.path.insert(0, os.path.join(HERE, "..", "..", "..", "..", "shared", "lib"))
 from common import read_xml, spearman
 from genome_compare import compare, dump, onto, show
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 
-RES = os.path.join(REPO, "data/release28/rnastruct00085")
-RFE = os.path.join(REPO, "data/references/release28/escherichia_coli/rfeval/rrna_common")
+RES = os.path.join(REPO, "shared/data/release28/rnastruct00085")
+RFE = os.path.join(REPO, "shared/data/references/release28/escherichia_coli/rfeval/rrna_common")
 PUB = os.path.join(HERE, "..", "published")
 FILES = {"A": "GSM8059914_DMS_tgirt55_filtrepA_profile.txt.gz", "B": "GSM8059915_DMS_tgirt55_filtrepB_profile.txt.gz",
          "C": "GSM8059916_DMS_tgirt55_filtrepC_profile.txt.gz"}

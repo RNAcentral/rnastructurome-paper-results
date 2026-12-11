@@ -8,7 +8,7 @@ REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 GRIDS = os.path.join(HERE, "grids")
-META = os.path.join(REPO, "data/metadata")
+META = os.path.join(REPO, "shared/data/metadata")
 CHEM_LABEL = {"dms": "DMS", "nai": "NAI", "2a3": "2A3"}
 DEFAULTS = {"dms": (4.6, -2.0), "nai": (2.2, -0.8), "2a3": (1.0, -0.4)}
 FALLBACK = (1.8, -0.6)
@@ -22,8 +22,8 @@ ap.add_argument("--min-coverage", type=float, default=0.7, help="keep only struc
 args = ap.parse_args()
 # units: the structures listed by make_tasks.py (reactivity in the window, no duplicate copies, >= 30% paired)
 tasks = pd.read_csv(os.path.join(HERE, "tasks_all.tsv"), sep="\t")
-# the paper's datasets, one list for every figure (../datasets.tsv)
-PAPER = set(pd.read_csv(os.path.join(HERE, "..", "datasets.tsv"), sep="\t").query("in_paper == 'yes'").dataset)
+# the paper's datasets, one list for every figure (../shared/datasets.tsv)
+PAPER = set(pd.read_csv(os.path.join(HERE, "..", "shared", "datasets.tsv"), sep="\t").query("in_paper == 'yes'").dataset)
 tasks = tasks[tasks.dataset.isin(PAPER)]
 tasks = tasks[tasks.coverage_readable.fillna(0) >= args.min_coverage]
 UNITS = set(tasks[tasks.auroc >= args.min_auroc][["dataset", "group", "structure"]].itertuples(index=False, name=None))

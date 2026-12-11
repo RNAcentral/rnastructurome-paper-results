@@ -2,12 +2,12 @@
 # rnastruct00025: compare our rf-norm profiles on MT510999.1 with the published SHAPE-MaP reactivities (GSE151327)
 import json, os, sys
 import numpy as np
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "..", "lib"))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "..", "shared", "lib"))
 from common import auroc, coverage, pearson_winsor, read_db, read_wig, read_xml, readable_bases, spearman, window_spearman
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", ".."))
 
-RES = os.path.join(REPO, "data/release28/rnastruct00025")
-REF = os.path.join(REPO, "data/references/release28/sars_cov_2/rfeval")
+RES = os.path.join(REPO, "shared/data/release28/rnastruct00025")
+REF = os.path.join(REPO, "shared/data/references/release28/sars_cov_2/rfeval")
 PUB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "published")
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results.json")
 
