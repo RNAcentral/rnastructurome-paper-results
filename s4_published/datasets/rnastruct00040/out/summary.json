@@ -3,54 +3,54 @@
   "counts": {
    "published": 301,
    "matched": 202,
-   "profiled": 167
+   "profiled": 156
   },
-  "compared": 159,
-  "median_spearman": 0.5898215766803834,
-  "median_pearson": 0.6879722942981583,
-  "median_rep_spearman": 0.8768656288486483,
+  "compared": 145,
+  "median_spearman": 0.6619097121943709,
+  "median_pearson": 0.7030156163783418,
+  "median_rep_spearman": 0.8614835999103826,
   "by_class": {
    "RNase": {
     "n": 1,
-    "median_spearman": 0.6967360368218847,
-    "median_pearson": 0.9608522764876829,
-    "median_rep_spearman": 0.6563939818218084
+    "median_spearman": 0.6990474132344705,
+    "median_pearson": 0.954974825637186,
+    "median_rep_spearman": 0.5834669426314044
    },
    "Y": {
     "n": 2,
-    "median_spearman": 0.7543174982367118,
-    "median_pearson": 0.8701765846286121,
-    "median_rep_spearman": 0.9391148129786991
+    "median_spearman": 0.7548145605000318,
+    "median_pearson": 0.9025659316662773,
+    "median_rep_spearman": 0.9073639612594051
    },
    "miRNA": {
-    "n": 10,
-    "median_spearman": 0.22936585546278224,
-    "median_pearson": 0.5579822196700851,
-    "median_rep_spearman": 0.7223151185146152
+    "n": 1,
+    "median_spearman": 0.6990536686543946,
+    "median_pearson": 0.8637857308165443,
+    "median_rep_spearman": 0.976464824377575
    },
    "rRNA": {
     "n": 4,
-    "median_spearman": 0.7929903585168421,
-    "median_pearson": 0.9142645548267048,
-    "median_rep_spearman": 0.9306106564407624
+    "median_spearman": 0.8295258622767956,
+    "median_pearson": 0.9271439188565298,
+    "median_rep_spearman": 0.9221355363962839
    },
    "snRNA": {
-    "n": 10,
-    "median_spearman": 0.6887904643793796,
-    "median_pearson": 0.6693183593215201,
-    "median_rep_spearman": 0.7455788863726079
+    "n": 8,
+    "median_spearman": 0.744260962065409,
+    "median_pearson": 0.7847689174732077,
+    "median_rep_spearman": 0.7364020351147084
    },
    "snoRNA": {
-    "n": 57,
-    "median_spearman": 0.7759591742314406,
-    "median_pearson": 0.7649028092403587,
-    "median_rep_spearman": 0.9552189091780806
+    "n": 55,
+    "median_spearman": 0.7602167621948255,
+    "median_pearson": 0.7600190833597392,
+    "median_rep_spearman": 0.9465767980314699
    },
    "tRNA": {
-    "n": 75,
-    "median_spearman": 0.4180954357192122,
-    "median_pearson": 0.39120040211774126,
-    "median_rep_spearman": 0.7803446101679724
+    "n": 74,
+    "median_spearman": 0.5690090335252733,
+    "median_pearson": 0.5360058773898073,
+    "median_rep_spearman": 0.7721647079056928
    }
   }
  },
@@ -58,54 +58,54 @@
   "counts": {
    "published": 328,
    "matched": 231,
-   "profiled": 213
+   "profiled": 201
   },
-  "compared": 206,
-  "median_spearman": 0.7248105802573848,
-  "median_pearson": 0.7055405504053205,
-  "median_rep_spearman": 0.9339605446859485,
+  "compared": 191,
+  "median_spearman": 0.7254176600381173,
+  "median_pearson": 0.7082358837903153,
+  "median_rep_spearman": 0.9158924788763638,
   "by_class": {
    "RNase": {
     "n": 1,
-    "median_spearman": 0.8141967916039875,
-    "median_pearson": 0.8810156916034217,
-    "median_rep_spearman": 0.89322782388042
+    "median_spearman": 0.8118068717961867,
+    "median_pearson": 0.8879803865970606,
+    "median_rep_spearman": 0.8844785901758965
    },
    "Y": {
     "n": 2,
-    "median_spearman": 0.5939169602927837,
-    "median_pearson": 0.6313016023055175,
-    "median_rep_spearman": 0.761103842378966
+    "median_spearman": 0.6307488740403825,
+    "median_pearson": 0.6818653704330238,
+    "median_rep_spearman": 0.8612105114550341
    },
    "miRNA": {
-    "n": 7,
-    "median_spearman": -0.06989909403863408,
-    "median_pearson": -0.025452811550176063,
-    "median_rep_spearman": 0.5711498795903966
+    "n": 1,
+    "median_spearman": 0.7289344049779621,
+    "median_pearson": 0.5154735703351889,
+    "median_rep_spearman": 0.9899765921126208
    },
    "rRNA": {
-    "n": 4,
-    "median_spearman": 0.7665538753742525,
-    "median_pearson": 0.7726305642928305,
-    "median_rep_spearman": 0.9196353685889114
+    "n": 3,
+    "median_spearman": 0.8069903043655223,
+    "median_pearson": 0.7930264965714501,
+    "median_rep_spearman": 0.9179322370144636
    },
    "snRNA": {
-    "n": 7,
-    "median_spearman": 0.7467586663582323,
-    "median_pearson": 0.40617424077503733,
-    "median_rep_spearman": 0.8040075956725281
+    "n": 6,
+    "median_spearman": 0.724610204829921,
+    "median_pearson": 0.863551161171666,
+    "median_rep_spearman": 0.7892952405513528
    },
    "snoRNA": {
-    "n": 115,
-    "median_spearman": 0.7702797202797202,
-    "median_pearson": 0.7239715083385123,
-    "median_rep_spearman": 0.9822400221752277
+    "n": 111,
+    "median_spearman": 0.7631331362149856,
+    "median_pearson": 0.7212259161143267,
+    "median_rep_spearman": 0.960995887181396
    },
    "tRNA": {
-    "n": 70,
-    "median_spearman": 0.5923490734237269,
-    "median_pearson": 0.6725117330592614,
-    "median_rep_spearman": 0.7123861863637411
+    "n": 67,
+    "median_spearman": 0.5906770350087144,
+    "median_pearson": 0.6511540336775373,
+    "median_rep_spearman": 0.7256044718930631
    }
   }
  }

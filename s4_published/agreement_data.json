@@ -393,74 +393,62 @@
   {
    "dataset": "00040",
    "unit": "Y in_vivo",
-   "rho": 0.7543174982367118,
-   "rep_ours": 0.9391148129786991
-  },
-  {
-   "dataset": "00040",
-   "unit": "miRNA in_vivo",
-   "rho": 0.22936585546278224,
-   "rep_ours": 0.7223151185146152
+   "rho": 0.7548145605000318,
+   "rep_ours": 0.9073639612594051
   },
   {
    "dataset": "00040",
    "unit": "rRNA in_vivo",
-   "rho": 0.7929903585168421,
-   "rep_ours": 0.9306106564407624
+   "rho": 0.8295258622767956,
+   "rep_ours": 0.9221355363962839
   },
   {
    "dataset": "00040",
    "unit": "snRNA in_vivo",
-   "rho": 0.6887904643793796,
-   "rep_ours": 0.7455788863726079
+   "rho": 0.744260962065409,
+   "rep_ours": 0.7364020351147084
   },
   {
    "dataset": "00040",
    "unit": "snoRNA in_vivo",
-   "rho": 0.7759591742314406,
-   "rep_ours": 0.9552189091780806
+   "rho": 0.7602167621948255,
+   "rep_ours": 0.9465767980314699
   },
   {
    "dataset": "00040",
    "unit": "tRNA in_vivo",
-   "rho": 0.4180954357192122,
-   "rep_ours": 0.7803446101679724
+   "rho": 0.5690090335252733,
+   "rep_ours": 0.7721647079056928
   },
   {
    "dataset": "00040",
    "unit": "Y in_vitro",
-   "rho": 0.5939169602927837,
-   "rep_ours": 0.761103842378966
-  },
-  {
-   "dataset": "00040",
-   "unit": "miRNA in_vitro",
-   "rho": -0.06989909403863408,
-   "rep_ours": 0.5711498795903966
+   "rho": 0.6307488740403825,
+   "rep_ours": 0.8612105114550341
   },
   {
    "dataset": "00040",
    "unit": "rRNA in_vitro",
-   "rho": 0.7665538753742525,
-   "rep_ours": 0.9196353685889114
+   "rho": 0.8069903043655223,
+   "rep_ours": 0.9179322370144636
   },
   {
    "dataset": "00040",
    "unit": "snRNA in_vitro",
-   "rho": 0.7467586663582323,
-   "rep_ours": 0.8040075956725281
+   "rho": 0.724610204829921,
+   "rep_ours": 0.7892952405513528
   },
   {
    "dataset": "00040",
    "unit": "snoRNA in_vitro",
-   "rho": 0.7702797202797202,
-   "rep_ours": 0.9822400221752277
+   "rho": 0.7631331362149856,
+   "rep_ours": 0.960995887181396
   },
   {
    "dataset": "00040",
    "unit": "tRNA in_vitro",
-   "rho": 0.5923490734237269,
-   "rep_ours": 0.7123861863637411
+   "rho": 0.5906770350087144,
+   "rep_ours": 0.7256044718930631
   }
  ],
  "structures": [
@@ -647,64 +635,64 @@
   {
    "dataset": "00040",
    "molecule": "5.8S rRNA, in vitro",
-   "rho": 0.8329883928365908,
+   "rho": 0.8192770248232827,
    "rep_ours": null,
    "rep_pub": null,
-   "auroc_ours": 0.6221238938053097,
+   "auroc_ours": 0.6483407079646017,
    "auroc_pub": 0.6795045045045045
   },
   {
    "dataset": "00040",
    "molecule": "5S rRNA, in vitro",
-   "rho": 0.7344594874520374,
+   "rho": 0.7502766725139224,
    "rep_ours": null,
    "rep_pub": null,
-   "auroc_ours": 0.7051020408163265,
+   "auroc_ours": 0.7097667638483965,
    "auroc_pub": 0.699160447761194
   },
   {
    "dataset": "00040",
    "molecule": "Y RNA, in vitro",
-   "rho": 0.7701835337216406,
+   "rho": 0.7835864772062587,
    "rep_ours": null,
    "rep_pub": null,
-   "auroc_ours": 0.7427536231884058,
+   "auroc_ours": 0.7394598155467721,
    "auroc_pub": 0.634954193093728
   },
   {
    "dataset": "00040",
    "molecule": "tRNA, in vitro",
-   "rho": 0.8503131707277277,
+   "rho": 0.8422722313796864,
    "rep_ours": null,
    "rep_pub": null,
-   "auroc_ours": 0.7513736263736264,
+   "auroc_ours": 0.7541208791208791,
    "auroc_pub": 0.7554945054945055
   },
   {
    "dataset": "00040",
    "molecule": "5.8S rRNA, in vivo",
-   "rho": 0.7535029320509857,
+   "rho": 0.8138368420722707,
    "rep_ours": null,
    "rep_pub": null,
-   "auroc_ours": 0.5289823008849558,
+   "auroc_ours": 0.5558628318584071,
    "auroc_pub": 0.6221846846846847
   },
   {
    "dataset": "00040",
    "molecule": "5S rRNA, in vivo",
-   "rho": 0.7701790388165495,
+   "rho": 0.7887343566225692,
    "rep_ours": null,
    "rep_pub": null,
-   "auroc_ours": 0.7708454810495626,
+   "auroc_ours": 0.7699708454810495,
    "auroc_pub": 0.8283582089552238
   },
   {
    "dataset": "00040",
    "molecule": "tRNA, in vivo",
-   "rho": 0.8708635860180597,
+   "rho": 0.8649338052408567,
    "rep_ours": null,
    "rep_pub": null,
-   "auroc_ours": 0.7902930402930403,
+   "auroc_ours": 0.777014652014652,
    "auroc_pub": 0.815018315018315
   },
   {

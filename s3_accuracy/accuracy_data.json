@@ -14,12 +14,13 @@
   }
  },
  "vs_rnaframework": {
-  "n": 17,
-  "median_diff": -0.0010999999999999899,
+  "n": 16,
+  "median_diff": -0.0021999999999999797,
   "min_diff": -0.04949999999999999,
-  "max_diff": 0.12849999999999995,
-  "pipeline_higher": 7,
-  "within_0.02": 11,
+  "max_diff": 0.06359999999999999,
+  "within_0.005": 5,
+  "pipeline_ahead": 5,
+  "pipeline_behind": 6,
   "rows": [
    {
     "ds": "00140",
@@ -92,15 +93,6 @@
     "auroc_pipeline": 0.8744,
     "auroc_other": 0.8909,
     "diff": -0.01650000000000007
-   },
-   {
-    "ds": "00035",
-    "group": "BY4741",
-    "structure": "URS00000D4623_559292__tRNA",
-    "n_common": 24,
-    "auroc_pipeline": 0.6464,
-    "auroc_other": 0.5179,
-    "diff": 0.12849999999999995
    },
    {
     "ds": "00035",
@@ -178,88 +170,89 @@
   "by_dataset": {
    "00025": -0.019550000000000012,
    "00140": -0.0034500000000000086,
-   "00035": 0.027200000000000002
+   "00035": 0.01905000000000001
   }
  },
  "vs_shapemapper": {
   "n": 14,
-  "median_diff": 0.0005500000000000504,
-  "min_diff": -0.047900000000000054,
-  "max_diff": 0.20000000000000007,
-  "pipeline_higher": 7,
-  "within_0.02": 4,
+  "median_diff": 0.025499999999999967,
+  "min_diff": -0.030000000000000027,
+  "max_diff": 0.13279999999999992,
+  "within_0.005": 2,
+  "pipeline_ahead": 9,
+  "pipeline_behind": 3,
   "rows": [
    {
     "ds": "00140",
     "group": "Escherichia_coli_K-12",
     "structure": "NC_000913.3__16S_rRNA",
-    "n_common": 112,
-    "auroc_pipeline": 0.7708,
-    "auroc_other": 0.8158,
-    "diff": -0.04499999999999993
+    "n_common": 676,
+    "auroc_pipeline": 0.7579,
+    "auroc_other": 0.7601,
+    "diff": -0.0021999999999999797
    },
    {
     "ds": "00140",
     "group": "Escherichia_coli_K-12",
     "structure": "NC_000913.3__23S_rRNA",
-    "n_common": 473,
-    "auroc_pipeline": 0.7961,
-    "auroc_other": 0.7366,
-    "diff": 0.0595
+    "n_common": 1340,
+    "auroc_pipeline": 0.7796,
+    "auroc_other": 0.6705,
+    "diff": 0.10909999999999997
    },
    {
     "ds": "00140",
     "group": "Escherichia_coli_K-12_Rif",
     "structure": "NC_000913.3__16S_rRNA",
-    "n_common": 112,
-    "auroc_pipeline": 0.7639,
-    "auroc_other": 0.8081,
-    "diff": -0.04420000000000002
+    "n_common": 676,
+    "auroc_pipeline": 0.754,
+    "auroc_other": 0.7247,
+    "diff": 0.029299999999999993
    },
    {
     "ds": "00140",
     "group": "Escherichia_coli_K-12_Rif",
     "structure": "NC_000913.3__23S_rRNA",
-    "n_common": 473,
-    "auroc_pipeline": 0.7923,
-    "auroc_other": 0.7347,
-    "diff": 0.057599999999999985
+    "n_common": 1340,
+    "auroc_pipeline": 0.776,
+    "auroc_other": 0.6468,
+    "diff": 0.12919999999999998
    },
    {
     "ds": "00140",
     "group": "Escherichia_coli_K-12_Rif_Spc",
     "structure": "NC_000913.3__16S_rRNA",
-    "n_common": 112,
-    "auroc_pipeline": 0.7685,
-    "auroc_other": 0.8164,
-    "diff": -0.047900000000000054
+    "n_common": 676,
+    "auroc_pipeline": 0.7626,
+    "auroc_other": 0.7409,
+    "diff": 0.02169999999999994
    },
    {
     "ds": "00140",
     "group": "Escherichia_coli_K-12_Rif_Spc",
     "structure": "NC_000913.3__23S_rRNA",
-    "n_common": 473,
-    "auroc_pipeline": 0.7933,
-    "auroc_other": 0.7386,
-    "diff": 0.05469999999999997
+    "n_common": 1340,
+    "auroc_pipeline": 0.7807,
+    "auroc_other": 0.6479,
+    "diff": 0.13279999999999992
    },
    {
     "ds": "00140",
     "group": "Escherichia_coli_K-12_invitro",
     "structure": "NC_000913.3__16S_rRNA",
-    "n_common": 112,
-    "auroc_pipeline": 0.8932,
-    "auroc_other": 0.9007,
-    "diff": -0.007499999999999951
+    "n_common": 676,
+    "auroc_pipeline": 0.895,
+    "auroc_other": 0.9015,
+    "diff": -0.00649999999999995
    },
    {
     "ds": "00140",
     "group": "Escherichia_coli_K-12_invitro",
     "structure": "NC_000913.3__23S_rRNA",
-    "n_common": 473,
-    "auroc_pipeline": 0.8604,
-    "auroc_other": 0.8654,
-    "diff": -0.004999999999999893
+    "n_common": 1340,
+    "auroc_pipeline": 0.8714,
+    "auroc_other": 0.8716,
+    "diff": -0.000200000000000089
    },
    {
     "ds": "00035",
@@ -292,10 +285,10 @@
     "ds": "00025",
     "group": "SARS-CoV-2_Leiden-0002_in_vitro",
     "structure": "Leiden0002_3UTR_ncbi",
-    "n_common": 218,
-    "auroc_pipeline": 0.7431,
-    "auroc_other": 0.7563,
-    "diff": -0.01319999999999999
+    "n_common": 351,
+    "auroc_pipeline": 0.7225,
+    "auroc_other": 0.7279,
+    "diff": -0.00539999999999996
    },
    {
     "ds": "00025",
@@ -310,15 +303,15 @@
     "ds": "00025",
     "group": "SARS-CoV-2_Leiden-0002_in_vitro",
     "structure": "Leiden0002_s2m_ncbi",
-    "n_common": 10,
-    "auroc_pipeline": 0.92,
-    "auroc_other": 0.72,
-    "diff": 0.20000000000000007
+    "n_common": 43,
+    "auroc_pipeline": 0.8026,
+    "auroc_other": 0.7588,
+    "diff": 0.04379999999999995
    }
   ],
   "by_dataset": {
-   "00025": -0.01319999999999999,
-   "00140": -0.006249999999999922,
+   "00025": -0.00539999999999996,
+   "00140": 0.025499999999999967,
    "00035": 0.05559999999999998
   }
  }

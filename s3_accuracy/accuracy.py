@@ -101,8 +101,8 @@ def panel_roc(ax):
 
 
 def scatter(ax, other, label, color):
-    # AUROC of both tools over the positions both report, so the two are compared on the same bases without a coverage rule
-    d = pairs[(pairs.other == other) & pairs.ds.isin(SHAPE)].dropna(subset=["auroc_pipeline", "auroc_other"])
+    # AUROC of both tools over the positions both report, for structures passing the S4 rules (>= 70% readable bases in every replicate, one copy per family)
+    d = pairs[(pairs.other == other) & pairs.ds.isin(SHAPE) & (pairs.passes == 1)].dropna(subset=["auroc_pipeline", "auroc_other"])
     lims = (0.42, 0.97)
     ax.plot(lims, lims, color=MUTED, lw=0.6, ls=(0, (3, 2)), zorder=1)
     for ds, mk in SHAPE.items():
@@ -121,7 +121,7 @@ def scatter(ax, other, label, color):
     ax.set_axisbelow(True)
     tidy(ax)
     return {"n": int(len(d)), "median_diff": float(diff.median()), "min_diff": float(diff.min()), "max_diff": float(diff.max()),
-            "pipeline_higher": int((diff > 0).sum()), "within_0.02": int((diff.abs() <= 0.02).sum()),
+            "within_0.005": int((diff.abs() <= 0.005).sum()), "pipeline_ahead": int((diff > 0.005).sum()), "pipeline_behind": int((diff < -0.005).sum()),
             "rows": d.assign(diff=diff)[["ds", "group", "structure", "n_common", "auroc_pipeline", "auroc_other", "diff"]].to_dict("records"),
             "by_dataset": {ds: float((d[d.ds == ds].auroc_pipeline - d[d.ds == ds].auroc_other).median()) for ds in SHAPE if (d.ds == ds).any()}}
 
@@ -141,11 +141,16 @@ def left_edge(fig, a):
 fig = plt.figure(figsize=(7.1, 2.35))
 top = fig.add_gridspec(1, 4, width_ratios=[1, 1, 1, 0.55], wspace=0.42, left=0.07, right=0.99, top=0.86, bottom=0.17)
 ax = {"roc": fig.add_subplot(top[0]), "rf": fig.add_subplot(top[1]), "sm": fig.add_subplot(top[2]), "leg": fig.add_subplot(top[3])}
+# b sits a little further from a
+for k in ("rf", "sm"):
+    p = ax[k].get_position()
+    ax[k].set_position([p.x0 + 0.03, p.y0, p.width, p.height])
 data = {"roc_example": panel_roc(ax["roc"]),
         "vs_rnaframework": scatter(ax["rf"], "rnaframework", "RNA Framework", RF),
         "vs_shapemapper": scatter(ax["sm"], "shapemapper", "ShapeMapper 2", SM)}
 ax["leg"].axis("off")
-l1 = ax["leg"].legend(handles=[Line2D([], [], marker=mk, ls="", mec=col, mfc=col, ms=4.5, label=lab) for _, lab, col, mk in TOOLS],
+# tools as lines, as in panel a, so their legend does not reuse the dataset marker shapes of panel b
+l1 = ax["leg"].legend(handles=[Line2D([], [], color=col, lw=1.6, label=lab) for _, lab, col, _ in TOOLS],
                       loc="upper left", bbox_to_anchor=(0, 1.0), title="tool", title_fontsize=6, frameon=False, fontsize=6,
                       handletextpad=0.4, alignment="left")
 ax["leg"].add_artist(l1)

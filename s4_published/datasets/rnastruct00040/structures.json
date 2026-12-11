@@ -9,9 +9,9 @@
   "ours_values": 70,
   "pub_values": 63,
   "both_values": 62,
-  "auroc_ours": 0.5727040816326531,
+  "auroc_ours": 0.6147959183673469,
   "auroc_pub": 0.7401247401247402,
-  "spearman": 0.1897825600650965
+  "spearman": 0.33771319128305705
  },
  {
   "group": "in_vivo",
@@ -19,13 +19,13 @@
   "cls": "tRNA",
   "published": "tRNA_Lys-TTT-6-1",
   "length": 73,
-  "rdat_nan": 12,
-  "ours_values": 61,
+  "rdat_nan": 21,
+  "ours_values": 52,
   "pub_values": 33,
   "both_values": 32,
-  "auroc_ours": 0.6829004329004329,
+  "auroc_ours": 0.7691154422788605,
   "auroc_pub": 0.8602941176470589,
-  "spearman": 0.25550381864475813
+  "spearman": 0.6451817601564197
  },
  {
   "group": "in_vivo",
@@ -33,13 +33,13 @@
   "cls": "tRNA",
   "published": "tRNA_Thr-TGT-5-1",
   "length": 73,
-  "rdat_nan": 22,
-  "ours_values": 51,
+  "rdat_nan": 24,
+  "ours_values": 49,
   "pub_values": 46,
-  "both_values": 46,
-  "auroc_ours": 0.7029780564263323,
+  "both_values": 45,
+  "auroc_ours": 0.7213804713804713,
   "auroc_pub": 0.7615384615384615,
-  "spearman": 0.5475788298480112
+  "spearman": 0.5575916114505476
  },
  {
   "group": "in_vivo",
@@ -47,13 +47,13 @@
   "cls": "tRNA",
   "published": "tRNA_Thr-TGT-2-1",
   "length": 73,
-  "rdat_nan": 24,
-  "ours_values": 49,
+  "rdat_nan": 27,
+  "ours_values": 46,
   "pub_values": 32,
-  "both_values": 32,
-  "auroc_ours": 0.7103448275862069,
+  "both_values": 29,
+  "auroc_ours": 0.6527777777777778,
   "auroc_pub": 0.7341269841269841,
-  "spearman": 0.5751480368523734
+  "spearman": 0.5602693631856193
  },
  {
   "group": "in_vivo",
@@ -61,13 +61,13 @@
   "cls": "tRNA",
   "published": "tRNA_Thr-AGT-1-1",
   "length": 74,
-  "rdat_nan": 36,
-  "ours_values": 38,
+  "rdat_nan": 37,
+  "ours_values": 37,
   "pub_values": 31,
   "both_values": 31,
-  "auroc_ours": 0.4588068181818182,
+  "auroc_ours": 0.5666666666666667,
   "auroc_pub": 0.65,
-  "spearman": 0.6869768685428189
+  "spearman": 0.6394214812760238
  },
  {
   "group": "in_vivo",
@@ -79,7 +79,7 @@
   "ours_values": 53,
   "pub_values": 17,
   "both_values": 17,
-  "auroc_ours": 0.6014492753623188,
+  "auroc_ours": 0.5978260869565217,
   "auroc_pub": 0.5142857142857142,
   "spearman": NaN
  },
@@ -93,9 +93,9 @@
   "ours_values": 67,
   "pub_values": 61,
   "both_values": 59,
-  "auroc_ours": 0.575046904315197,
+  "auroc_ours": 0.6083489681050657,
   "auroc_pub": 0.7388888888888889,
-  "spearman": 0.510630757694795
+  "spearman": 0.5188727669519944
  },
  {
   "group": "in_vivo",
@@ -103,13 +103,13 @@
   "cls": "tRNA",
   "published": "tRNA_rna88408",
   "length": 73,
-  "rdat_nan": 5,
-  "ours_values": 68,
+  "rdat_nan": 16,
+  "ours_values": 57,
   "pub_values": 29,
-  "both_values": 28,
-  "auroc_ours": 0.46657633242999097,
+  "both_values": 27,
+  "auroc_ours": 0.601875,
   "auroc_pub": 0.7285714285714285,
-  "spearman": 0.21265153136965065
+  "spearman": 0.15433527388501236
  },
  {
   "group": "in_vivo",
@@ -117,13 +117,13 @@
   "cls": "tRNA",
   "published": "tRNA_Arg-CCT-1-1",
   "length": 73,
-  "rdat_nan": 6,
-  "ours_values": 67,
+  "rdat_nan": 16,
+  "ours_values": 57,
   "pub_values": 36,
-  "both_values": 36,
-  "auroc_ours": 0.6285178236397748,
+  "both_values": 34,
+  "auroc_ours": 0.683125,
   "auroc_pub": 0.8606811145510835,
-  "spearman": 0.3131686732804576
+  "spearman": 0.48112745223340364
  },
  {
   "group": "in_vivo",
@@ -131,13 +131,13 @@
   "cls": "tRNA",
   "published": "tRNA_Thr-CGT-2-1",
   "length": 72,
-  "rdat_nan": 8,
-  "ours_values": 64,
+  "rdat_nan": 12,
+  "ours_values": 60,
   "pub_values": 36,
   "both_values": 35,
-  "auroc_ours": 0.5692307692307692,
+  "auroc_ours": 0.6028571428571429,
   "auroc_pub": 0.684375,
-  "spearman": 0.43437456652509426
+  "spearman": 0.37967773863599286
  },
  {
   "group": "in_vivo",
@@ -145,13 +145,13 @@
   "cls": "tRNA",
   "published": "tRNA_Cys-GCA-4-1",
   "length": 72,
-  "rdat_nan": 38,
-  "ours_values": 34,
+  "rdat_nan": 41,
+  "ours_values": 31,
   "pub_values": 30,
   "both_values": 28,
-  "auroc_ours": 0.6886446886446886,
+  "auroc_ours": 0.7127192982456141,
   "auroc_pub": 0.669683257918552,
-  "spearman": 0.1612185218748888
+  "spearman": 0.3194140893696963
  },
  {
   "group": "in_vivo",
@@ -159,13 +159,13 @@
   "cls": "tRNA",
   "published": "tRNA_Arg-TCG-1-1",
   "length": 73,
-  "rdat_nan": 5,
-  "ours_values": 68,
+  "rdat_nan": 14,
+  "ours_values": 59,
   "pub_values": 58,
-  "both_values": 57,
-  "auroc_ours": 0.6932234432234432,
+  "both_values": 56,
+  "auroc_ours": 0.5976470588235294,
   "auroc_pub": 0.7551515151515151,
-  "spearman": 0.4109806893902295
+  "spearman": 0.47166525891787126
  },
  {
   "group": "in_vivo",
@@ -177,9 +177,9 @@
   "ours_values": 68,
   "pub_values": 64,
   "both_values": 62,
-  "auroc_ours": 0.6002710027100271,
+  "auroc_ours": 0.6761517615176151,
   "auroc_pub": 0.7037037037037037,
-  "spearman": 0.40205934854746034
+  "spearman": 0.503537582377524
  },
  {
   "group": "in_vivo",
@@ -191,9 +191,9 @@
   "ours_values": 66,
   "pub_values": 63,
   "both_values": 60,
-  "auroc_ours": 0.8038461538461539,
+  "auroc_ours": 0.8346153846153846,
   "auroc_pub": 0.6903292181069959,
-  "spearman": 0.20889756872374157
+  "spearman": 0.42633909989667806
  },
  {
   "group": "in_vivo",
@@ -201,13 +201,13 @@
   "cls": "tRNA",
   "published": "tRNA_Arg-TCG-5-1",
   "length": 73,
-  "rdat_nan": 29,
-  "ours_values": 44,
+  "rdat_nan": 32,
+  "ours_values": 41,
   "pub_values": 39,
   "both_values": 38,
-  "auroc_ours": 0.6207264957264957,
+  "auroc_ours": 0.6413043478260869,
   "auroc_pub": 0.6871657754010695,
-  "spearman": 0.6481402050659117
+  "spearman": 0.7527284587250591
  },
  {
   "group": "in_vivo",
@@ -215,13 +215,13 @@
   "cls": "tRNA",
   "published": "tRNA_Ala-TGC-1-1",
   "length": 72,
-  "rdat_nan": 8,
-  "ours_values": 64,
+  "rdat_nan": 9,
+  "ours_values": 63,
   "pub_values": 61,
   "both_values": 57,
-  "auroc_ours": 0.5302564102564102,
+  "auroc_ours": 0.6004273504273504,
   "auroc_pub": 0.7455555555555555,
-  "spearman": 0.29921218236759833
+  "spearman": 0.4952207518518948
  },
  {
   "group": "in_vivo",
@@ -233,9 +233,9 @@
   "ours_values": 65,
   "pub_values": 58,
   "both_values": 55,
-  "auroc_ours": 0.4442800788954635,
+  "auroc_ours": 0.6607495069033531,
   "auroc_pub": 0.6868686868686869,
-  "spearman": 0.18220252493945255
+  "spearman": 0.46383952471822726
  },
  {
   "group": "in_vivo",
@@ -247,9 +247,9 @@
   "ours_values": 67,
   "pub_values": 58,
   "both_values": 57,
-  "auroc_ours": 0.575984990619137,
+  "auroc_ours": 0.7204502814258912,
   "auroc_pub": 0.7222222222222222,
-  "spearman": 0.2910991148931872
+  "spearman": 0.5449918890842717
  },
  {
   "group": "in_vivo",
@@ -261,9 +261,9 @@
   "ours_values": 69,
   "pub_values": 62,
   "both_values": 60,
-  "auroc_ours": 0.5718694885361552,
+  "auroc_ours": 0.591710758377425,
   "auroc_pub": 0.7848648648648648,
-  "spearman": 0.507916603637042
+  "spearman": 0.706183388520022
  },
  {
   "group": "in_vivo",
@@ -275,9 +275,9 @@
   "ours_values": 65,
   "pub_values": 62,
   "both_values": 61,
-  "auroc_ours": 0.613,
+  "auroc_ours": 0.732,
   "auroc_pub": 0.7264864864864865,
-  "spearman": 0.43807098076556716
+  "spearman": 0.5952992896072905
  },
  {
   "group": "in_vivo",
@@ -289,9 +289,9 @@
   "ours_values": 65,
   "pub_values": 61,
   "both_values": 58,
-  "auroc_ours": 0.5894308943089431,
+  "auroc_ours": 0.6107723577235772,
   "auroc_pub": 0.61,
-  "spearman": 0.3364964489815644
+  "spearman": 0.41533348274480647
  },
  {
   "group": "in_vivo",
@@ -299,13 +299,13 @@
   "cls": "tRNA",
   "published": "tRNA_rna7134",
   "length": 73,
-  "rdat_nan": 5,
-  "ours_values": 68,
+  "rdat_nan": 6,
+  "ours_values": 67,
   "pub_values": 64,
-  "both_values": 62,
-  "auroc_ours": 0.45889792231255644,
+  "both_values": 61,
+  "auroc_ours": 0.6078703703703704,
   "auroc_pub": 0.7587587587587588,
-  "spearman": 0.14054123489980436
+  "spearman": 0.3657854523358364
  },
  {
   "group": "in_vivo",
@@ -313,13 +313,13 @@
   "cls": "tRNA",
   "published": "tRNA_Asn-GTT-2-1",
   "length": 74,
-  "rdat_nan": 12,
-  "ours_values": 62,
+  "rdat_nan": 17,
+  "ours_values": 57,
   "pub_values": 43,
   "both_values": 40,
-  "auroc_ours": 0.5902702702702702,
+  "auroc_ours": 0.5795454545454546,
   "auroc_pub": 0.7511111111111111,
-  "spearman": 0.24070691982085518
+  "spearman": 0.4039687357560418
  },
  {
   "group": "in_vivo",
@@ -331,9 +331,9 @@
   "ours_values": 68,
   "pub_values": 64,
   "both_values": 62,
-  "auroc_ours": 0.6314363143631436,
+  "auroc_ours": 0.6716350496838301,
   "auroc_pub": 0.7387387387387387,
-  "spearman": 0.41809543571921215
+  "spearman": 0.5067602171502628
  },
  {
   "group": "in_vivo",
@@ -341,13 +341,13 @@
   "cls": "tRNA",
   "published": "tRNA_Arg-TCG-3-1",
   "length": 73,
-  "rdat_nan": 5,
-  "ours_values": 68,
+  "rdat_nan": 10,
+  "ours_values": 63,
   "pub_values": 63,
-  "both_values": 62,
-  "auroc_ours": 0.6813186813186813,
+  "both_values": 60,
+  "auroc_ours": 0.6964656964656964,
   "auroc_pub": 0.7432432432432432,
-  "spearman": 0.48862965279689263
+  "spearman": 0.5681699600578869
  },
  {
   "group": "in_vivo",
@@ -359,9 +359,9 @@
   "ours_values": 68,
   "pub_values": 63,
   "both_values": 62,
-  "auroc_ours": 0.5984643179765131,
+  "auroc_ours": 0.6761517615176151,
   "auroc_pub": 0.8220164609053497,
-  "spearman": 0.030838681303207743
+  "spearman": 0.12686845785038664
  },
  {
   "group": "in_vivo",
@@ -369,13 +369,13 @@
   "cls": "tRNA",
   "published": "tRNA_Trp-CCA-2-1",
   "length": 72,
-  "rdat_nan": 6,
-  "ours_values": 66,
+  "rdat_nan": 14,
+  "ours_values": 58,
   "pub_values": 61,
-  "both_values": 59,
-  "auroc_ours": 0.6399038461538461,
+  "both_values": 56,
+  "auroc_ours": 0.6678787878787878,
   "auroc_pub": 0.7781531531531531,
-  "spearman": 0.10832013221603026
+  "spearman": 0.22241570567867439
  },
  {
   "group": "in_vivo",
@@ -387,9 +387,9 @@
   "ours_values": 52,
   "pub_values": 49,
   "both_values": 48,
-  "auroc_ours": 0.5333333333333333,
+  "auroc_ours": 0.656060606060606,
   "auroc_pub": 0.702020202020202,
-  "spearman": 0.25985049654787395
+  "spearman": 0.557397878190676
  },
  {
   "group": "in_vivo",
@@ -397,13 +397,13 @@
   "cls": "tRNA",
   "published": "tRNA_Trp-CCA-4-1",
   "length": 72,
-  "rdat_nan": 29,
-  "ours_values": 43,
+  "rdat_nan": 32,
+  "ours_values": 40,
   "pub_values": 62,
-  "both_values": 42,
-  "auroc_ours": 0.6731601731601732,
+  "both_values": 39,
+  "auroc_ours": 0.5927318295739349,
   "auroc_pub": 0.7297297297297297,
-  "spearman": 0.392259088245798
+  "spearman": 0.40741309676886023
  },
  {
   "group": "in_vivo",
@@ -415,9 +415,9 @@
   "ours_values": 66,
   "pub_values": 41,
   "both_values": 39,
-  "auroc_ours": 0.5892682926829268,
+  "auroc_ours": 0.6848780487804879,
   "auroc_pub": 0.7916666666666666,
-  "spearman": 0.17142865941571916
+  "spearman": 0.46997474378782556
  },
  {
   "group": "in_vivo",
@@ -429,9 +429,9 @@
   "ours_values": 69,
   "pub_values": 64,
   "both_values": 63,
-  "auroc_ours": 0.5975609756097561,
+  "auroc_ours": 0.64198606271777,
   "auroc_pub": 0.6826826826826827,
-  "spearman": 0.5675769396472157
+  "spearman": 0.6487196619744533
  },
  {
   "group": "in_vivo",
@@ -439,13 +439,13 @@
   "cls": "tRNA",
   "published": "tRNA_Met-CAT-2-1",
   "length": 73,
-  "rdat_nan": 27,
-  "ours_values": 46,
+  "rdat_nan": 30,
+  "ours_values": 43,
   "pub_values": 36,
   "both_values": 36,
-  "auroc_ours": 0.6169590643274854,
+  "auroc_ours": 0.6600877192982456,
   "auroc_pub": 0.7546875,
-  "spearman": 0.6449121465375603
+  "spearman": 0.6761052848803082
  },
  {
   "group": "in_vivo",
@@ -453,13 +453,13 @@
   "cls": "tRNA",
   "published": "tRNA_Trp-CCA-1-1",
   "length": 72,
-  "rdat_nan": 10,
-  "ours_values": 62,
+  "rdat_nan": 13,
+  "ours_values": 59,
   "pub_values": 56,
-  "both_values": 54,
-  "auroc_ours": 0.6736111111111112,
+  "both_values": 53,
+  "auroc_ours": 0.7517647058823529,
   "auroc_pub": 0.72265625,
-  "spearman": 0.3956099267495574
+  "spearman": 0.6483762048789393
  },
  {
   "group": "in_vivo",
@@ -471,9 +471,9 @@
   "ours_values": 68,
   "pub_values": 62,
   "both_values": 61,
-  "auroc_ours": 0.6352678571428572,
+  "auroc_ours": 0.6611607142857143,
   "auroc_pub": 0.6878306878306878,
-  "spearman": 0.4959846878288087
+  "spearman": 0.6714010175974263
  },
  {
   "group": "in_vivo",
@@ -485,9 +485,9 @@
   "ours_values": 51,
   "pub_values": 50,
   "both_values": 47,
-  "auroc_ours": 0.4976190476190476,
+  "auroc_ours": 0.623015873015873,
   "auroc_pub": 0.7294685990338164,
-  "spearman": 0.1728236825235052
+  "spearman": 0.3723152524639819
  },
  {
   "group": "in_vivo",
@@ -498,10 +498,10 @@
   "rdat_nan": 6,
   "ours_values": 67,
   "pub_values": 63,
-  "both_values": 60,
-  "auroc_ours": 0.6685185185185185,
+  "both_values": 59,
+  "auroc_ours": 0.7824074074074074,
   "auroc_pub": 0.8024691358024691,
-  "spearman": 0.26971630718087763
+  "spearman": 0.5985543253675886
  },
  {
   "group": "in_vivo",
@@ -509,13 +509,13 @@
   "cls": "tRNA",
   "published": "tRNA_Met-CAT-3-1",
   "length": 73,
-  "rdat_nan": 27,
-  "ours_values": 46,
+  "rdat_nan": 30,
+  "ours_values": 43,
   "pub_values": 59,
-  "both_values": 43,
-  "auroc_ours": 0.645224171539961,
+  "both_values": 40,
+  "auroc_ours": 0.6567982456140351,
   "auroc_pub": 0.6130536130536131,
-  "spearman": 0.6094142006556612
+  "spearman": 0.624279156055724
  },
  {
   "group": "in_vivo",
@@ -527,9 +527,9 @@
   "ours_values": 60,
   "pub_values": 59,
   "both_values": 57,
-  "auroc_ours": 0.79296875,
+  "auroc_ours": 0.8058035714285714,
   "auroc_pub": 0.7569444444444444,
-  "spearman": 0.782227268384558
+  "spearman": 0.7569650254824285
  },
  {
   "group": "in_vivo",
@@ -541,9 +541,9 @@
   "ours_values": 69,
   "pub_values": 65,
   "both_values": 63,
-  "auroc_ours": 0.5035273368606702,
+  "auroc_ours": 0.6759259259259259,
   "auroc_pub": 0.7094594594594594,
-  "spearman": 0.15096377280045167
+  "spearman": 0.5409648208530837
  },
  {
   "group": "in_vivo",
@@ -551,13 +551,13 @@
   "cls": "tRNA",
   "published": "tRNA_Arg-CCT-4-1",
   "length": 73,
-  "rdat_nan": 6,
-  "ours_values": 67,
+  "rdat_nan": 17,
+  "ours_values": 56,
   "pub_values": 64,
-  "both_values": 61,
-  "auroc_ours": 0.649537037037037,
+  "both_values": 53,
+  "auroc_ours": 0.7185897435897436,
   "auroc_pub": 0.7867867867867868,
-  "spearman": 0.4497876461210412
+  "spearman": 0.5669917765689463
  },
  {
   "group": "in_vivo",
@@ -565,13 +565,13 @@
   "cls": "tRNA",
   "published": "tRNA_Ala-CGC-3-1",
   "length": 72,
-  "rdat_nan": 41,
-  "ours_values": 31,
+  "rdat_nan": 45,
+  "ours_values": 27,
   "pub_values": 45,
-  "both_values": 26,
-  "auroc_ours": 0.706140350877193,
+  "both_values": 22,
+  "auroc_ours": 0.7808641975308642,
   "auroc_pub": 0.5748987854251012,
-  "spearman": 0.1323152317994572
+  "spearman": 0.24970963328853615
  },
  {
   "group": "in_vivo",
@@ -583,9 +583,9 @@
   "ours_values": 67,
   "pub_values": 62,
   "both_values": 60,
-  "auroc_ours": 0.5712945590994372,
+  "auroc_ours": 0.7157598499061913,
   "auroc_pub": 0.6720085470085471,
-  "spearman": 0.2547498958085675
+  "spearman": 0.6134818241662244
  },
  {
   "group": "in_vivo",
@@ -593,13 +593,13 @@
   "cls": "tRNA",
   "published": "tRNA_Ala-TGC-6-1",
   "length": 72,
-  "rdat_nan": 44,
-  "ours_values": 28,
+  "rdat_nan": 45,
+  "ours_values": 27,
   "pub_values": 24,
   "both_values": 23,
-  "auroc_ours": 0.5055555555555555,
+  "auroc_ours": 0.6411764705882353,
   "auroc_pub": 0.6074074074074074,
-  "spearman": -0.3913935523350794
+  "spearman": -0.028526553259624887
  },
  {
   "group": "in_vivo",
@@ -607,13 +607,13 @@
   "cls": "tRNA",
   "published": "tRNA_Ser-AGA-1-1",
   "length": 82,
-  "rdat_nan": 11,
-  "ours_values": 71,
+  "rdat_nan": 15,
+  "ours_values": 67,
   "pub_values": 22,
   "both_values": 21,
-  "auroc_ours": 0.6806891025641025,
+  "auroc_ours": 0.6488413547237076,
   "auroc_pub": 0.6,
-  "spearman": -0.06962533213807058
+  "spearman": -0.24632169100269796
  },
  {
   "group": "in_vivo",
@@ -621,13 +621,13 @@
   "cls": "tRNA",
   "published": "tRNA_Glu-TTC-1-1",
   "length": 72,
-  "rdat_nan": 21,
-  "ours_values": 51,
+  "rdat_nan": 22,
+  "ours_values": 50,
   "pub_values": 48,
   "both_values": 46,
-  "auroc_ours": 0.5830721003134797,
+  "auroc_ours": 0.6420361247947455,
   "auroc_pub": 0.6649029982363316,
-  "spearman": 0.45273477471186313
+  "spearman": 0.5774529712663489
  },
  {
   "group": "in_vivo",
@@ -635,13 +635,13 @@
   "cls": "tRNA",
   "published": "tRNA_Arg-CCG-1-1",
   "length": 73,
-  "rdat_nan": 5,
-  "ours_values": 68,
+  "rdat_nan": 9,
+  "ours_values": 64,
   "pub_values": 63,
-  "both_values": 62,
-  "auroc_ours": 0.6456043956043956,
+  "both_values": 61,
+  "auroc_ours": 0.6568825910931174,
   "auroc_pub": 0.7058212058212058,
-  "spearman": 0.44788984345605404
+  "spearman": 0.6089661503635271
  },
  {
   "group": "in_vivo",
@@ -653,9 +653,9 @@
   "ours_values": 68,
   "pub_values": 64,
   "both_values": 62,
-  "auroc_ours": 0.5844625112917796,
+  "auroc_ours": 0.6111111111111112,
   "auroc_pub": 0.7007007007007007,
-  "spearman": 0.49434789079921826
+  "spearman": 0.598412031335609
  },
  {
   "group": "in_vivo",
@@ -667,9 +667,9 @@
   "ours_values": 68,
   "pub_values": 63,
   "both_values": 61,
-  "auroc_ours": 0.6388392857142857,
+  "auroc_ours": 0.7089285714285715,
   "auroc_pub": 0.7129629629629629,
-  "spearman": 0.5260287999826238
+  "spearman": 0.5910189140991206
  },
  {
   "group": "in_vivo",
@@ -681,9 +681,9 @@
   "ours_values": 59,
   "pub_values": 63,
   "both_values": 49,
-  "auroc_ours": 0.6770114942528735,
+  "auroc_ours": 0.6948275862068966,
   "auroc_pub": 0.6181818181818182,
-  "spearman": 0.36539801169600983
+  "spearman": 0.4298657500065094
  },
  {
   "group": "in_vivo",
@@ -691,11 +691,11 @@
   "cls": "tRNA",
   "published": "tRNA_Ser-CGA-4-1",
   "length": 82,
-  "rdat_nan": 55,
-  "ours_values": 27,
+  "rdat_nan": 62,
+  "ours_values": 20,
   "pub_values": 19,
   "both_values": 16,
-  "auroc_ours": 0.618421052631579,
+  "auroc_ours": 0.625,
   "auroc_pub": 0.4772727272727273,
   "spearman": NaN
  },
@@ -709,23 +709,9 @@
   "ours_values": 30,
   "pub_values": 60,
   "both_values": 25,
-  "auroc_ours": 0.5717703349282297,
+  "auroc_ours": 0.8516746411483254,
   "auroc_pub": 0.6423611111111112,
-  "spearman": 0.4376257563574312
- },
- {
-  "group": "in_vivo",
-  "structure": "URS000064F320_9606__tRNA",
-  "cls": "tRNA",
-  "published": "tRNA_Gln-CTG-6-1",
-  "length": 72,
-  "rdat_nan": 20,
-  "ours_values": 52,
-  "pub_values": 36,
-  "both_values": 35,
-  "auroc_ours": 0.5622119815668203,
-  "auroc_pub": 0.725,
-  "spearman": 0.3401252082010163
+  "spearman": 0.7325472983139407
  },
  {
   "group": "in_vivo",
@@ -737,9 +723,9 @@
   "ours_values": 70,
   "pub_values": 64,
   "both_values": 63,
-  "auroc_ours": 0.5888605442176871,
+  "auroc_ours": 0.6343537414965986,
   "auroc_pub": 0.6386386386386387,
-  "spearman": 0.5774328948398277
+  "spearman": 0.5866459374542727
  },
  {
   "group": "in_vivo",
@@ -751,9 +737,9 @@
   "ours_values": 28,
   "pub_values": 45,
   "both_values": 25,
-  "auroc_ours": 0.631578947368421,
+  "auroc_ours": 0.8362573099415205,
   "auroc_pub": 0.6903292181069959,
-  "spearman": 0.47857646841961254
+  "spearman": 0.6030932983672427
  },
  {
   "group": "in_vivo",
@@ -765,9 +751,9 @@
   "ours_values": 51,
   "pub_values": 48,
   "both_values": 47,
-  "auroc_ours": 0.5822981366459627,
+  "auroc_ours": 0.5753105590062112,
   "auroc_pub": 0.6940559440559441,
-  "spearman": 0.5556840559883902
+  "spearman": 0.6051125115636808
  },
  {
   "group": "in_vivo",
@@ -779,9 +765,9 @@
   "ours_values": 31,
   "pub_values": 22,
   "both_values": 22,
-  "auroc_ours": 0.5977272727272728,
+  "auroc_ours": 0.7454545454545455,
   "auroc_pub": 0.6666666666666666,
-  "spearman": 0.24852678799870268
+  "spearman": 0.5676362835786434
  },
  {
   "group": "in_vivo",
@@ -789,13 +775,13 @@
   "cls": "tRNA",
   "published": "tRNA_Leu-TAG-3-1",
   "length": 82,
-  "rdat_nan": 6,
-  "ours_values": 76,
+  "rdat_nan": 11,
+  "ours_values": 71,
   "pub_values": 71,
-  "both_values": 69,
-  "auroc_ours": 0.6717770034843206,
+  "both_values": 67,
+  "auroc_ours": 0.6738095238095239,
   "auroc_pub": 0.6904761904761905,
-  "spearman": 0.685126321631702
+  "spearman": 0.6566883326050498
  },
  {
   "group": "in_vivo",
@@ -807,9 +793,9 @@
   "ours_values": 70,
   "pub_values": 64,
   "both_values": 64,
-  "auroc_ours": 0.5676020408163265,
+  "auroc_ours": 0.6556122448979592,
   "auroc_pub": 0.6946946946946947,
-  "spearman": 0.4454572906694998
+  "spearman": 0.6905562057372208
  },
  {
   "group": "in_vivo",
@@ -821,9 +807,9 @@
   "ours_values": 63,
   "pub_values": 41,
   "both_values": 36,
-  "auroc_ours": 0.6133056133056133,
+  "auroc_ours": 0.6299376299376299,
   "auroc_pub": 0.5980861244019139,
-  "spearman": 0.16846931129550316
+  "spearman": 0.22429032706759353
  },
  {
   "group": "in_vivo",
@@ -835,9 +821,9 @@
   "ours_values": 69,
   "pub_values": 63,
   "both_values": 63,
-  "auroc_ours": 0.48192239858906527,
+  "auroc_ours": 0.5171957671957672,
   "auroc_pub": 0.6465696465696466,
-  "spearman": 0.15113522009019398
+  "spearman": 0.3712095139748896
  },
  {
   "group": "in_vivo",
@@ -849,9 +835,9 @@
   "ours_values": 72,
   "pub_values": 70,
   "both_values": 65,
-  "auroc_ours": 0.6853715170278638,
+  "auroc_ours": 0.7143962848297214,
   "auroc_pub": 0.6195918367346939,
-  "spearman": 0.6038935468532517
+  "spearman": 0.6779730008151946
  },
  {
   "group": "in_vivo",
@@ -859,13 +845,13 @@
   "cls": "tRNA",
   "published": "tRNA_Val-AAC-6-1",
   "length": 72,
-  "rdat_nan": 46,
-  "ours_values": 26,
+  "rdat_nan": 48,
+  "ours_values": 24,
   "pub_values": 23,
   "both_values": 23,
-  "auroc_ours": 0.65625,
+  "auroc_ours": 0.7071428571428572,
   "auroc_pub": 0.7461538461538462,
-  "spearman": 0.34849152652685983
+  "spearman": 0.27611652567567435
  },
  {
   "group": "in_vivo",
@@ -877,9 +863,9 @@
   "ours_values": 67,
   "pub_values": 63,
   "both_values": 61,
-  "auroc_ours": 0.7166979362101313,
+  "auroc_ours": 0.726078799249531,
   "auroc_pub": 0.7839506172839507,
-  "spearman": 0.5858070378905029
+  "spearman": 0.6098373714553962
  },
  {
   "group": "in_vivo",
@@ -887,13 +873,13 @@
   "cls": "tRNA",
   "published": "tRNA_rna51710",
   "length": 83,
-  "rdat_nan": 12,
-  "ours_values": 71,
+  "rdat_nan": 11,
+  "ours_values": 72,
   "pub_values": 69,
-  "both_values": 68,
-  "auroc_ours": 0.6468253968253969,
+  "both_values": 69,
+  "auroc_ours": 0.7108108108108108,
   "auroc_pub": 0.6199324324324325,
-  "spearman": 0.5001454109752936
+  "spearman": 0.5310768711339543
  },
  {
   "group": "in_vivo",
@@ -901,13 +887,13 @@
   "cls": "tRNA",
   "published": "tRNA_rna51505",
   "length": 84,
-  "rdat_nan": 7,
-  "ours_values": 77,
+  "rdat_nan": 13,
+  "ours_values": 71,
   "pub_values": 65,
   "both_values": 62,
-  "auroc_ours": 0.6744579945799458,
+  "auroc_ours": 0.7035714285714286,
   "auroc_pub": 0.6727799227799228,
-  "spearman": 0.6192256245752544
+  "spearman": 0.7298713398432503
  },
  {
   "group": "in_vivo",
@@ -919,9 +905,9 @@
   "ours_values": 67,
   "pub_values": 63,
   "both_values": 61,
-  "auroc_ours": 0.6324074074074074,
+  "auroc_ours": 0.7703703703703704,
   "auroc_pub": 0.7645530145530145,
-  "spearman": 0.1453421944204346
+  "spearman": 0.35954624780054384
  },
  {
   "group": "in_vivo",
@@ -929,13 +915,13 @@
   "cls": "tRNA",
   "published": "tRNA_Ala-AGC-12-1",
   "length": 73,
-  "rdat_nan": 9,
-  "ours_values": 64,
+  "rdat_nan": 46,
+  "ours_values": 27,
   "pub_values": 40,
-  "both_values": 37,
-  "auroc_ours": 0.6859375,
+  "both_values": 23,
+  "auroc_ours": 0.7006172839506173,
   "auroc_pub": 0.7578125,
-  "spearman": 0.46961957695047307
+  "spearman": 0.7477441187707873
  },
  {
   "group": "in_vivo",
@@ -947,9 +933,9 @@
   "ours_values": 68,
   "pub_values": 63,
   "both_values": 62,
-  "auroc_ours": 0.8193315266485999,
+  "auroc_ours": 0.8410117434507678,
   "auroc_pub": 0.843035343035343,
-  "spearman": 0.7412707063641384
+  "spearman": 0.7830934645364461
  },
  {
   "group": "in_vivo",
@@ -961,9 +947,9 @@
   "ours_values": 66,
   "pub_values": 61,
   "both_values": 59,
-  "auroc_ours": 0.5764423076923076,
+  "auroc_ours": 0.6105769230769231,
   "auroc_pub": 0.7655555555555555,
-  "spearman": 0.24508610534557593
+  "spearman": 0.4277729000417089
  },
  {
   "group": "in_vivo",
@@ -971,13 +957,13 @@
   "cls": "tRNA",
   "published": "tRNA_rna54142",
   "length": 74,
-  "rdat_nan": 42,
-  "ours_values": 32,
+  "rdat_nan": 34,
+  "ours_values": 40,
   "pub_values": 29,
-  "both_values": 18,
-  "auroc_ours": 0.7449392712550608,
+  "both_values": 27,
+  "auroc_ours": 0.6508951406649617,
   "auroc_pub": 0.5761904761904761,
-  "spearman": NaN
+  "spearman": 0.21698567593881915
  },
  {
   "group": "in_vivo",
@@ -985,13 +971,13 @@
   "cls": "tRNA",
   "published": "tRNA_Leu-AAG-2-1",
   "length": 82,
-  "rdat_nan": 8,
-  "ours_values": 74,
+  "rdat_nan": 7,
+  "ours_values": 75,
   "pub_values": 70,
-  "both_values": 66,
-  "auroc_ours": 0.6819852941176471,
+  "both_values": 67,
+  "auroc_ours": 0.7339285714285714,
   "auroc_pub": 0.7542857142857143,
-  "spearman": 0.5599222372673502
+  "spearman": 0.6093647620819657
  },
  {
   "group": "in_vivo",
@@ -1003,9 +989,9 @@
   "ours_values": 69,
   "pub_values": 63,
   "both_values": 61,
-  "auroc_ours": 0.6432926829268293,
+  "auroc_ours": 0.7286585365853658,
   "auroc_pub": 0.7067901234567902,
-  "spearman": 0.536061413683395
+  "spearman": 0.5238611970185454
  },
  {
   "group": "in_vivo",
@@ -1013,27 +999,13 @@
   "cls": "tRNA",
   "published": "tRNA_Pro-TGG-2-1",
   "length": 72,
-  "rdat_nan": 4,
-  "ours_values": 68,
+  "rdat_nan": 25,
+  "ours_values": 47,
   "pub_values": 58,
-  "both_values": 57,
-  "auroc_ours": 0.5925925925925926,
+  "both_values": 45,
+  "auroc_ours": 0.6702898550724637,
   "auroc_pub": 0.6617647058823529,
-  "spearman": 0.1801198628060008
- },
- {
-  "group": "in_vivo",
-  "structure": "URS000071DF37_9606__tRNA",
-  "cls": "tRNA",
-  "published": "tRNA_Ser-AGA-4-1",
-  "length": 82,
-  "rdat_nan": 56,
-  "ours_values": 26,
-  "pub_values": 26,
-  "both_values": 23,
-  "auroc_ours": 0.631578947368421,
-  "auroc_pub": 0.81875,
-  "spearman": 0.2372380289263062
+  "spearman": 0.07755433551616353
  },
  {
   "group": "in_vivo",
@@ -1045,9 +1017,9 @@
   "ours_values": 75,
   "pub_values": 67,
   "both_values": 65,
-  "auroc_ours": 0.6520655270655271,
+  "auroc_ours": 0.7154558404558404,
   "auroc_pub": 0.7446236559139785,
-  "spearman": 0.49123732504652795
+  "spearman": 0.5703817834719034
  },
  {
   "group": "in_vivo",
@@ -1059,9 +1031,9 @@
   "ours_values": 66,
   "pub_values": 61,
   "both_values": 59,
-  "auroc_ours": 0.5102439024390244,
+  "auroc_ours": 0.5760975609756097,
   "auroc_pub": 0.8133333333333334,
-  "spearman": 0.30602973449589477
+  "spearman": 0.34890509656592983
  },
  {
   "group": "in_vivo",
@@ -1073,9 +1045,9 @@
   "ours_values": 67,
   "pub_values": 51,
   "both_values": 51,
-  "auroc_ours": 0.5366300366300366,
+  "auroc_ours": 0.6272893772893773,
   "auroc_pub": 0.5923076923076923,
-  "spearman": 0.5353882023008245
+  "spearman": 0.6548573591115147
  },
  {
   "group": "in_vivo",
@@ -1087,9 +1059,9 @@
   "ours_values": 61,
   "pub_values": 26,
   "both_values": 26,
-  "auroc_ours": 0.6928571428571428,
+  "auroc_ours": 0.7747252747252747,
   "auroc_pub": 0.834319526627219,
-  "spearman": 0.18192082040603957
+  "spearman": 0.44334423015167085
  },
  {
   "group": "in_vivo",
@@ -1101,9 +1073,9 @@
   "ours_values": 49,
   "pub_values": 36,
   "both_values": 36,
-  "auroc_ours": 0.7440476190476191,
+  "auroc_ours": 0.7738095238095238,
   "auroc_pub": 0.746031746031746,
-  "spearman": 0.4655894144516606
+  "spearman": 0.4215480960749595
  },
  {
   "group": "in_vivo",
@@ -1115,9 +1087,9 @@
   "ours_values": 69,
   "pub_values": 67,
   "both_values": 66,
-  "auroc_ours": 0.6491379310344828,
+  "auroc_ours": 0.6939655172413793,
   "auroc_pub": 0.6666666666666666,
-  "spearman": 0.7825407640103338
+  "spearman": 0.7969164555012649
  },
  {
   "group": "in_vivo",
@@ -1129,23 +1101,9 @@
   "ours_values": 68,
   "pub_values": 68,
   "both_values": 68,
-  "auroc_ours": 0.7902930402930403,
+  "auroc_ours": 0.777014652014652,
   "auroc_pub": 0.815018315018315,
-  "spearman": 0.8708635860180597
- },
- {
-  "group": "in_vivo",
-  "structure": "URS00001DA281_9606__tRNA",
-  "cls": "tRNA",
-  "published": "tRNA_SeC-TCA-1-1",
-  "length": 83,
-  "rdat_nan": 39,
-  "ours_values": 44,
-  "pub_values": 23,
-  "both_values": 21,
-  "auroc_ours": 0.7854030501089324,
-  "auroc_pub": 0.676923076923077,
-  "spearman": 0.27531491802938596
+  "spearman": 0.8649338052408567
  },
  {
   "group": "in_vivo",
@@ -1157,9 +1115,9 @@
   "ours_values": 119,
   "pub_values": 115,
   "both_values": 115,
-  "auroc_ours": 0.7708454810495626,
+  "auroc_ours": 0.7699708454810495,
   "auroc_pub": 0.8283582089552238,
-  "spearman": 0.7701790388165495
+  "spearman": 0.7887343566225692
  },
  {
   "group": "in_vivo",
@@ -1171,9 +1129,9 @@
   "ours_values": 153,
   "pub_values": 151,
   "both_values": 151,
-  "auroc_ours": 0.5289823008849558,
+  "auroc_ours": 0.5558628318584071,
   "auroc_pub": 0.6221846846846847,
-  "spearman": 0.7535029320509857
+  "spearman": 0.8138368420722707
  },
  {
   "group": "in_vivo",
@@ -1181,13 +1139,13 @@
   "cls": "U1_snRNA",
   "published": "snRNA_ENST00000384010.1",
   "length": 164,
-  "rdat_nan": 130,
-  "ours_values": 34,
+  "rdat_nan": 131,
+  "ours_values": 33,
   "pub_values": 28,
   "both_values": 28,
-  "auroc_ours": 0.7274305555555556,
+  "auroc_ours": 0.7314814814814815,
   "auroc_pub": 0.6510416666666666,
-  "spearman": 0.29632715519231284
+  "spearman": 0.2878269879025098
  },
  {
   "group": "in_vivo",
@@ -1195,27 +1153,13 @@
   "cls": "U1_snRNA",
   "published": "snRNA_ENST00000384010.1",
   "length": 163,
-  "rdat_nan": 129,
-  "ours_values": 34,
+  "rdat_nan": 133,
+  "ours_values": 30,
   "pub_values": 28,
   "both_values": 28,
-  "auroc_ours": 0.5954861111111112,
+  "auroc_ours": 0.7104072398190046,
   "auroc_pub": 0.6510416666666666,
-  "spearman": 0.31304866903757744
- },
- {
-  "group": "in_vivo",
-  "structure": "URS000070FCA1_9606__U1_snRNA",
-  "cls": "U1_snRNA",
-  "published": "snRNA_ENST00000383975.1",
-  "length": 164,
-  "rdat_nan": 137,
-  "ours_values": 27,
-  "pub_values": 27,
-  "both_values": 27,
-  "auroc_ours": 0.5113636363636364,
-  "auroc_pub": 0.5284090909090909,
-  "spearman": 0.35527681935050043
+  "spearman": 0.2777178404569656
  },
  {
   "group": "in_vivo",
@@ -1227,9 +1171,9 @@
   "ours_values": 65,
   "pub_values": 63,
   "both_values": 63,
-  "auroc_ours": 0.7613871635610766,
+  "auroc_ours": 0.7634575569358178,
   "auroc_pub": 0.8603104212860311,
-  "spearman": 0.7542423735461129
+  "spearman": 0.7247890563625877
  },
  {
   "group": "in_vivo",
@@ -1241,9 +1185,9 @@
   "ours_values": 65,
   "pub_values": 63,
   "both_values": 63,
-  "auroc_ours": 0.8152173913043478,
+  "auroc_ours": 0.8095238095238095,
   "auroc_pub": 0.835920177383592,
-  "spearman": 0.7429806417264591
+  "spearman": 0.7245249729038269
  },
  {
   "group": "in_vivo",
@@ -1251,27 +1195,13 @@
   "cls": "U2_snRNA",
   "published": "snRNA_ENST00000611544.1",
   "length": 188,
-  "rdat_nan": 123,
-  "ours_values": 65,
+  "rdat_nan": 125,
+  "ours_values": 63,
   "pub_values": 63,
   "both_values": 63,
-  "auroc_ours": 0.7639751552795031,
+  "auroc_ours": 0.782150776053215,
   "auroc_pub": 0.8603104212860311,
-  "spearman": 0.6901729433572681
- },
- {
-  "group": "in_vivo",
-  "structure": "URS0002A14876_9606__U4_snRNA",
-  "cls": "U4_snRNA",
-  "published": "snRNA_ENST00000365668.1",
-  "length": 141,
-  "rdat_nan": 112,
-  "ours_values": 29,
-  "pub_values": 26,
-  "both_values": 26,
-  "auroc_ours": 0.5220588235294118,
-  "auroc_pub": 0.48366013071895425,
-  "spearman": 0.4785074427117365
+  "spearman": 0.6925227289426459
  },
  {
   "group": "in_vivo",
@@ -1279,13 +1209,13 @@
   "cls": "U5_snRNA",
   "published": "snRNA_ENST00000363286.1",
   "length": 116,
-  "rdat_nan": 73,
-  "ours_values": 43,
+  "rdat_nan": 80,
+  "ours_values": 36,
   "pub_values": 34,
   "both_values": 33,
-  "auroc_ours": 0.7828054298642534,
+  "auroc_ours": 0.8311688311688312,
   "auroc_pub": 0.7470355731225297,
-  "spearman": 0.7182486631016044
+  "spearman": 0.7566844919786097
  },
  {
   "group": "in_vivo",
@@ -1293,27 +1223,13 @@
   "cls": "U5_snRNA",
   "published": "snRNA_ENST00000362477.1",
   "length": 120,
-  "rdat_nan": 62,
-  "ours_values": 58,
+  "rdat_nan": 70,
+  "ours_values": 50,
   "pub_values": 35,
   "both_values": 35,
-  "auroc_ours": 0.7393939393939394,
+  "auroc_ours": 0.7621527777777778,
   "auroc_pub": 0.6628787878787878,
-  "spearman": 0.735014005602241
- },
- {
-  "group": "in_vivo",
-  "structure": "URS0003422365_9606__U5_snRNA",
-  "cls": "U5_snRNA",
-  "published": "snRNA_ENST00000363299.1",
-  "length": 102,
-  "rdat_nan": 58,
-  "ours_values": 44,
-  "pub_values": 34,
-  "both_values": 34,
-  "auroc_ours": 0.6,
-  "auroc_pub": 0.7248677248677249,
-  "spearman": 0.659332265657155
+  "spearman": 0.7394957983193278
  },
  {
   "group": "in_vivo",
@@ -1321,13 +1237,13 @@
   "cls": "RNase_P_RNA",
   "published": "RNase_P_RNAExon_RPPH1_chr14_20343068_20343411_neg",
   "length": 333,
-  "rdat_nan": 277,
-  "ours_values": 56,
+  "rdat_nan": 281,
+  "ours_values": 52,
   "pub_values": 41,
   "both_values": 41,
-  "auroc_ours": 0.5794270833333334,
+  "auroc_ours": 0.5119047619047619,
   "auroc_pub": 0.4867149758454106,
-  "spearman": 0.7208786290410067
+  "spearman": 0.7277006093613471
  },
  {
   "group": "in_vivo",
@@ -1339,9 +1255,9 @@
   "ours_values": 39,
   "pub_values": 32,
   "both_values": 32,
-  "auroc_ours": 0.6898148148148148,
+  "auroc_ours": 0.8209876543209876,
   "auroc_pub": 0.7053140096618358,
-  "spearman": 0.31142175159404695
+  "spearman": 0.3699568661279475
  },
  {
   "group": "in_vivo",
@@ -1349,13 +1265,13 @@
   "cls": "Y_RNA",
   "published": "Y_RNA_NR_001571.2",
   "length": 79,
-  "rdat_nan": 13,
-  "ours_values": 66,
+  "rdat_nan": 26,
+  "ours_values": 53,
   "pub_values": 43,
-  "both_values": 43,
-  "auroc_ours": 0.749537037037037,
+  "both_values": 42,
+  "auroc_ours": 0.7164285714285714,
   "auroc_pub": 0.6413043478260869,
-  "spearman": 0.780261272329486
+  "spearman": 0.8283966186251827
  },
  {
   "group": "in_vitro",
@@ -1367,23 +1283,9 @@
   "ours_values": 70,
   "pub_values": 63,
   "both_values": 62,
-  "auroc_ours": 0.8065476190476191,
+  "auroc_ours": 0.7848639455782312,
   "auroc_pub": 0.843035343035343,
-  "spearman": 0.6742104535711303
- },
- {
-  "group": "in_vitro",
-  "structure": "URS000071C635_9606__tRNA",
-  "cls": "tRNA",
-  "published": "tRNA_Lys-TTT-6-1",
-  "length": 73,
-  "rdat_nan": 12,
-  "ours_values": 61,
-  "pub_values": 13,
-  "both_values": 13,
-  "auroc_ours": 0.8533549783549783,
-  "auroc_pub": 0.9523809523809523,
-  "spearman": NaN
+  "spearman": 0.6806404732688307
  },
  {
   "group": "in_vitro",
@@ -1391,11 +1293,11 @@
   "cls": "tRNA",
   "published": "tRNA_Thr-AGT-1-1",
   "length": 74,
-  "rdat_nan": 36,
-  "ours_values": 38,
+  "rdat_nan": 41,
+  "ours_values": 33,
   "pub_values": 12,
   "both_values": 12,
-  "auroc_ours": 0.5994318181818182,
+  "auroc_ours": 0.640495867768595,
   "auroc_pub": 0.4857142857142857,
   "spearman": NaN
  },
@@ -1405,11 +1307,11 @@
   "cls": "tRNA",
   "published": "tRNA_Val-TAC-3-1",
   "length": 73,
-  "rdat_nan": 20,
-  "ours_values": 53,
+  "rdat_nan": 40,
+  "ours_values": 33,
   "pub_values": 16,
-  "both_values": 16,
-  "auroc_ours": 0.9057971014492754,
+  "both_values": 0,
+  "auroc_ours": 0.9076923076923077,
   "auroc_pub": 0.6666666666666666,
   "spearman": NaN
  },
@@ -1423,9 +1325,9 @@
   "ours_values": 67,
   "pub_values": 61,
   "both_values": 59,
-  "auroc_ours": 0.6880863039399625,
+  "auroc_ours": 0.6777673545966229,
   "auroc_pub": 0.6811111111111111,
-  "spearman": 0.5688633557427479
+  "spearman": 0.5906770350087145
  },
  {
   "group": "in_vitro",
@@ -1437,9 +1339,9 @@
   "ours_values": 47,
   "pub_values": 25,
   "both_values": 23,
-  "auroc_ours": 0.8571428571428571,
+  "auroc_ours": 0.8421052631578947,
   "auroc_pub": 0.7430555555555556,
-  "spearman": 0.32894348548605484
+  "spearman": 0.32937701572372363
  },
  {
   "group": "in_vitro",
@@ -1447,13 +1349,13 @@
   "cls": "tRNA",
   "published": "tRNA_Arg-TCG-1-1",
   "length": 73,
-  "rdat_nan": 10,
-  "ours_values": 63,
+  "rdat_nan": 16,
+  "ours_values": 57,
   "pub_values": 35,
   "both_values": 34,
-  "auroc_ours": 0.7068607068607069,
+  "auroc_ours": 0.759375,
   "auroc_pub": 0.7433333333333333,
-  "spearman": 0.7232156840998739
+  "spearman": 0.624886101314129
  },
  {
   "group": "in_vitro",
@@ -1465,9 +1367,9 @@
   "ours_values": 68,
   "pub_values": 64,
   "both_values": 62,
-  "auroc_ours": 0.7028003613369467,
+  "auroc_ours": 0.7059620596205962,
   "auroc_pub": 0.7627627627627628,
-  "spearman": 0.5729643318714555
+  "spearman": 0.5005816629002829
  },
  {
   "group": "in_vitro",
@@ -1479,9 +1381,9 @@
   "ours_values": 66,
   "pub_values": 63,
   "both_values": 60,
-  "auroc_ours": 0.7923076923076923,
+  "auroc_ours": 0.7826923076923077,
   "auroc_pub": 0.7376543209876543,
-  "spearman": 0.6361286792698108
+  "spearman": 0.6637205346471636
  },
  {
   "group": "in_vitro",
@@ -1489,13 +1391,13 @@
   "cls": "tRNA",
   "published": "tRNA_Arg-TCG-5-1",
   "length": 73,
-  "rdat_nan": 23,
-  "ours_values": 50,
+  "rdat_nan": 30,
+  "ours_values": 43,
   "pub_values": 31,
   "both_values": 30,
-  "auroc_ours": 0.6783333333333333,
+  "auroc_ours": 0.68,
   "auroc_pub": 0.6045454545454545,
-  "spearman": 0.7520588325771508
+  "spearman": 0.7209358590334886
  },
  {
   "group": "in_vitro",
@@ -1503,13 +1405,13 @@
   "cls": "tRNA",
   "published": "tRNA_Ala-TGC-1-1",
   "length": 72,
-  "rdat_nan": 8,
-  "ours_values": 64,
+  "rdat_nan": 13,
+  "ours_values": 59,
   "pub_values": 61,
-  "both_values": 57,
-  "auroc_ours": 0.7082051282051282,
+  "both_values": 55,
+  "auroc_ours": 0.7517857142857143,
   "auroc_pub": 0.7166666666666667,
-  "spearman": 0.5736393896406865
+  "spearman": 0.5916365027652503
  },
  {
   "group": "in_vitro",
@@ -1521,9 +1423,9 @@
   "ours_values": 65,
   "pub_values": 58,
   "both_values": 55,
-  "auroc_ours": 0.7110453648915187,
+  "auroc_ours": 0.73767258382643,
   "auroc_pub": 0.7525252525252525,
-  "spearman": 0.46085804939599395
+  "spearman": 0.48071125885520644
  },
  {
   "group": "in_vitro",
@@ -1535,9 +1437,9 @@
   "ours_values": 67,
   "pub_values": 58,
   "both_values": 57,
-  "auroc_ours": 0.6726078799249531,
+  "auroc_ours": 0.7317073170731707,
   "auroc_pub": 0.6938131313131313,
-  "spearman": 0.3558024625436546
+  "spearman": 0.33285791222531114
  },
  {
   "group": "in_vitro",
@@ -1549,9 +1451,9 @@
   "ours_values": 69,
   "pub_values": 62,
   "both_values": 60,
-  "auroc_ours": 0.810405643738977,
+  "auroc_ours": 0.8077601410934744,
   "auroc_pub": 0.7524324324324324,
-  "spearman": 0.6337206227041992
+  "spearman": 0.6760500757902028
  },
  {
   "group": "in_vitro",
@@ -1559,13 +1461,13 @@
   "cls": "tRNA",
   "published": "tRNA_Ala-TGC-5-1",
   "length": 72,
-  "rdat_nan": 5,
-  "ours_values": 67,
+  "rdat_nan": 22,
+  "ours_values": 50,
   "pub_values": 62,
-  "both_values": 61,
-  "auroc_ours": 0.7106003752345216,
+  "both_values": 47,
+  "auroc_ours": 0.7692939244663383,
   "auroc_pub": 0.6918918918918919,
-  "spearman": 0.4680024398305183
+  "spearman": 0.5705860246971027
  },
  {
   "group": "in_vitro",
@@ -1577,9 +1479,9 @@
   "ours_values": 65,
   "pub_values": 61,
   "both_values": 58,
-  "auroc_ours": 0.7530487804878049,
+  "auroc_ours": 0.8089430894308943,
   "auroc_pub": 0.7166666666666667,
-  "spearman": 0.43536875892851773
+  "spearman": 0.4750403883104219
  },
  {
   "group": "in_vitro",
@@ -1591,9 +1493,9 @@
   "ours_values": 68,
   "pub_values": 51,
   "both_values": 50,
-  "auroc_ours": 0.7425474254742548,
+  "auroc_ours": 0.6770551038843722,
   "auroc_pub": 0.774294670846395,
-  "spearman": 0.5482399274779642
+  "spearman": 0.5342743372133294
  },
  {
   "group": "in_vitro",
@@ -1605,9 +1507,9 @@
   "ours_values": 65,
   "pub_values": 43,
   "both_values": 40,
-  "auroc_ours": 0.683,
+  "auroc_ours": 0.71,
   "auroc_pub": 0.7355555555555555,
-  "spearman": 0.46679174484052544
+  "spearman": 0.4938086303939963
  },
  {
   "group": "in_vitro",
@@ -1619,9 +1521,9 @@
   "ours_values": 68,
   "pub_values": 64,
   "both_values": 62,
-  "auroc_ours": 0.7032520325203252,
+  "auroc_ours": 0.7506775067750677,
   "auroc_pub": 0.7427427427427428,
-  "spearman": 0.6099253310044587
+  "spearman": 0.6091621155647979
  },
  {
   "group": "in_vitro",
@@ -1629,13 +1531,13 @@
   "cls": "tRNA",
   "published": "tRNA_Arg-TCG-3-1",
   "length": 73,
-  "rdat_nan": 5,
-  "ours_values": 68,
+  "rdat_nan": 8,
+  "ours_values": 65,
   "pub_values": 61,
-  "both_values": 60,
-  "auroc_ours": 0.75,
+  "both_values": 59,
+  "auroc_ours": 0.7470414201183432,
   "auroc_pub": 0.7252747252747253,
-  "spearman": 0.6400179978013723
+  "spearman": 0.5686274818055614
  },
  {
   "group": "in_vitro",
@@ -1647,9 +1549,9 @@
   "ours_values": 68,
   "pub_values": 54,
   "both_values": 53,
-  "auroc_ours": 0.8595302619692864,
+  "auroc_ours": 0.8744354110207768,
   "auroc_pub": 0.7654320987654321,
-  "spearman": 0.5381063400303937
+  "spearman": 0.5383173633064307
  },
  {
   "group": "in_vitro",
@@ -1657,13 +1559,13 @@
   "cls": "tRNA",
   "published": "tRNA_Trp-CCA-2-1",
   "length": 72,
-  "rdat_nan": 6,
-  "ours_values": 66,
+  "rdat_nan": 15,
+  "ours_values": 57,
   "pub_values": 61,
-  "both_values": 59,
-  "auroc_ours": 0.7466346153846154,
+  "both_values": 53,
+  "auroc_ours": 0.804375,
   "auroc_pub": 0.8001126126126126,
-  "spearman": 0.5213356734931092
+  "spearman": 0.4741274470973675
  },
  {
   "group": "in_vitro",
@@ -1675,9 +1577,9 @@
   "ours_values": 52,
   "pub_values": 39,
   "both_values": 38,
-  "auroc_ours": 0.8196969696969697,
+  "auroc_ours": 0.8242424242424242,
   "auroc_pub": 0.767379679144385,
-  "spearman": 0.678600878497565
+  "spearman": 0.5271971232787894
  },
  {
   "group": "in_vitro",
@@ -1685,13 +1587,13 @@
   "cls": "tRNA",
   "published": "tRNA_Trp-CCA-4-1",
   "length": 72,
-  "rdat_nan": 22,
-  "ours_values": 50,
+  "rdat_nan": 29,
+  "ours_values": 43,
   "pub_values": 55,
   "both_values": 41,
-  "auroc_ours": 0.724025974025974,
+  "auroc_ours": 0.6796536796536796,
   "auroc_pub": 0.668010752688172,
-  "spearman": 0.46134413563513793
+  "spearman": 0.5426922712199892
  },
  {
   "group": "in_vitro",
@@ -1703,9 +1605,9 @@
   "ours_values": 66,
   "pub_values": 64,
   "both_values": 60,
-  "auroc_ours": 0.631219512195122,
+  "auroc_ours": 0.7375609756097561,
   "auroc_pub": 0.7477477477477478,
-  "spearman": 0.397103807735096
+  "spearman": 0.47673884415379514
  },
  {
   "group": "in_vitro",
@@ -1717,9 +1619,9 @@
   "ours_values": 69,
   "pub_values": 64,
   "both_values": 63,
-  "auroc_ours": 0.5884146341463414,
+  "auroc_ours": 0.6332752613240418,
   "auroc_pub": 0.5435435435435435,
-  "spearman": 0.7850961153086896
+  "spearman": 0.7771350400198422
  },
  {
   "group": "in_vitro",
@@ -1727,13 +1629,13 @@
   "cls": "tRNA",
   "published": "tRNA_Met-CAT-2-1",
   "length": 73,
-  "rdat_nan": 9,
-  "ours_values": 64,
+  "rdat_nan": 22,
+  "ours_values": 51,
   "pub_values": 31,
   "both_values": 31,
-  "auroc_ours": 0.6681681681681682,
+  "auroc_ours": 0.7838709677419354,
   "auroc_pub": 0.7136363636363636,
-  "spearman": 0.23396532762785757
+  "spearman": 0.509930439127405
  },
  {
   "group": "in_vitro",
@@ -1741,11 +1643,11 @@
   "cls": "tRNA",
   "published": "tRNA_Trp-CCA-1-1",
   "length": 72,
-  "rdat_nan": 7,
-  "ours_values": 65,
+  "rdat_nan": 9,
+  "ours_values": 63,
   "pub_values": 17,
   "both_values": 17,
-  "auroc_ours": 0.7460552268244576,
+  "auroc_ours": 0.8463157894736842,
   "auroc_pub": 0.7285714285714285,
   "spearman": NaN
  },
@@ -1759,9 +1661,9 @@
   "ours_values": 68,
   "pub_values": 62,
   "both_values": 61,
-  "auroc_ours": 0.7035714285714286,
+  "auroc_ours": 0.7129464285714285,
   "auroc_pub": 0.635978835978836,
-  "spearman": 0.8107222042609971
+  "spearman": 0.8090805747752549
  },
  {
   "group": "in_vitro",
@@ -1773,9 +1675,9 @@
   "ours_values": 51,
   "pub_values": 50,
   "both_values": 47,
-  "auroc_ours": 0.7007936507936507,
+  "auroc_ours": 0.7174603174603175,
   "auroc_pub": 0.6843800322061192,
-  "spearman": 0.6167500219396633
+  "spearman": 0.6016015729148023
  },
  {
   "group": "in_vitro",
@@ -1787,9 +1689,9 @@
   "ours_values": 72,
   "pub_values": 69,
   "both_values": 69,
-  "auroc_ours": 0.8447876447876448,
+  "auroc_ours": 0.8343629343629344,
   "auroc_pub": 0.6131756756756757,
-  "spearman": 0.5779279407625535
+  "spearman": 0.4851206044424172
  },
  {
   "group": "in_vitro",
@@ -1800,10 +1702,10 @@
   "rdat_nan": 6,
   "ours_values": 67,
   "pub_values": 63,
-  "both_values": 60,
-  "auroc_ours": 0.8138888888888889,
+  "both_values": 59,
+  "auroc_ours": 0.7601851851851852,
   "auroc_pub": 0.8631687242798354,
-  "spearman": 0.8837694110371365
+  "spearman": 0.8133839859731152
  },
  {
   "group": "in_vitro",
@@ -1815,9 +1717,9 @@
   "ours_values": 70,
   "pub_values": 59,
   "both_values": 59,
-  "auroc_ours": 0.7406462585034014,
+  "auroc_ours": 0.7563775510204082,
   "auroc_pub": 0.6666666666666666,
-  "spearman": 0.7726841059076082
+  "spearman": 0.6896160797633389
  },
  {
   "group": "in_vitro",
@@ -1829,9 +1731,9 @@
   "ours_values": 71,
   "pub_values": 70,
   "both_values": 68,
-  "auroc_ours": 0.7412559618441972,
+  "auroc_ours": 0.753577106518283,
   "auroc_pub": 0.7755937755937756,
-  "spearman": 0.6687864987392347
+  "spearman": 0.6047879175769556
  },
  {
   "group": "in_vitro",
@@ -1843,9 +1745,9 @@
   "ours_values": 69,
   "pub_values": 61,
   "both_values": 59,
-  "auroc_ours": 0.722663139329806,
+  "auroc_ours": 0.7310405643738977,
   "auroc_pub": 0.7413419913419913,
-  "spearman": 0.5411520834309169
+  "spearman": 0.509768394726555
  },
  {
   "group": "in_vitro",
@@ -1853,27 +1755,13 @@
   "cls": "tRNA",
   "published": "tRNA_Arg-CCT-4-1",
   "length": 73,
-  "rdat_nan": 6,
-  "ours_values": 67,
+  "rdat_nan": 5,
+  "ours_values": 68,
   "pub_values": 64,
-  "both_values": 61,
-  "auroc_ours": 0.7935185185185185,
+  "both_values": 62,
+  "auroc_ours": 0.8030713640469738,
   "auroc_pub": 0.8438438438438438,
-  "spearman": 0.6872214888564846
- },
- {
-  "group": "in_vitro",
-  "structure": "URS00006F4537_9606__tRNA",
-  "cls": "tRNA",
-  "published": "tRNA_Ala-CGC-3-1",
-  "length": 72,
-  "rdat_nan": 22,
-  "ours_values": 50,
-  "pub_values": 46,
-  "both_values": 45,
-  "auroc_ours": 0.8431855500821018,
-  "auroc_pub": 0.7788461538461539,
-  "spearman": 0.567585887756053
+  "spearman": 0.6130502017103788
  },
  {
   "group": "in_vitro",
@@ -1885,23 +1773,9 @@
   "ours_values": 67,
   "pub_values": 62,
   "both_values": 60,
-  "auroc_ours": 0.6557223264540337,
+  "auroc_ours": 0.7340525328330206,
   "auroc_pub": 0.7574786324786325,
-  "spearman": 0.26919832431160345
- },
- {
-  "group": "in_vitro",
-  "structure": "URS00006C133C_9606__tRNA",
-  "cls": "tRNA",
-  "published": "tRNA_Ala-TGC-6-1",
-  "length": 72,
-  "rdat_nan": 25,
-  "ours_values": 47,
-  "pub_values": 28,
-  "both_values": 26,
-  "auroc_ours": 0.712037037037037,
-  "auroc_pub": 0.7447916666666666,
-  "spearman": 0.6248077564074603
+  "spearman": 0.29735465122247157
  },
  {
   "group": "in_vitro",
@@ -1909,13 +1783,13 @@
   "cls": "tRNA",
   "published": "tRNA_Ser-AGA-1-1",
   "length": 82,
-  "rdat_nan": 14,
-  "ours_values": 68,
+  "rdat_nan": 12,
+  "ours_values": 70,
   "pub_values": 52,
-  "both_values": 49,
-  "auroc_ours": 0.6449652777777778,
+  "both_values": 50,
+  "auroc_ours": 0.6299019607843137,
   "auroc_pub": 0.6454545454545455,
-  "spearman": 0.2275598230408084
+  "spearman": 0.37751459876946786
  },
  {
   "group": "in_vitro",
@@ -1927,9 +1801,9 @@
   "ours_values": 50,
   "pub_values": 48,
   "both_values": 46,
-  "auroc_ours": 0.8013136288998358,
+  "auroc_ours": 0.7914614121510674,
   "auroc_pub": 0.7442680776014109,
-  "spearman": 0.39643474271566337
+  "spearman": 0.4229713525296129
  },
  {
   "group": "in_vitro",
@@ -1941,9 +1815,9 @@
   "ours_values": 68,
   "pub_values": 63,
   "both_values": 62,
-  "auroc_ours": 0.7678571428571429,
+  "auroc_ours": 0.7696886446886447,
   "auroc_pub": 0.7494802494802495,
-  "spearman": 0.6062924066727369
+  "spearman": 0.5750753847602057
  },
  {
   "group": "in_vitro",
@@ -1955,9 +1829,9 @@
   "ours_values": 68,
   "pub_values": 64,
   "both_values": 62,
-  "auroc_ours": 0.8039747064137308,
+  "auroc_ours": 0.7380307136404698,
   "auroc_pub": 0.7337337337337337,
-  "spearman": 0.6003936399881005
+  "spearman": 0.6059070290567117
  },
  {
   "group": "in_vitro",
@@ -1969,9 +1843,9 @@
   "ours_values": 68,
   "pub_values": 63,
   "both_values": 61,
-  "auroc_ours": 0.6517857142857143,
+  "auroc_ours": 0.6959821428571429,
   "auroc_pub": 0.6923868312757202,
-  "spearman": 0.7368871773613339
+  "spearman": 0.747288938697916
  },
  {
   "group": "in_vitro",
@@ -1979,13 +1853,13 @@
   "cls": "tRNA",
   "published": "tRNA_Leu-TAA-2-1",
   "length": 83,
-  "rdat_nan": 13,
-  "ours_values": 70,
+  "rdat_nan": 12,
+  "ours_values": 71,
   "pub_values": 70,
-  "both_values": 67,
-  "auroc_ours": 0.7857142857142857,
+  "both_values": 68,
+  "auroc_ours": 0.7753968253968254,
   "auroc_pub": 0.7612612612612613,
-  "spearman": 0.6149425292253896
+  "spearman": 0.6031141762232276
  },
  {
   "group": "in_vitro",
@@ -1993,13 +1867,13 @@
   "cls": "tRNA",
   "published": "tRNA_Ser-TGA-4-1",
   "length": 82,
-  "rdat_nan": 13,
-  "ours_values": 69,
+  "rdat_nan": 15,
+  "ours_values": 67,
   "pub_values": 62,
-  "both_values": 60,
-  "auroc_ours": 0.577020202020202,
+  "both_values": 58,
+  "auroc_ours": 0.5882352941176471,
   "auroc_pub": 0.6281512605042017,
-  "spearman": 0.4897040008812802
+  "spearman": 0.4837950976351872
  },
  {
   "group": "in_vitro",
@@ -2007,27 +1881,13 @@
   "cls": "tRNA",
   "published": "tRNA_Ala-CGC-4-1",
   "length": 72,
-  "rdat_nan": 7,
-  "ours_values": 65,
+  "rdat_nan": 23,
+  "ours_values": 49,
   "pub_values": 60,
-  "both_values": 56,
-  "auroc_ours": 0.7095,
+  "both_values": 44,
+  "auroc_ours": 0.6517241379310345,
   "auroc_pub": 0.7158564814814815,
-  "spearman": 0.29480957414093284
- },
- {
-  "group": "in_vitro",
-  "structure": "URS000064F320_9606__tRNA",
-  "cls": "tRNA",
-  "published": "tRNA_Gln-CTG-6-1",
-  "length": 72,
-  "rdat_nan": 4,
-  "ours_values": 68,
-  "pub_values": 57,
-  "both_values": 55,
-  "auroc_ours": 0.7095754290876242,
-  "auroc_pub": 0.63,
-  "spearman": 0.4351770389419198
+  "spearman": 0.4607902018782278
  },
  {
   "group": "in_vitro",
@@ -2039,9 +1899,9 @@
   "ours_values": 70,
   "pub_values": 64,
   "both_values": 63,
-  "auroc_ours": 0.7087585034013606,
+  "auroc_ours": 0.6709183673469388,
   "auroc_pub": 0.6286286286286287,
-  "spearman": 0.5814004288912916
+  "spearman": 0.5743897780204078
  },
  {
   "group": "in_vitro",
@@ -2053,9 +1913,9 @@
   "ours_values": 67,
   "pub_values": 57,
   "both_values": 56,
-  "auroc_ours": 0.7340525328330206,
+  "auroc_ours": 0.7213883677298312,
   "auroc_pub": 0.6835038363171355,
-  "spearman": 0.43482794584038265
+  "spearman": 0.48950812920146125
  },
  {
   "group": "in_vitro",
@@ -2063,13 +1923,13 @@
   "cls": "tRNA",
   "published": "tRNA_Gly-GCC-3-1",
   "length": 71,
-  "rdat_nan": 6,
-  "ours_values": 65,
+  "rdat_nan": 20,
+  "ours_values": 51,
   "pub_values": 48,
   "both_values": 47,
-  "auroc_ours": 0.6242603550295858,
+  "auroc_ours": 0.5698757763975155,
   "auroc_pub": 0.5262237762237763,
-  "spearman": 0.7797982137339682
+  "spearman": 0.7409720492610758
  },
  {
   "group": "in_vitro",
@@ -2077,13 +1937,13 @@
   "cls": "tRNA",
   "published": "tRNA_Val-AAC-3-1",
   "length": 73,
-  "rdat_nan": 25,
-  "ours_values": 48,
+  "rdat_nan": 30,
+  "ours_values": 43,
   "pub_values": 20,
   "both_values": 20,
-  "auroc_ours": 0.671957671957672,
+  "auroc_ours": 0.6288888888888889,
   "auroc_pub": 0.83,
-  "spearman": 0.5187969924812029
+  "spearman": 0.1985709053551699
  },
  {
   "group": "in_vitro",
@@ -2091,13 +1951,13 @@
   "cls": "tRNA",
   "published": "tRNA_Leu-TAG-3-1",
   "length": 82,
-  "rdat_nan": 6,
-  "ours_values": 76,
+  "rdat_nan": 11,
+  "ours_values": 71,
   "pub_values": 71,
-  "both_values": 69,
-  "auroc_ours": 0.7456445993031359,
+  "both_values": 67,
+  "auroc_ours": 0.7456349206349207,
   "auroc_pub": 0.7166666666666667,
-  "spearman": 0.7675465254297077
+  "spearman": 0.6762064558092032
  },
  {
   "group": "in_vitro",
@@ -2109,9 +1969,9 @@
   "ours_values": 70,
   "pub_values": 64,
   "both_values": 64,
-  "auroc_ours": 0.7240646258503401,
+  "auroc_ours": 0.6934523809523809,
   "auroc_pub": 0.7062062062062062,
-  "spearman": 0.7714623930841583
+  "spearman": 0.6753854127471572
  },
  {
   "group": "in_vitro",
@@ -2119,13 +1979,13 @@
   "cls": "tRNA",
   "published": "tRNA_Leu-TAA-4-1",
   "length": 83,
-  "rdat_nan": 11,
-  "ours_values": 72,
+  "rdat_nan": 21,
+  "ours_values": 62,
   "pub_values": 52,
   "both_values": 51,
-  "auroc_ours": 0.8213734567901234,
+  "auroc_ours": 0.675,
   "auroc_pub": 0.6584821428571429,
-  "spearman": 0.5078011426627561
+  "spearman": 0.33279939211324844
  },
  {
   "group": "in_vitro",
@@ -2137,9 +1997,9 @@
   "ours_values": 63,
   "pub_values": 35,
   "both_values": 30,
-  "auroc_ours": 0.6923076923076923,
+  "auroc_ours": 0.7255717255717256,
   "auroc_pub": 0.7140522875816994,
-  "spearman": 0.2767827361659401
+  "spearman": 0.25876070913262733
  },
  {
   "group": "in_vitro",
@@ -2151,9 +2011,9 @@
   "ours_values": 70,
   "pub_values": 63,
   "both_values": 63,
-  "auroc_ours": 0.7032312925170068,
+  "auroc_ours": 0.6479591836734694,
   "auroc_pub": 0.7110187110187111,
-  "spearman": 0.5708970900789863
+  "spearman": 0.6120758985132889
  },
  {
   "group": "in_vitro",
@@ -2165,9 +2025,9 @@
   "ours_values": 72,
   "pub_values": 70,
   "both_values": 65,
-  "auroc_ours": 0.701625386996904,
+  "auroc_ours": 0.7023993808049536,
   "auroc_pub": 0.6457142857142857,
-  "spearman": 0.8209465794922717
+  "spearman": 0.8155499181997957
  },
  {
   "group": "in_vitro",
@@ -2179,9 +2039,9 @@
   "ours_values": 67,
   "pub_values": 63,
   "both_values": 61,
-  "auroc_ours": 0.7087242026266416,
+  "auroc_ours": 0.7157598499061913,
   "auroc_pub": 0.8168724279835391,
-  "spearman": 0.5418583750768445
+  "spearman": 0.5654829584990659
  },
  {
   "group": "in_vitro",
@@ -2189,13 +2049,13 @@
   "cls": "tRNA",
   "published": "tRNA_rna51710",
   "length": 83,
-  "rdat_nan": 12,
-  "ours_values": 71,
+  "rdat_nan": 11,
+  "ours_values": 72,
   "pub_values": 69,
-  "both_values": 68,
-  "auroc_ours": 0.7626984126984127,
+  "both_values": 69,
+  "auroc_ours": 0.7675675675675676,
   "auroc_pub": 0.6934121621621622,
-  "spearman": 0.8487376679840322
+  "spearman": 0.7996126755328192
  },
  {
   "group": "in_vitro",
@@ -2203,13 +2063,13 @@
   "cls": "tRNA",
   "published": "tRNA_rna51505",
   "length": 84,
-  "rdat_nan": 14,
-  "ours_values": 70,
+  "rdat_nan": 13,
+  "ours_values": 71,
   "pub_values": 69,
   "both_values": 66,
-  "auroc_ours": 0.7448979591836735,
+  "auroc_ours": 0.7253968253968254,
   "auroc_pub": 0.5954391891891891,
-  "spearman": 0.6011151957947004
+  "spearman": 0.5864092152530561
  },
  {
   "group": "in_vitro",
@@ -2221,9 +2081,9 @@
   "ours_values": 67,
   "pub_values": 61,
   "both_values": 59,
-  "auroc_ours": 0.7717592592592593,
+  "auroc_ours": 0.7597222222222222,
   "auroc_pub": 0.7545045045045045,
-  "spearman": 0.418722595732242
+  "spearman": 0.4555646014443881
  },
  {
   "group": "in_vitro",
@@ -2235,9 +2095,9 @@
   "ours_values": 68,
   "pub_values": 63,
   "both_values": 62,
-  "auroc_ours": 0.8771454381210478,
+  "auroc_ours": 0.8812104787714544,
   "auroc_pub": 0.9365904365904366,
-  "spearman": 0.6997746079510845
+  "spearman": 0.6960802831108717
  },
  {
   "group": "in_vitro",
@@ -2249,9 +2109,9 @@
   "ours_values": 66,
   "pub_values": 61,
   "both_values": 59,
-  "auroc_ours": 0.7754807692307693,
+  "auroc_ours": 0.7860576923076923,
   "auroc_pub": 0.6866666666666666,
-  "spearman": 0.6363995048767679
+  "spearman": 0.6871429204258271
  },
  {
   "group": "in_vitro",
@@ -2259,13 +2119,13 @@
   "cls": "tRNA",
   "published": "tRNA_Leu-AAG-2-1",
   "length": 82,
-  "rdat_nan": 8,
-  "ours_values": 74,
+  "rdat_nan": 7,
+  "ours_values": 75,
   "pub_values": 70,
-  "both_values": 66,
-  "auroc_ours": 0.6981617647058823,
+  "both_values": 67,
+  "auroc_ours": 0.7096428571428571,
   "auroc_pub": 0.6824489795918367,
-  "spearman": 0.7530374529402049
+  "spearman": 0.7644546636673336
  },
  {
   "group": "in_vitro",
@@ -2277,9 +2137,9 @@
   "ours_values": 69,
   "pub_values": 63,
   "both_values": 61,
-  "auroc_ours": 0.8140243902439024,
+  "auroc_ours": 0.8166376306620209,
   "auroc_pub": 0.8106995884773662,
-  "spearman": 0.6563714752123208
+  "spearman": 0.6592540692944208
  },
  {
   "group": "in_vitro",
@@ -2287,13 +2147,13 @@
   "cls": "tRNA",
   "published": "tRNA_Pro-TGG-2-1",
   "length": 72,
-  "rdat_nan": 4,
-  "ours_values": 68,
+  "rdat_nan": 25,
+  "ours_values": 47,
   "pub_values": 58,
-  "both_values": 57,
-  "auroc_ours": 0.7181571815718157,
+  "both_values": 45,
+  "auroc_ours": 0.7264492753623188,
   "auroc_pub": 0.6458333333333334,
-  "spearman": 0.515416650398481
+  "spearman": 0.5288090995803095
  },
  {
   "group": "in_vitro",
@@ -2301,13 +2161,13 @@
   "cls": "tRNA",
   "published": "tRNA_Ser-AGA-4-1",
   "length": 82,
-  "rdat_nan": 14,
-  "ours_values": 68,
+  "rdat_nan": 15,
+  "ours_values": 67,
   "pub_values": 69,
   "both_values": 64,
-  "auroc_ours": 0.7026909722222222,
+  "auroc_ours": 0.6875,
   "auroc_pub": 0.7213804713804713,
-  "spearman": 0.5843045068593533
+  "spearman": 0.4812735993384474
  },
  {
   "group": "in_vitro",
@@ -2319,9 +2179,9 @@
   "ours_values": 68,
   "pub_values": 61,
   "both_values": 61,
-  "auroc_ours": 0.6875,
+  "auroc_ours": 0.7084821428571428,
   "auroc_pub": 0.6149237472766884,
-  "spearman": 0.7537190194006215
+  "spearman": 0.7447697898624861
  },
  {
   "group": "in_vitro",
@@ -2333,9 +2193,9 @@
   "ours_values": 75,
   "pub_values": 67,
   "both_values": 65,
-  "auroc_ours": 0.7268518518518519,
+  "auroc_ours": 0.7574786324786325,
   "auroc_pub": 0.7074372759856631,
-  "spearman": 0.7184224634136553
+  "spearman": 0.7437149454820376
  },
  {
   "group": "in_vitro",
@@ -2347,9 +2207,9 @@
   "ours_values": 66,
   "pub_values": 61,
   "both_values": 59,
-  "auroc_ours": 0.6580487804878049,
+  "auroc_ours": 0.6912195121951219,
   "auroc_pub": 0.7066666666666667,
-  "spearman": 0.6812303663977525
+  "spearman": 0.6944399813961131
  },
  {
   "group": "in_vitro",
@@ -2361,9 +2221,9 @@
   "ours_values": 67,
   "pub_values": 51,
   "both_values": 51,
-  "auroc_ours": 0.7660256410256411,
+  "auroc_ours": 0.7811355311355311,
   "auroc_pub": 0.76,
-  "spearman": 0.7369112854063693
+  "spearman": 0.7426735390438453
  },
  {
   "group": "in_vitro",
@@ -2375,9 +2235,9 @@
   "ours_values": 72,
   "pub_values": 73,
   "both_values": 72,
-  "auroc_ours": 0.6121164437450826,
+  "auroc_ours": 0.6215578284815106,
   "auroc_pub": 0.6167434715821812,
-  "spearman": 0.7675232986424066
+  "spearman": 0.7843870952499743
  },
  {
   "group": "in_vitro",
@@ -2385,13 +2245,13 @@
   "cls": "tRNA",
   "published": "chrM",
   "length": 71,
-  "rdat_nan": 3,
-  "ours_values": 68,
+  "rdat_nan": 4,
+  "ours_values": 67,
   "pub_values": 67,
   "both_values": 67,
-  "auroc_ours": 0.6758241758241759,
+  "auroc_ours": 0.6852720450281425,
   "auroc_pub": 0.723264540337711,
-  "spearman": 0.6232094844657128
+  "spearman": 0.6088945333088359
  },
  {
   "group": "in_vitro",
@@ -2403,9 +2263,9 @@
   "ours_values": 57,
   "pub_values": 33,
   "both_values": 33,
-  "auroc_ours": 0.78287841191067,
+  "auroc_ours": 0.7915632754342432,
   "auroc_pub": 0.6407407407407407,
-  "spearman": 0.49369098526173505
+  "spearman": 0.4963235294117648
  },
  {
   "group": "in_vitro",
@@ -2417,9 +2277,9 @@
   "ours_values": 68,
   "pub_values": 67,
   "both_values": 67,
-  "auroc_ours": 0.6968864468864469,
+  "auroc_ours": 0.7225274725274725,
   "auroc_pub": 0.7152380952380952,
-  "spearman": 0.7519334339980852
+  "spearman": 0.7612613663240412
  },
  {
   "group": "in_vitro",
@@ -2431,9 +2291,9 @@
   "ours_values": 71,
   "pub_values": 65,
   "both_values": 65,
-  "auroc_ours": 0.8263546798029556,
+  "auroc_ours": 0.8288177339901478,
   "auroc_pub": 0.8416988416988417,
-  "spearman": 0.758552868848482
+  "spearman": 0.7792832167832168
  },
  {
   "group": "in_vitro",
@@ -2445,9 +2305,9 @@
   "ours_values": 66,
   "pub_values": 66,
   "both_values": 66,
-  "auroc_ours": 0.7278048780487805,
+  "auroc_ours": 0.735609756097561,
   "auroc_pub": 0.7863414634146342,
-  "spearman": 0.7562674745134924
+  "spearman": 0.7512664027956535
  },
  {
   "group": "in_vitro",
@@ -2455,13 +2315,13 @@
   "cls": "tRNA",
   "published": "chrM",
   "length": 66,
-  "rdat_nan": 2,
-  "ours_values": 64,
+  "rdat_nan": 10,
+  "ours_values": 56,
   "pub_values": 56,
   "both_values": 56,
-  "auroc_ours": 0.7202380952380952,
+  "auroc_ours": 0.7503401360544217,
   "auroc_pub": 0.7646258503401361,
-  "spearman": 0.7498932088850914
+  "spearman": 0.7779459060772445
  },
  {
   "group": "in_vitro",
@@ -2473,9 +2333,9 @@
   "ours_values": 69,
   "pub_values": 67,
   "both_values": 66,
-  "auroc_ours": 0.6504310344827586,
+  "auroc_ours": 0.6762931034482759,
   "auroc_pub": 0.7037545787545788,
-  "spearman": 0.8126620154969021
+  "spearman": 0.8316314332673038
  },
  {
   "group": "in_vitro",
@@ -2487,9 +2347,9 @@
   "ours_values": 64,
   "pub_values": 66,
   "both_values": 64,
-  "auroc_ours": 0.6712820512820513,
+  "auroc_ours": 0.6815384615384615,
   "auroc_pub": 0.7586538461538461,
-  "spearman": 0.6240967944016222
+  "spearman": 0.598810912729547
  },
  {
   "group": "in_vitro",
@@ -2501,9 +2361,9 @@
   "ours_values": 68,
   "pub_values": 68,
   "both_values": 68,
-  "auroc_ours": 0.7513736263736264,
+  "auroc_ours": 0.7541208791208791,
   "auroc_pub": 0.7554945054945055,
-  "spearman": 0.8503131707277277
+  "spearman": 0.8422722313796864
  },
  {
   "group": "in_vitro",
@@ -2515,9 +2375,9 @@
   "ours_values": 119,
   "pub_values": 115,
   "both_values": 115,
-  "auroc_ours": 0.7051020408163265,
+  "auroc_ours": 0.7097667638483965,
   "auroc_pub": 0.699160447761194,
-  "spearman": 0.7344594874520374
+  "spearman": 0.7502766725139224
  },
  {
   "group": "in_vitro",
@@ -2529,9 +2389,9 @@
   "ours_values": 153,
   "pub_values": 151,
   "both_values": 151,
-  "auroc_ours": 0.6221238938053097,
+  "auroc_ours": 0.6483407079646017,
   "auroc_pub": 0.6795045045045045,
-  "spearman": 0.8329883928365908
+  "spearman": 0.8192770248232827
  },
  {
   "group": "in_vitro",
@@ -2539,13 +2399,13 @@
   "cls": "U1_snRNA",
   "published": "snRNA_ENST00000384010.1",
   "length": 164,
-  "rdat_nan": 111,
-  "ours_values": 53,
+  "rdat_nan": 114,
+  "ours_values": 50,
   "pub_values": 47,
   "both_values": 46,
-  "auroc_ours": 0.8449275362318841,
+  "auroc_ours": 0.8711755233494364,
   "auroc_pub": 0.9472727272727273,
-  "spearman": 0.8690708629975191
+  "spearman": 0.8575877395031877
  },
  {
   "group": "in_vitro",
@@ -2553,27 +2413,13 @@
   "cls": "U1_snRNA",
   "published": "snRNA_ENST00000384010.1",
   "length": 163,
-  "rdat_nan": 111,
-  "ours_values": 52,
+  "rdat_nan": 112,
+  "ours_values": 51,
   "pub_values": 47,
-  "both_values": 46,
-  "auroc_ours": 0.8740629685157422,
+  "both_values": 47,
+  "auroc_ours": 0.9120370370370371,
   "auroc_pub": 0.9472727272727273,
-  "spearman": 0.8732484772757062
- },
- {
-  "group": "in_vitro",
-  "structure": "URS000070FCA1_9606__U1_snRNA",
-  "cls": "U1_snRNA",
-  "published": "snRNA_ENST00000383975.1",
-  "length": 164,
-  "rdat_nan": 137,
-  "ours_values": 27,
-  "pub_values": 27,
-  "both_values": 27,
-  "auroc_ours": 0.10511363636363637,
-  "auroc_pub": 0.42613636363636365,
-  "spearman": 0.3483553385464371
+  "spearman": 0.9219021360693826
  },
  {
   "group": "in_vitro",
@@ -2581,13 +2427,13 @@
   "cls": "U2_snRNA",
   "published": "snRNA_ENST00000611544.1",
   "length": 191,
-  "rdat_nan": 96,
-  "ours_values": 95,
+  "rdat_nan": 97,
+  "ours_values": 94,
   "pub_values": 95,
-  "both_values": 95,
-  "auroc_ours": 0.8282222222222222,
+  "both_values": 94,
+  "auroc_ours": 0.8018181818181818,
   "auroc_pub": 0.8973333333333333,
-  "spearman": 0.7468687123864378
+  "spearman": 0.7351574772321327
  },
  {
   "group": "in_vitro",
@@ -2595,13 +2441,13 @@
   "cls": "U2_snRNA",
   "published": "snRNA_ENST00000613956.1",
   "length": 192,
-  "rdat_nan": 97,
-  "ours_values": 95,
+  "rdat_nan": 98,
+  "ours_values": 94,
   "pub_values": 95,
-  "both_values": 95,
-  "auroc_ours": 0.8097777777777778,
+  "both_values": 94,
+  "auroc_ours": 0.826590909090909,
   "auroc_pub": 0.9008888888888889,
-  "spearman": 0.7750814845253464
+  "spearman": 0.8035362106156622
  },
  {
   "group": "in_vitro",
@@ -2609,55 +2455,13 @@
   "cls": "U2_snRNA",
   "published": "snRNA_ENST00000611544.1",
   "length": 188,
-  "rdat_nan": 93,
-  "ours_values": 95,
+  "rdat_nan": 94,
+  "ours_values": 94,
   "pub_values": 95,
-  "both_values": 95,
-  "auroc_ours": 0.8253333333333334,
+  "both_values": 94,
+  "auroc_ours": 0.8359090909090909,
   "auroc_pub": 0.8973333333333333,
-  "spearman": 0.7734748298270298
- },
- {
-  "group": "in_vitro",
-  "structure": "URS0002A14876_9606__U4_snRNA",
-  "cls": "U4_snRNA",
-  "published": "snRNA_ENST00000365668.1",
-  "length": 141,
-  "rdat_nan": 112,
-  "ours_values": 29,
-  "pub_values": 26,
-  "both_values": 26,
-  "auroc_ours": 0.6127450980392157,
-  "auroc_pub": 0.5620915032679739,
-  "spearman": 0.5147162192622604
- },
- {
-  "group": "in_vitro",
-  "structure": "URS000075B029_9606__U5_snRNA",
-  "cls": "U5_snRNA",
-  "published": "snRNA_ENST00000363286.1",
-  "length": 116,
-  "rdat_nan": 74,
-  "ours_values": 42,
-  "pub_values": 34,
-  "both_values": 33,
-  "auroc_ours": 0.8035294117647059,
-  "auroc_pub": 0.782608695652174,
-  "spearman": 0.6886814169854645
- },
- {
-  "group": "in_vitro",
-  "structure": "URS0003422613_9606__U5_snRNA",
-  "cls": "U5_snRNA",
-  "published": "snRNA_ENST00000362477.1",
-  "length": 120,
-  "rdat_nan": 71,
-  "ours_values": 49,
-  "pub_values": 13,
-  "both_values": 13,
-  "auroc_ours": 0.7473118279569892,
-  "auroc_pub": NaN,
-  "spearman": NaN
+  "spearman": 0.7685804266027899
  },
  {
   "group": "in_vitro",
@@ -2665,13 +2469,13 @@
   "cls": "RNase_P_RNA",
   "published": "RNase_P_RNAExon_RPPH1_chr14_20343068_20343411_neg",
   "length": 333,
-  "rdat_nan": 231,
-  "ours_values": 102,
+  "rdat_nan": 274,
+  "ours_values": 59,
   "pub_values": 58,
   "both_values": 58,
-  "auroc_ours": 0.5110366574694521,
+  "auroc_ours": 0.5,
   "auroc_pub": 0.4632352941176471,
-  "spearman": 0.809923711469709
+  "spearman": 0.8158506123846182
  },
  {
   "group": "in_vitro",
@@ -2679,27 +2483,13 @@
   "cls": "RNase_MRP_RNA",
   "published": "RNase_MRP_RNAExon_RMRP_chr9_35657746_35658020_neg",
   "length": 264,
-  "rdat_nan": 210,
-  "ours_values": 54,
+  "rdat_nan": 213,
+  "ours_values": 51,
   "pub_values": 51,
   "both_values": 51,
-  "auroc_ours": 0.7154213036565977,
+  "auroc_ours": 0.7451737451737451,
   "auroc_pub": 0.7837837837837838,
-  "spearman": 0.7396275083529463
- },
- {
-  "group": "in_vitro",
-  "structure": "URS0002316A23_9606__Y_RNA",
-  "cls": "Y_RNA",
-  "published": "Y_RNA_NR_004393.1",
-  "length": 95,
-  "rdat_nan": 15,
-  "ours_values": 80,
-  "pub_values": 90,
-  "both_values": 77,
-  "auroc_ours": 0.71875,
-  "auroc_pub": 0.5982187036120732,
-  "spearman": 0.5111534670175424
+  "spearman": 0.7636940574285591
  },
  {
   "group": "in_vitro",
@@ -2711,8 +2501,8 @@
   "ours_values": 79,
   "pub_values": 76,
   "both_values": 76,
-  "auroc_ours": 0.7427536231884058,
+  "auroc_ours": 0.7394598155467721,
   "auroc_pub": 0.634954193093728,
-  "spearman": 0.7701835337216406
+  "spearman": 0.7835864772062587
  }
 ]

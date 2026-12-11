@@ -1,630 +1,630 @@
 group	published	cls	record	status	n_pub	n_both	n_reps	multi_match	spearman	pearson	rep_spearman
 in_vivo	tRNA_Lys-CTT-5-1	tRNA		no sequence match	12						
-in_vivo	snoRNA_ENST00000383884.1	snoRNA	URS000052FCE0_9606	compared	69	69	2	1	0.813	0.704	0.899
-in_vivo	tRNA_Ala-AGC-2-1	tRNA	URS0000282AB2_9606	compared	58	55	2	1	0.182	0.196	0.743
+in_vivo	snoRNA_ENST00000383884.1	snoRNA	URS000052FCE0_9606	compared	69	69	1	1	0.803	0.713	
+in_vivo	tRNA_Ala-AGC-2-1	tRNA	URS0000282AB2_9606	compared	58	55	2	1	0.464	0.367	0.666
 in_vivo	tRNA_Thr-CGT-3-1	tRNA	URS0000231E4E_9606	no profile in our run	15						
 in_vivo	snoRNA_SNORD29_chr11_62853835_62853968_neg	snoRNA		no sequence match	58						
-in_vivo	snoRNA_ENST00000408573.1	snoRNA	URS00006B7869_9606	compared	62	58	2	1	0.744	0.966	0.922
-in_vivo	snoRNA_ENST00000365530.1	snoRNA	URS0000626A32_9606	compared	64	64	2	1	0.861	0.879	0.904
+in_vivo	snoRNA_ENST00000408573.1	snoRNA	URS00006B7869_9606	compared	62	62	1	1	0.756	0.931	
+in_vivo	snoRNA_ENST00000365530.1	snoRNA	URS0000626A32_9606	compared	64	64	1	1	0.861	0.884	
 in_vivo	tRNA_Glu-CTC-2-1	tRNA		no sequence match	51						
-in_vivo	miRNA_MI0000076	miRNA	URS0000507C9B_9606	compared	23	23	1	1	0.005	-0.092	
-in_vivo	tRNA_Lys-TTT-6-1	tRNA	URS000071C635_9606	compared	33	32	2	1	0.256	0.056	0.653
-in_vivo	tRNA_Ala-CGC-3-1	tRNA	URS00006F4537_9606	compared	45	21	2	1	0.338	0.087	-0.021
+in_vivo	miRNA_MI0000076	miRNA	URS0000507C9B_9606	no profile in our run	23						
+in_vivo	tRNA_Lys-TTT-6-1	tRNA	URS000071C635_9606	compared	33	30	2	1	0.692	0.203	0.762
+in_vivo	tRNA_Ala-CGC-3-1	tRNA	URS00006F4537_9606	compared	45	19	2	1			0.548
 in_vivo	tRNA_Leu-AAG-1-1	tRNA		no sequence match	69						
 in_vivo	tRNA_Ala-TGC-3-1	tRNA		no sequence match	61						
-in_vivo	tRNA_Met-CAT-1-1	tRNA	URS0000145C5E_9606	compared	63	62	2	1	0.031	0.107	0.764
+in_vivo	tRNA_Met-CAT-1-1	tRNA	URS0000145C5E_9606	compared	63	62	2	1	0.127	0.147	0.667
 in_vivo	tRNA_Gly-TCC-3-1	tRNA		no sequence match	64						
-in_vivo	tRNA_Lys-TTT-3-1	tRNA	URS000022DD4A_9606	compared	63	62	2	1	0.190	0.042	0.915
+in_vivo	tRNA_Lys-TTT-3-1	tRNA	URS000022DD4A_9606	compared	63	62	2	1	0.338	0.121	0.847
 in_vivo	mRNAIntron_ZMYM1_chr1_35065268_35065302_po	mRNAIntron		no sequence match	13						
-in_vivo	tRNA_rna51505	tRNA	URS0000572B72_9606	compared	65	62	2	1	0.619	0.938	0.736
-in_vivo	snRNA_ENST00000384010.1	snRNA	URS000032B6B6_9606	compared	28	28	2	1	0.296	0.926	0.473
-in_vivo	miRNA_MI0001448	miRNA	URS000075EE47_9606	compared	25	25	2	1	0.131	0.558	0.501
+in_vivo	tRNA_rna51505	tRNA	URS0000572B72_9606	compared	65	62	2	1	0.730	0.943	0.792
+in_vivo	snRNA_ENST00000384010.1	snRNA	URS000032B6B6_9606	compared	28	28	2	1	0.288	0.918	0.291
+in_vivo	miRNA_MI0001448	miRNA	URS000075EE47_9606	no profile in our run	25						
 in_vivo	miRNA_MI0000115	miRNA	URS000017EE98_9606	no profile in our run	23						
-in_vivo	tRNA_Arg-CCG-2-1	tRNA	URS000059900F_9606	compared	64	62	2	1	0.494	0.464	0.726
-in_vivo	tRNA_Ala-AGC-1-1	tRNA	URS000063E4FD_9606	compared	58	57	2	1	0.291	0.313	0.497
+in_vivo	tRNA_Arg-CCG-2-1	tRNA	URS000059900F_9606	compared	64	62	2	1	0.598	0.512	0.664
+in_vivo	tRNA_Ala-AGC-1-1	tRNA	URS000063E4FD_9606	compared	58	57	2	1	0.545	0.569	0.428
 in_vivo	tRNA_Thr-AGT-2-1	tRNA	URS000047B05D_9606	no profile in our run	15						
-in_vivo	snoRNA_ENST00000630615.1	snoRNA	URS0000AA2284_9606	compared	59	59	2	1	0.821	0.873	0.939
+in_vivo	snoRNA_ENST00000630615.1	snoRNA	URS0000AA2284_9606	compared	59	58	2	1	0.802	0.872	0.919
 in_vivo	rRNA_5_spacer	rRNA		no sequence match	72						
 in_vivo	snoRNA_SNORD59B_chr12_56643661_56643750_neg	snoRNA		no sequence match	65						
 in_vivo	tRNA_Thr-TGT-1-1	tRNA	URS000065464E_9606	no profile in our run	15						
-in_vivo	tRNA_Trp-CCA-4-1	tRNA	URS000038F4B2_9606	compared	62	32	2	1	0.327	0.120	0.785
-in_vivo	snoRNA_ENST00000364009.1	snoRNA	URS000081501D_9606	compared	78	78	2	1	0.728	0.903	0.962
+in_vivo	tRNA_Trp-CCA-4-1	tRNA	URS000038F4B2_9606	compared	62	32	2	1	0.510	0.325	0.799
+in_vivo	snoRNA_ENST00000364009.1	snoRNA	URS000081501D_9606	compared	78	78	2	1	0.729	0.908	0.910
 in_vivo	miRNA_MI0000266	miRNA	URS000048795E_9606	no profile in our run	23						
 in_vivo	tRNA_Phe-GAA-2-1	tRNA		no sequence match	49						
-in_vivo	snoRNA_ENST00000408612.1	snoRNA	URS00006E3D71_9606	compared	67	67	2	1	0.819	0.934	0.953
+in_vivo	snoRNA_ENST00000408612.1	snoRNA	URS00006E3D71_9606	compared	67	65	2	1	0.833	0.934	0.964
 in_vivo	snoRNA_SNORD81_chr1_173864126_173864218_neg	snoRNA		no sequence match	65						
-in_vivo	tRNA_rna7134	tRNA	URS000047CD44_9606	compared	64	62	2	1	0.141	0.169	0.760
-in_vivo	snoRNA_ENST00000384048.1	snoRNA	URS00000335D1_9606	compared	59	59	2	1	0.764	0.780	0.983
-in_vivo	tRNA_Gly-CCC-1-1	tRNA	URS00004BF687_9606	compared	62	61	2	1	0.496	0.797	0.784
+in_vivo	tRNA_rna7134	tRNA	URS000047CD44_9606	compared	64	61	2	1	0.366	0.890	0.770
+in_vivo	snoRNA_ENST00000384048.1	snoRNA	URS00000335D1_9606	compared	59	59	2	1	0.750	0.763	0.965
+in_vivo	tRNA_Gly-CCC-1-1	tRNA	URS00004BF687_9606	compared	62	61	2	1	0.671	0.875	0.861
 in_vivo	miRNA_MI0001150	miRNA	URS000075D019_9606	no profile in our run	22						
-in_vivo	Y_RNA_NR_001571.2	Y	URS00004A2461_9606	compared	45	39	2	1	0.834	0.842	0.939
-in_vivo	snoRNA_ENST00000364805.1	snoRNA	URS00006D7506_9606	compared	78	78	2	1	0.776	0.735	0.981
+in_vivo	Y_RNA_NR_001571.2	Y	URS00004A2461_9606	compared	45	37	2	1	0.857	0.901	0.907
+in_vivo	snoRNA_ENST00000364805.1	snoRNA	URS00006D7506_9606	compared	78	78	2	1	0.760	0.744	0.973
 in_vivo	miRNA_MI0000109	miRNA	URS0000561D92_9606	no profile in our run	22						
 in_vivo	miRNA_MI0000786	miRNA	URS00006B86A6_9606	no profile in our run	21						
-in_vivo	snRNA_ENST00000516403.1	snRNA	URS000072D59F_9606	compared	26	26	2	1	0.061	-0.288	0.757
+in_vivo	snRNA_ENST00000516403.1	snRNA	URS000072D59F_9606	compared	26	26	2	1	-0.100	-0.413	0.644
 in_vivo	tRNA_rna15496	tRNA		no sequence match	68						
-in_vivo	tRNA_rna88408	tRNA	URS0000225EE1_9606	compared	29	27	2	1	0.158	0.032	0.345
-in_vivo	miRNA_MI0000071	miRNA	URS000032AA22_9606	compared	23	23	2	1	0.020	-0.112	0.723
+in_vivo	tRNA_rna88408	tRNA	URS0000225EE1_9606	compared	29	27	2	1	0.154	0.168	0.363
+in_vivo	miRNA_MI0000071	miRNA	URS000032AA22_9606	no profile in our run	23						
 in_vivo	snoRNA_SNORD80_chr1_173864806_173864905_neg	snoRNA		no sequence match	69						
 in_vivo	snoRNA_ENST00000516978.2	snoRNA		no sequence match	59						
-in_vivo	snoRNA_ENST00000383875.1	snoRNA	URS000005BADB_9606	compared	59	59	2	1	0.707	0.695	0.910
-in_vivo	snoRNA_ENST00000386307.1	snoRNA	URS000071403B_9606	compared	75	75	2	1	0.791	0.786	0.925
+in_vivo	snoRNA_ENST00000383875.1	snoRNA	URS000005BADB_9606	compared	59	59	1	1	0.671	0.694	
+in_vivo	snoRNA_ENST00000386307.1	snoRNA	URS000071403B_9606	compared	75	55	2	1	0.758	0.910	0.882
 in_vivo	tRNA_rna51697	tRNA	URS0000C8E9D4_9606	no profile in our run	17						
-in_vivo	snoRNA_ENST00000362883.1	snoRNA	URS00006F39E7_9606	compared	64	64	2	1	0.737	0.758	0.978
-in_vivo	snoRNA_ENST00000364953.1	snoRNA	URS0000712944_9606	compared	58	58	2	1	0.843	0.676	0.957
-in_vivo	snRNA_ENST00000365668.1	snRNA	URS0002A14876_9606	compared	26	26	2	1	0.479	0.677	0.396
-in_vivo	tRNA_Thr-AGT-1-1	tRNA	URS00000A1A88_9606	compared	31	31	2	1	0.687	0.343	0.463
+in_vivo	snoRNA_ENST00000362883.1	snoRNA	URS00006F39E7_9606	compared	64	64	2	1	0.732	0.759	0.967
+in_vivo	snoRNA_ENST00000364953.1	snoRNA	URS0000712944_9606	compared	58	58	2	1	0.850	0.672	0.959
+in_vivo	snRNA_ENST00000365668.1	snRNA	URS0002A14876_9606	compared	26	19	1	1			
+in_vivo	tRNA_Thr-AGT-1-1	tRNA	URS00000A1A88_9606	compared	31	31	2	1	0.639	0.319	0.703
 in_vivo	tRNA_Val-TAC-1-1	tRNA		no sequence match	64						
 in_vivo	snoRNA_SNORD78_chr1_173865602_173865685_neg	snoRNA		no sequence match	12						
-in_vivo	miRNA_MI0033419	miRNA	URS0000D50918_9606	compared	57	57	2	1	0.719	0.866	0.982
-in_vivo	tRNA_Gly-GCC-3-1	tRNA	URS000009AC8B_9606	compared	48	47	2	1	0.556	0.571	0.872
-in_vivo	tRNA_Arg-TCG-1-1	tRNA	URS00000CC06A_9606	compared	58	56	2	1	0.465	0.018	0.696
+in_vivo	miRNA_MI0033419	miRNA	URS0000D50918_9606	compared	57	57	2	1	0.699	0.864	0.976
+in_vivo	tRNA_Gly-GCC-3-1	tRNA	URS000009AC8B_9606	compared	48	47	2	1	0.605	0.613	0.900
+in_vivo	tRNA_Arg-TCG-1-1	tRNA	URS00000CC06A_9606	compared	58	37	2	1	0.402	-0.019	0.692
 in_vivo	tRNA_Met-CAT-6-1	tRNA		no sequence match	40						
 in_vivo	tRNA_Ile-AAT-4-1	tRNA		no sequence match	40						
 in_vivo	miRNA_MI0000070	miRNA	URS000056BFD0_9606	no profile in our run	23						
-in_vivo	tRNA_Ala-AGC-4-1	tRNA	URS0000209048_9606	compared	62	60	2	1	0.255	0.083	0.705
-in_vivo	snoRNA_ENST00000364533.1	snoRNA	URS000062548B_9606	compared	81	81	2	1	0.652	0.692	0.893
+in_vivo	tRNA_Ala-AGC-4-1	tRNA	URS0000209048_9606	compared	62	60	2	1	0.613	0.510	0.705
+in_vivo	snoRNA_ENST00000364533.1	snoRNA	URS000062548B_9606	compared	81	81	1	1	0.662	0.706	
 in_vivo	tRNA_Val-AAC-1-1	tRNA		no sequence match	65						
 in_vivo	tRNA_Ser-TGA-3-1	tRNA		no sequence match	21						
-in_vivo	snoRNA_ENST00000448188.1	snoRNA	URS0000406CED_9606	compared	40	40	1	1	0.870	0.622	
-in_vivo	tRNA_Arg-CCT-1-1	tRNA	URS00002D7BB5_9606	compared	36	34	2	1	0.433	0.323	0.874
+in_vivo	snoRNA_ENST00000448188.1	snoRNA	URS0000406CED_9606	compared	40	40	1	1	0.846	0.655	
+in_vivo	tRNA_Arg-CCT-1-1	tRNA	URS00002D7BB5_9606	compared	36	34	2	1	0.481	0.531	0.810
 in_vivo	snoRNA_SNORD50A_chr6_85677268_85677368_neg	snoRNA		no sequence match	69						
-in_vivo	tRNA_Trp-CCA-2-1	tRNA	URS00001A72CE_9606	compared	61	59	2	1	0.108	-0.005	0.775
+in_vivo	tRNA_Trp-CCA-2-1	tRNA	URS00001A72CE_9606	compared	61	45	2	1	0.254	-0.023	0.736
 in_vivo	tRNA_Gly-GCC-2-1	tRNA		no sequence match	63						
-in_vivo	snoRNA_ENST00000363981.1	snoRNA	URS000041615F_9606	compared	66	66	2	1	0.859	0.611	0.924
+in_vivo	snoRNA_ENST00000363981.1	snoRNA	URS000041615F_9606	compared	66	15	2	1			
 in_vivo	snoRNA_SNORD79_chr1_173865287_173865429_neg	snoRNA		no sequence match	16						
-in_vivo	snoRNA_ENST00000384229.1	snoRNA	URS00003B08B2_9606	compared	65	65	2	1	0.781	0.721	0.979
+in_vivo	snoRNA_ENST00000384229.1	snoRNA	URS00003B08B2_9606	compared	65	65	2	1	0.787	0.724	0.946
 in_vivo	miRNA_MI0000084	miRNA	URS000075C05A_9606	no profile in our run	22						
 in_vivo	tRNA_Pro-CGG-1-1	tRNA		no sequence match	60						
-in_vivo	snoRNA_ENST00000413522.1	snoRNA	URS0000434604_9606	compared	64	64	2	1	0.721	0.725	0.921
-in_vivo	tRNA_Asp-GTC-5-1	tRNA	URS000064A807_9606	compared	36	36	2	1	0.466	0.312	0.926
+in_vivo	snoRNA_ENST00000413522.1	snoRNA	URS0000434604_9606	compared	64	56	2	1	0.727	0.703	0.909
+in_vivo	tRNA_Asp-GTC-5-1	tRNA	URS000064A807_9606	compared	36	36	2	1	0.422	0.290	0.921
 in_vivo	tRNA_Asn-GTT-1-1	tRNA		no sequence match	31						
-in_vivo	tRNA_Trp-CCA-1-1	tRNA	URS00001618FC_9606	compared	56	53	2	1	0.379	0.011	0.845
-in_vivo	rRNA_RNA45SN1_chr21_8441144_8441323_po	rRNA	URS0000ABD87F_9606	compared	172	170	2	1	0.816	0.958	0.942
-in_vivo	rRNA_5S	rRNA	URS00000F9D45_9606	compared	115	115	2	1	0.770	0.779	0.919
-in_vivo	tRNA_Leu-CAG-2-1	tRNA	URS00000FB60D_9606	compared	67	65	2	1	0.491	0.772	0.928
+in_vivo	tRNA_Trp-CCA-1-1	tRNA	URS00001618FC_9606	compared	56	50	2	1	0.623	0.063	0.813
+in_vivo	rRNA_RNA45SN1_chr21_8441144_8441323_po	rRNA	URS0000ABD87F_9606	compared	172	169	2	1	0.845	0.966	0.940
+in_vivo	rRNA_5S	rRNA	URS00000F9D45_9606	compared	115	115	2	1	0.789	0.777	0.904
+in_vivo	tRNA_Leu-CAG-2-1	tRNA	URS00000FB60D_9606	compared	67	65	2	1	0.570	0.775	0.891
 in_vivo	tRNA_Tyr-GTA-chr14-8	tRNA		no sequence match	23						
 in_vivo	tRNA_Trp-CCA-3-1	tRNA		no sequence match	48						
-in_vivo	miRNA_MI0000265	miRNA	URS00004C38BB_9606	compared	24	24	2	1	0.229	0.871	0.722
-in_vivo	snoRNA_ENST00000365607.2	snoRNA	URS00006B61AB_9606	compared	62	62	2	1	0.674	0.964	0.972
-in_vivo	snoRNA_ENST00000606577.1	snoRNA	URS000065235D_9606	compared	73	73	2	1	0.766	0.716	0.978
-in_vivo	snoRNA_ENST00000408061.1	snoRNA	URS00006611EB_9606	compared	85	85	2	1	0.801	0.635	0.935
-in_vivo	snoRNA_ENST00000459163.1	snoRNA	URS0000651282_9606	compared	61	61	2	1	0.789	0.954	0.974
+in_vivo	miRNA_MI0000265	miRNA	URS00004C38BB_9606	no profile in our run	24						
+in_vivo	snoRNA_ENST00000365607.2	snoRNA	URS00006B61AB_9606	compared	62	62	2	1	0.694	0.962	0.947
+in_vivo	snoRNA_ENST00000606577.1	snoRNA	URS000065235D_9606	compared	73	73	2	1	0.781	0.713	0.957
+in_vivo	snoRNA_ENST00000408061.1	snoRNA	URS00006611EB_9606	compared	85	85	2	1	0.774	0.639	0.910
+in_vivo	snoRNA_ENST00000459163.1	snoRNA	URS0000651282_9606	compared	61	61	2	1	0.771	0.954	0.923
 in_vivo	tRNA_Ser-TGA-2-1	tRNA		no sequence match	50						
 in_vivo	snoRNA_SNORD31_chr11_62853301_62853393_neg	snoRNA		no sequence match	62						
 in_vivo	tRNA_Gln-CTG-5-1	tRNA	URS00006DA515_9606	compared	15	0	1	1			
-in_vivo	tRNA_Ala-TGC-4-1	tRNA	URS00006C8EDF_9606	compared	61	59	2	1	0.511	0.628	0.835
+in_vivo	tRNA_Ala-TGC-4-1	tRNA	URS00006C8EDF_9606	compared	61	59	2	1	0.519	0.650	0.740
 in_vivo	tRNA_Leu-CAG-1-1	tRNA		no sequence match	71						
-in_vivo	snRNA_ENST00000363299.1	snRNA	URS0003422365_9606	compared	34	34	2	1	0.659	0.342	0.832
-in_vivo	snoRNA_ENST00000384147.1	snoRNA	URS0000197BB5_9606	compared	67	67	2	1	0.733	0.440	0.948
-in_vivo	miRNA_MI0000299	miRNA	URS000075C381_9606	compared	24	24	1	1	nan	nan	
+in_vivo	snRNA_ENST00000363299.1	snRNA	URS0003422365_9606	compared	34	34	1	1	0.694	0.409	
+in_vivo	snoRNA_ENST00000384147.1	snoRNA	URS0000197BB5_9606	compared	67	67	2	1	0.712	0.495	0.898
+in_vivo	miRNA_MI0000299	miRNA	URS000075C381_9606	no profile in our run	24						
 in_vivo	tRNA_Gln-TTG-2-1	tRNA		no sequence match	53						
-in_vivo	snoRNA_ENST00000386062.1	snoRNA	URS000051B5A1_9606	compared	56	56	2	1	0.639	0.196	0.964
-in_vivo	tRNA_Ile-AAT-5-1	tRNA	URS0000610FFE_9606	compared	41	36	2	1	0.168	-0.042	0.796
+in_vivo	snoRNA_ENST00000386062.1	snoRNA	URS000051B5A1_9606	compared	56	56	2	1	0.612	0.177	0.936
+in_vivo	tRNA_Ile-AAT-5-1	tRNA	URS0000610FFE_9606	compared	41	36	2	1	0.224	-0.023	0.770
 in_vivo	intergenic_chr17_35151217_35151287_neg	intergenic		no sequence match	35						
-in_vivo	tRNA_Gly-CCC-2-1	tRNA	URS0000502C74_9606	compared	64	64	2	1	0.445	0.432	0.878
-in_vivo	tRNA_Thr-TGT-5-1	tRNA	URS00000F30A4_9606	compared	46	44	2	1	0.505	0.696	0.641
+in_vivo	tRNA_Gly-CCC-2-1	tRNA	URS0000502C74_9606	compared	64	64	2	1	0.691	0.607	0.840
+in_vivo	tRNA_Thr-TGT-5-1	tRNA	URS00000F30A4_9606	compared	46	20	2	1	0.732	0.655	0.526
 in_vivo	rRNA_28S	rRNA		no sequence match	1961						
 in_vivo	tRNA_Pro-AGG-1-1	tRNA		no sequence match	61						
 in_vivo	RNase_MRP_RNAExon_RMRP_chr9_35657746_35658020_neg	RNase		no sequence match	32						
-in_vivo	snoRNA_ENST00000408189.1	snoRNA	URS000062ED01_9606	compared	52	52	1	1	0.821	0.818	
+in_vivo	snoRNA_ENST00000408189.1	snoRNA	URS000062ED01_9606	compared	52	52	1	1	0.830	0.834	
 in_vivo	miRNA_MI0000750	miRNA	URS000075C1BF_9606	no profile in our run	22						
 in_vivo	tRNA_Leu-TAG-1-1	tRNA		no sequence match	69						
-in_vivo	miRNA_MI0000094	miRNA	URS00002E728C_9606	compared	22	22	1	1	nan	nan	
-in_vivo	Y_RNA_NR_004393.1	Y	URS0002316A23_9606	compared	50	25	1	1	0.675	0.898	
+in_vivo	miRNA_MI0000094	miRNA	URS00002E728C_9606	no profile in our run	22						
+in_vivo	Y_RNA_NR_004393.1	Y	URS0002316A23_9606	compared	50	25	1	1	0.652	0.905	
 in_vivo	tRNA_Arg-TCG-2-1	tRNA		no sequence match	18						
-in_vivo	tRNA_Ser-AGA-1-1	tRNA	URS00006C14B2_9606	compared	22	21	2	1	-0.070	0.057	0.777
-in_vivo	miRNA_MI0000255	miRNA	URS000036BDAF_9606	compared	24	24	1	1	0.316	0.432	
+in_vivo	tRNA_Ser-AGA-1-1	tRNA	URS00006C14B2_9606	compared	22	21	2	1	-0.246	-0.096	0.602
+in_vivo	miRNA_MI0000255	miRNA	URS000036BDAF_9606	no profile in our run	24						
 in_vivo	tRNA_Lys-CTT-1-1	tRNA		no sequence match	63						
-in_vivo	snoRNA_ENST00000384706.1	snoRNA	URS000015A7CF_9606	compared	25	25	1	1	0.876	0.676	
-in_vivo	tRNA_Ala-AGC-6-1	tRNA	URS000071E903_9606	compared	45	25	2	1	0.479	0.772	0.709
+in_vivo	snoRNA_ENST00000384706.1	snoRNA	URS000015A7CF_9606	compared	25	19	1	1			
+in_vivo	tRNA_Ala-AGC-6-1	tRNA	URS000071E903_9606	compared	45	25	2	1	0.603	0.612	0.821
 in_vivo	miRNA_MI0000295	miRNA	URS00003735F0_9606	no profile in our run	22						
-in_vivo	tRNA_Gln-CTG-6-1	tRNA	URS000064F320_9606	compared	36	35	2	1	0.340	0.391	0.609
-in_vivo	tRNA_Thr-TGT-2-1	tRNA	URS0000023412_9606	compared	32	10	2	1			0.663
-in_vivo	tRNA_Asn-GTT-2-1	tRNA	URS000059D2BF_9606	compared	43	40	2	1	0.241	0.271	0.904
+in_vivo	tRNA_Gln-CTG-6-1	tRNA	URS000064F320_9606	compared	36	26	1	1	0.634	0.541	
+in_vivo	tRNA_Thr-TGT-2-1	tRNA	URS0000023412_9606	compared	32	9	2	1			0.618
+in_vivo	tRNA_Asn-GTT-2-1	tRNA	URS000059D2BF_9606	compared	43	40	2	1	0.404	0.352	0.896
 in_vivo	tRNA_Phe-GAA-3-1	tRNA		no sequence match	16						
-in_vivo	snoRNA_ENST00000383953.1	snoRNA	URS00002E0A2C_9606	compared	87	86	2	1	0.743	0.883	0.850
+in_vivo	snoRNA_ENST00000383953.1	snoRNA	URS00002E0A2C_9606	compared	87	87	1	1	0.712	0.844	
 in_vivo	miRNA_MI0000072	miRNA	URS00003B0CDB_9606	no profile in our run	23						
 in_vivo	miRNA_MI0000542	miRNA	URS0000D53E88_9606	no profile in our run	22						
-in_vivo	snoRNA_ENST00000362704.1	snoRNA	URS000062F4C6_9606	compared	62	62	2	1	0.535	0.354	0.970
+in_vivo	snoRNA_ENST00000362704.1	snoRNA	URS000062F4C6_9606	compared	62	62	2	1	0.560	0.362	0.954
 in_vivo	miRNA_MI0000465	miRNA	URS000075BBD9_9606	no profile in our run	22						
 in_vivo	tRNA_Ala-AGC-3-1	tRNA		no sequence match	46						
-in_vivo	snoRNA_ENST00000384390.1	snoRNA	URS000071EB91_9606	compared	81	81	2	1	0.688	0.808	0.930
-in_vivo	tRNA_Leu-TAA-1-1	tRNA	URS000064E10F_9606	compared	59	56	2	1	0.783	0.978	0.791
+in_vivo	snoRNA_ENST00000384390.1	snoRNA	URS000071EB91_9606	compared	81	81	1	1	0.659	0.810	
+in_vivo	tRNA_Leu-TAA-1-1	tRNA	URS000064E10F_9606	compared	59	56	2	1	0.755	0.983	0.767
 in_vivo	tRNA_Ala-CGC-1-1	tRNA		no sequence match	61						
 in_vivo	snoRNA_SNORD76_chr1_173866571_173866713_neg	snoRNA		no sequence match	74						
-in_vivo	snoRNA_ENST00000410413.1	snoRNA	URS0000673CBC_9606	compared	62	62	2	1	0.800	0.852	0.921
+in_vivo	snoRNA_ENST00000410413.1	snoRNA	URS0000673CBC_9606	compared	62	62	1	1	0.810	0.846	
 in_vivo	tRNA_Ser-AGA-2-1	tRNA		no sequence match	19						
-in_vivo	tRNA_Arg-ACG-2-1	tRNA	URS00002DDD59_9606	compared	61	59	2	1	0.245	0.340	0.879
+in_vivo	tRNA_Arg-ACG-2-1	tRNA	URS00002DDD59_9606	compared	61	59	2	1	0.428	0.556	0.744
 in_vivo	miRNA_MI0000095	miRNA	URS00000DDD35_9606	no profile in our run	23						
 in_vivo	snoRNA_SNORA103_chr1_173866278_173866473_neg	snoRNA		no sequence match	60						
 in_vivo	tRNA_Lys-CTT-3-1	tRNA		no sequence match	61						
 in_vivo	tRNA_Ala-TGC-2-1	tRNA		no sequence match	61						
-in_vivo	tRNA_Val-AAC-6-1	tRNA	URS000071ED2F_9606	compared	23	23	2	1	0.348	0.022	0.217
+in_vivo	tRNA_Val-AAC-6-1	tRNA	URS000071ED2F_9606	compared	23	23	2	1	0.276	0.700	0.068
 in_vivo	snRNA_ENST00000610976.1	snRNA		no sequence match	28						
 in_vivo	tRNA_Ala-AGC-5-1	tRNA		no sequence match	59						
-in_vivo	tRNA_Ser-AGA-4-1	tRNA	URS000071DF37_9606	compared	26	18	2	1			0.355
+in_vivo	tRNA_Ser-AGA-4-1	tRNA	URS000071DF37_9606	compared	26	22	1	1	0.579	0.159	
 in_vivo	tRNA_Leu-AAG-3-1	tRNA		no sequence match	55						
 in_vivo	tRNA_Arg-TCT-1-1	tRNA		no sequence match	31						
-in_vivo	tRNA_Arg-TCG-5-1	tRNA	URS00001F9D54_9606	compared	39	38	2	1	0.648	0.749	0.912
+in_vivo	tRNA_Arg-TCG-5-1	tRNA	URS00001F9D54_9606	compared	39	37	2	1	0.746	0.796	0.873
 in_vivo	tRNA_rna51504	tRNA		no sequence match	66						
-in_vivo	snRNA_ENST00000458811.1	snRNA	URS000036B0CC_9606	compared	41	41	2	1	0.778	0.395	0.804
+in_vivo	snRNA_ENST00000458811.1	snRNA	URS000036B0CC_9606	compared	41	39	2	1	0.749	0.407	0.788
 in_vivo	snoRNA_ENST00000386967.1	snoRNA	URS0000185C0B_9606	compared	14	14	1	1			
-in_vivo	snoRNA_ENST00000384320.2	snoRNA	URS0000A77ED7_9606	compared	68	68	2	1	0.758	0.523	0.977
+in_vivo	snoRNA_ENST00000384320.2	snoRNA	URS0000A77ED7_9606	compared	68	67	2	1	0.747	0.503	0.964
 in_vivo	tRNA_Thr-CGT-4-1	tRNA		no sequence match	36						
-in_vivo	snRNA_ENST00000363286.1	snRNA	URS000075B029_9606	compared	34	33	2	1	0.718	0.662	0.923
-in_vivo	tRNA_Ala-AGC-8-1	tRNA	URS00003D2CC9_9606	compared	63	61	2	1	0.145	0.268	0.657
-in_vivo	snoRNA_ENST00000579879.1	snoRNA	URS00006CCF53_9606	compared	62	62	2	1	0.798	0.865	0.961
+in_vivo	snRNA_ENST00000363286.1	snRNA	URS000075B029_9606	compared	34	33	2	1	0.757	0.666	0.876
+in_vivo	tRNA_Ala-AGC-8-1	tRNA	URS00003D2CC9_9606	compared	63	61	2	1	0.360	0.404	0.644
+in_vivo	snoRNA_ENST00000579879.1	snoRNA	URS00006CCF53_9606	compared	62	62	2	1	0.803	0.874	0.951
 in_vivo	snoRNA_SNORD44_chr1_173865895_173866028_neg	snoRNA		no sequence match	58						
-in_vivo	tRNA_Arg-TCG-3-1	tRNA	URS000066103F_9606	compared	63	62	2	1	0.489	0.175	0.816
-in_vivo	tRNA_Ala-TGC-1-1	tRNA	URS00006C6D0A_9606	compared	61	57	2	1	0.299	0.493	0.813
+in_vivo	tRNA_Arg-TCG-3-1	tRNA	URS000066103F_9606	compared	63	52	2	1	0.623	0.284	0.878
+in_vivo	tRNA_Ala-TGC-1-1	tRNA	URS00006C6D0A_9606	compared	61	55	2	1	0.505	0.567	0.710
 in_vivo	tRNA_Cys-GCA-2-1	tRNA		no sequence match	30						
-in_vivo	tRNA_Glu-TTC-2-1	tRNA	URS00003C9A26_9606	compared	64	62	2	1	0.606	0.885	0.716
+in_vivo	tRNA_Glu-TTC-2-1	tRNA	URS00003C9A26_9606	compared	64	63	2	1	0.587	0.865	0.622
 in_vivo	tRNA_Trp-CCA-5-1	tRNA		no sequence match	16						
 in_vivo	tRNA_Gly-TCC-2-1	tRNA		no sequence match	63						
-in_vivo	snoRNA_ENST00000365382.1	snoRNA	URS000066E3F5_9606	compared	82	82	2	1	0.714	0.840	0.955
+in_vivo	snoRNA_ENST00000365382.1	snoRNA	URS000066E3F5_9606	compared	82	82	2	1	0.715	0.831	0.930
 in_vivo	miRNA_MI0001445	miRNA	URS000075B951_9606	no profile in our run	23						
 in_vivo	tRNA_Arg-CCT-2-1	tRNA		no sequence match	62						
 in_vivo	tRNA_Met-CAT-4-1	tRNA		no sequence match	59						
-in_vivo	tRNA_Gly-GCC-1-1	tRNA	URS000063FB43_9606	compared	64	62	2	1	0.550	0.847	0.875
-in_vivo	rRNA_RNA45SN3_chr21_8401641_8401747_po	rRNA	URS0000ABD879_9606	compared	33	33	2	1	0.899	0.972	0.916
+in_vivo	tRNA_Gly-GCC-1-1	tRNA	URS000063FB43_9606	compared	64	63	2	1	0.649	0.825	0.861
+in_vivo	rRNA_RNA45SN3_chr21_8401641_8401747_po	rRNA	URS0000ABD879_9606	compared	33	33	2	1	0.909	0.984	0.891
 in_vivo	tRNA_Arg-ACG-1-1	tRNA		no sequence match	51						
-in_vivo	tRNA_rna54142	tRNA	URS000070BF11_9606	compared	29	0	2	1			
-in_vivo	tRNA_Ser-TGA-4-1	tRNA	URS000024B38F_9606	compared	63	48	2	1	0.371	0.967	0.790
+in_vivo	tRNA_rna54142	tRNA	URS000070BF11_9606	compared	29	7	2	1			
+in_vivo	tRNA_Ser-TGA-4-1	tRNA	URS000024B38F_9606	compared	63	48	2	1	0.432	0.967	0.876
 in_vivo	miRNA_MI0000093	miRNA	URS00002B6637_9606	no profile in our run	22						
 in_vivo	tRNA_Val-CAC-8-1	tRNA		no sequence match	23						
-in_vivo	tRNA_Val-TAC-2-1	tRNA	URS000038803E_9606	compared	62	60	2	1	0.508	0.733	0.810
+in_vivo	tRNA_Val-TAC-2-1	tRNA	URS000038803E_9606	compared	62	60	2	1	0.706	0.760	0.770
 in_vivo	miRNA_MI0000294	miRNA	URS0000332092_9606	no profile in our run	22						
-in_vivo	snoRNA_ENST00000365444.1	snoRNA	URS0000691595_9606	compared	65	65	2	1	0.709	0.721	0.979
+in_vivo	snoRNA_ENST00000365444.1	snoRNA	URS0000691595_9606	compared	65	63	2	1	0.692	0.712	0.954
 in_vivo	miRNA_MI0000809	miRNA	URS00002ECE14_9606	no profile in our run	21						
-in_vivo	tRNA_His-GTG-1-1	tRNA	URS000044BAE3_9606	compared	63	62	2	1	0.123	0.728	0.753
-in_vivo	tRNA_Leu-TAG-2-1	tRNA	URS0000637E4A_9606	compared	70	64	2	1	0.603	0.808	0.877
-in_vivo	snoRNA_ENST00000459299.1	snoRNA	URS000064F355_9606	compared	82	81	2	1	0.843	0.948	0.906
-in_vivo	tRNA_Leu-TAG-3-1	tRNA	URS000005AEAB_9606	compared	71	64	2	1	0.664	0.809	0.842
+in_vivo	tRNA_His-GTG-1-1	tRNA	URS000044BAE3_9606	compared	63	63	2	1	0.371	0.748	0.688
+in_vivo	tRNA_Leu-TAG-2-1	tRNA	URS0000637E4A_9606	compared	70	65	2	1	0.678	0.844	0.889
+in_vivo	snoRNA_ENST00000459299.1	snoRNA	URS000064F355_9606	compared	82	81	1	1	0.787	0.929	
+in_vivo	tRNA_Leu-TAG-3-1	tRNA	URS000005AEAB_9606	compared	71	65	2	1	0.751	0.870	0.823
 in_vivo	miRNA_MI0000078	miRNA	URS00003A4D14_9606	no profile in our run	22						
 in_vivo	tRNA_iMet-CAT-2-1	tRNA		no sequence match	47						
 in_vivo	tRNA_Ala-AGC-13-1	tRNA		no sequence match	43						
-in_vivo	tRNA_Gly-TCC-1-1	tRNA	URS00000AED6F_9606	compared	63	60	2	1	0.541	0.276	0.912
-in_vivo	tRNA_SeC-TCA-1-1	tRNA	URS00001DA281_9606	compared	23	2	2	1			
-in_vivo	snRNA_ENST00000362477.1	snRNA	URS0003422613_9606	compared	35	35	2	1	0.735	0.900	0.860
+in_vivo	tRNA_Gly-TCC-1-1	tRNA	URS00000AED6F_9606	compared	63	61	2	1	0.591	0.380	0.885
+in_vivo	tRNA_SeC-TCA-1-1	tRNA	URS00001DA281_9606	compared	23	3	1	1			
+in_vivo	snRNA_ENST00000362477.1	snRNA	URS0003422613_9606	compared	35	35	2	1	0.739	0.904	0.813
 in_vivo	tRNA_rna122365	tRNA		no sequence match	17						
 in_vivo	tRNA_Pro-CGG-2-1	tRNA		no sequence match	58						
-in_vivo	tRNA_Ala-TGC-6-1	tRNA	URS00006C133C_9606	compared	24	23	2	1	-0.391	-0.202	0.534
+in_vivo	tRNA_Ala-TGC-6-1	tRNA	URS00006C133C_9606	compared	24	22	2	1	-0.005	-0.020	0.405
 in_vivo	snoRNA_SNORD74_chr1_173867632_173867743_neg	snoRNA		no sequence match	63						
-in_vivo	snoRNA_ENST00000363214.1	snoRNA	URS0000714052_9606	compared	64	64	2	1	0.613	0.928	0.926
+in_vivo	snoRNA_ENST00000363214.1	snoRNA	URS0000714052_9606	compared	64	64	2	1	0.583	0.924	0.925
 in_vivo	tRNA_Ile-AAT-2-1	tRNA		no sequence match	41						
-in_vivo	snRNA_ENST00000611544.1	snRNA	URS00006A3E7F_9606	compared	63	61	2	1	0.746	0.964	0.570
-in_vivo	tRNA_Gln-CTG-4-1	tRNA	URS00006365BC_9606	compared	41	39	2	1	0.171	0.270	0.753
+in_vivo	snRNA_ENST00000611544.1	snRNA	URS00006A3E7F_9606	compared	63	52	2	1	0.763	0.965	0.585
+in_vivo	tRNA_Gln-CTG-4-1	tRNA	URS00006365BC_9606	compared	41	39	2	1	0.470	0.327	0.658
 in_vivo	tRNA_Pro-TGG-3-1	tRNA		no sequence match	59						
-in_vivo	snoRNA_ENST00000363753.1	snoRNA	URS0000651CAB_9606	compared	65	65	2	1	0.495	0.583	0.985
+in_vivo	snoRNA_ENST00000363753.1	snoRNA	URS0000651CAB_9606	compared	65	65	2	1	0.485	0.598	0.974
 in_vivo	intergenic_chr11_123003600_123003663_po	intergenic		no sequence match	20						
 in_vivo	miRNA_MI0005566	miRNA	URS000075BF8B_9606	no profile in our run	22						
-in_vivo	tRNA_Asp-GTC-1-1	tRNA	URS000013899F_9606	compared	63	61	2	1	0.586	0.341	0.966
-in_vivo	tRNA_Lys-CTT-2-1	tRNA	URS00001AD596_9606	compared	63	59	2	1	0.232	0.421	0.948
+in_vivo	tRNA_Asp-GTC-1-1	tRNA	URS000013899F_9606	compared	63	61	2	1	0.610	0.450	0.938
+in_vivo	tRNA_Lys-CTT-2-1	tRNA	URS00001AD596_9606	compared	63	59	2	1	0.599	0.521	0.905
 in_vivo	tRNA_Pro-TGG-1-1	tRNA		no sequence match	47						
 in_vivo	tRNA_Ala-AGC-7-1	tRNA		no sequence match	24						
 in_vivo	lncRNAIntron_LOC107986560_chr6_4427982_4428083_po	lncRNAIntron		no sequence match	66						
-in_vivo	snoRNA_ENST00000459475.1	snoRNA	URS00006DE18B_9606	compared	69	68	2	1	0.807	0.915	0.955
-in_vivo	tRNA_Ser-CGA-4-1	tRNA	URS0000278E1B_9606	compared	19	16	2	1			0.384
-in_vivo	tRNA_Ala-AGC-12-1	tRNA	URS0000636BA8_9606	compared	40	37	2	1	0.470	0.444	0.536
-in_vivo	tRNA_Val-AAC-3-1	tRNA	URS0000750232_9606	compared	22	22	2	1	0.249	0.470	0.608
+in_vivo	snoRNA_ENST00000459475.1	snoRNA	URS00006DE18B_9606	compared	69	66	2	1	0.799	0.913	0.923
+in_vivo	tRNA_Ser-CGA-4-1	tRNA	URS0000278E1B_9606	compared	19	16	2	1			
+in_vivo	tRNA_Ala-AGC-12-1	tRNA	URS0000636BA8_9606	compared	40	23	2	1	0.748	0.773	0.858
+in_vivo	tRNA_Val-AAC-3-1	tRNA	URS0000750232_9606	compared	22	22	2	1	0.568	0.569	0.725
 in_vivo	tRNA_Lys-CTT-4-1	tRNA		no sequence match	63						
 in_vivo	miRNA_MI0000108	miRNA	URS0000302909_9606	no profile in our run	22						
 in_vivo	miRNA_MI0019116	miRNA	URS000075DAD1_9606	no profile in our run	16						
-in_vivo	tRNA_Thr-CGT-2-1	tRNA	URS00001D9AFB_9606	compared	36	35	2	1	0.434	0.965	0.776
+in_vivo	tRNA_Thr-CGT-2-1	tRNA	URS00001D9AFB_9606	compared	36	35	2	1	0.380	0.964	0.769
 in_vivo	tRNA_Thr-TGT-4-1	tRNA		no sequence match	55						
 in_vivo	tRNA_Asn-GTT-3-1	tRNA		no sequence match	43						
 in_vivo	miRNA_MI0000253	miRNA	URS00004C7B32_9606	no profile in our run	21						
 in_vivo	tRNA_Arg-TCG-4-1	tRNA		no sequence match	16						
-in_vivo	snoRNA_ENST00000408587.1	snoRNA	URS0000729A81_9606	compared	20	20	1	1	0.645	0.793	
-in_vivo	snoRNA_ENST00000384027.1	snoRNA	URS000034C57A_9606	compared	67	67	2	1	0.724	0.487	0.974
-in_vivo	tRNA_Ala-CGC-4-1	tRNA	URS000038D768_9606	compared	60	25	2	1	0.438	0.362	0.753
-in_vivo	snoRNA_ENST00000581525.1	snoRNA	URS00003941F3_9606	compared	71	71	2	1	0.760	0.955	0.969
-in_vivo	tRNA_Leu-AAG-2-1	tRNA	URS0000120E41_9606	compared	70	66	2	1	0.560	0.778	0.925
+in_vivo	snoRNA_ENST00000408587.1	snoRNA	URS0000729A81_9606	compared	20	20	1	1	0.636	0.773	
+in_vivo	snoRNA_ENST00000384027.1	snoRNA	URS000034C57A_9606	compared	67	67	2	1	0.713	0.466	0.958
+in_vivo	tRNA_Ala-CGC-4-1	tRNA	URS000038D768_9606	compared	60	23	2	1	0.788	0.715	0.820
+in_vivo	snoRNA_ENST00000581525.1	snoRNA	URS00003941F3_9606	compared	71	71	2	1	0.754	0.957	0.966
+in_vivo	tRNA_Leu-AAG-2-1	tRNA	URS0000120E41_9606	compared	70	67	2	1	0.609	0.778	0.903
 in_vivo	tRNA_rna16690	tRNA		no sequence match	11						
 in_vivo	tRNA_Lys-TTT-4-1	tRNA		no sequence match	32						
-in_vivo	tRNA_Val-AAC-2-1	tRNA	URS0000161979_9606	compared	65	63	2	1	0.151	0.051	0.754
+in_vivo	tRNA_Val-AAC-2-1	tRNA	URS0000161979_9606	compared	65	63	2	1	0.541	0.478	0.586
 in_vivo	tRNA_Tyr-GTA-chr1-127	tRNA		no sequence match	26						
-in_vivo	tRNA_Pro-TGG-2-1	tRNA	URS000062C4DE_9606	compared	58	57	2	1	0.180	0.332	0.460
-in_vivo	snoRNA_ENST00000364884.1	snoRNA	URS0000632610_9606	compared	61	61	2	1	0.829	0.619	0.934
+in_vivo	tRNA_Pro-TGG-2-1	tRNA	URS000062C4DE_9606	compared	58	45	2	1	0.078	0.225	0.542
+in_vivo	snoRNA_ENST00000364884.1	snoRNA	URS0000632610_9606	compared	61	61	1	1	0.842	0.614	
 in_vivo	tRNA_Lys-TTT-5-1	tRNA		no sequence match	32						
-in_vivo	snoRNA_ENST00000386745.1	snoRNA	URS000027315D_9606	compared	87	87	2	1	0.829	0.708	0.975
-in_vivo	tRNA_Asp-GTC-3-1	tRNA	URS00006D74B2_9606	compared	51	51	2	1	0.535	0.730	0.934
-in_vivo	snoRNA_ENST00000583861.1	snoRNA	URS000063F175_9606	compared	58	58	2	1	0.665	0.793	0.986
+in_vivo	snoRNA_ENST00000386745.1	snoRNA	URS000027315D_9606	compared	87	87	2	1	0.816	0.707	0.961
+in_vivo	tRNA_Asp-GTC-3-1	tRNA	URS00006D74B2_9606	compared	51	51	2	1	0.655	0.661	0.868
+in_vivo	snoRNA_ENST00000583861.1	snoRNA	URS000063F175_9606	compared	58	58	2	1	0.669	0.791	0.982
 in_vivo	tRNA_Ala-AGC-11-1	tRNA		no sequence match	46						
 in_vivo	miRNA_MI0000083	miRNA	URS000023C301_9606	no profile in our run	22						
 in_vivo	tRNA_Ser-ACT-1-1	tRNA		no sequence match	36						
-in_vivo	snoRNA_ENST00000365633.1	snoRNA	URS00006283BD_9606	compared	65	65	2	1	0.796	0.765	0.924
+in_vivo	snoRNA_ENST00000365633.1	snoRNA	URS00006283BD_9606	compared	65	64	2	1	0.786	0.756	0.935
 in_vivo	tRNA_Ile-GAT-1-1	tRNA	URS00006E0DAF_9606	no profile in our run	15						
-in_vivo	snoRNA_ENST00000365161.1	snoRNA	URS000067EB9D_9606	compared	64	64	2	1	0.555	0.909	0.978
-in_vivo	tRNA_Cys-GCA-4-1	tRNA	URS000014D40F_9606	compared	30	26	2	1	0.009	0.215	0.525
+in_vivo	snoRNA_ENST00000365161.1	snoRNA	URS000067EB9D_9606	compared	64	64	2	1	0.558	0.911	0.945
+in_vivo	tRNA_Cys-GCA-4-1	tRNA	URS000014D40F_9606	compared	30	26	2	1	0.192	0.447	0.337
 in_vivo	tRNA_Ile-AAT-7-1	tRNA		no sequence match	43						
 in_vivo	tRNA_Gln-CTG-3-1	tRNA		no sequence match	64						
-in_vivo	tRNA_Lys-CTT-6-1	tRNA	URS0000679FAF_9606	compared	26	26	2	1	0.182	0.119	0.864
-in_vivo	tRNA_Pro-AGG-2-1	tRNA	URS00005DB87D_9606	compared	61	59	2	1	0.306	0.267	0.705
+in_vivo	tRNA_Lys-CTT-6-1	tRNA	URS0000679FAF_9606	compared	26	26	2	1	0.443	0.175	0.774
+in_vivo	tRNA_Pro-AGG-2-1	tRNA	URS00005DB87D_9606	compared	61	59	2	1	0.349	0.322	0.792
 in_vivo	snoRNA_ENST00000584923.1	snoRNA		no sequence match	21						
-in_vivo	tRNA_Glu-TTC-1-1	tRNA	URS0000639DBE_9606	compared	48	46	2	1	0.453	0.788	0.625
-in_vivo	snoRNA_ENST00000386747.1	snoRNA	URS000054DD16_9606	compared	88	88	2	1	0.828	0.823	0.987
+in_vivo	tRNA_Glu-TTC-1-1	tRNA	URS0000639DBE_9606	compared	48	46	2	1	0.577	0.800	0.565
+in_vivo	snoRNA_ENST00000386747.1	snoRNA	URS000054DD16_9606	compared	88	88	2	1	0.819	0.818	0.971
 in_vivo	rRNA_18S	rRNA		no sequence match	493						
-in_vivo	snoRNA_ENST00000459083.1	snoRNA	URS0000692106_9606	compared	64	63	2	1	0.778	0.769	0.892
+in_vivo	snoRNA_ENST00000459083.1	snoRNA	URS0000692106_9606	compared	64	60	1	1	0.762	0.760	
 in_vivo	tRNA_Glu-TTC-4-1	tRNA		no sequence match	61						
 in_vivo	tRNA_Thr-AGT-5-1	tRNA		no sequence match	31						
 in_vivo	snoRNA_SNORD75_chr1_173866805_173866938_neg	snoRNA		no sequence match	58						
-in_vivo	tRNA_iMet-CAT-1-1	tRNA	URS000030BAD5_9606	compared	63	62	2	1	0.741	0.674	0.835
-in_vivo	snoRNA_ENST00000363315.1	snoRNA	URS0000686085_9606	compared	67	67	2	1	0.729	0.921	0.923
+in_vivo	tRNA_iMet-CAT-1-1	tRNA	URS000030BAD5_9606	compared	63	62	2	1	0.783	0.793	0.904
+in_vivo	snoRNA_ENST00000363315.1	snoRNA	URS0000686085_9606	compared	67	29	2	1	0.772	0.966	0.888
 in_vivo	tRNA_Ile-AAT-6-1	tRNA		no sequence match	36						
-in_vivo	tRNA_Gly-CCC-4-1	tRNA	URS00006B479B_9606	compared	25	24	1	1	0.145	0.710	
-in_vivo	snoRNA_ENST00000391079.1	snoRNA	URS00006B6C71_9606	compared	67	67	1	1	0.594	0.440	
+in_vivo	tRNA_Gly-CCC-4-1	tRNA	URS00006B479B_9606	no profile in our run	25						
+in_vivo	snoRNA_ENST00000391079.1	snoRNA	URS00006B6C71_9606	compared	67	67	1	1	0.562	0.459	
 in_vivo	tRNA_Gln-CTG-2-1	tRNA		no sequence match	63						
-in_vivo	tRNA_Gln-CTG-1-1	tRNA	URS0000415026_9606	compared	64	62	2	1	0.418	0.549	0.866
-in_vivo	tRNA_Val-CAC-3-1	tRNA	URS00002B4CE5_9606	compared	50	47	2	1	0.173	0.300	0.712
+in_vivo	tRNA_Gln-CTG-1-1	tRNA	URS0000415026_9606	compared	64	62	2	1	0.507	0.449	0.831
+in_vivo	tRNA_Val-CAC-3-1	tRNA	URS00002B4CE5_9606	compared	50	46	2	1	0.338	0.353	0.606
 in_vivo	tRNA_Val-CAC-1-1	tRNA		no sequence match	64						
-in_vivo	tRNA_Gln-TTG-1-1	tRNA	URS000035EE7E_9606	compared	64	62	2	1	0.402	0.454	0.886
-in_vivo	tRNA_Met-CAT-2-1	tRNA	URS00006E998F_9606	compared	36	36	2	1	0.645	0.658	0.810
-in_vivo	tRNA_Ala-TGC-5-1	tRNA	URS000064B6FC_9606	compared	62	60	2	1	0.473	0.521	0.609
-in_vivo	tRNA_Arg-CCG-1-1	tRNA	URS00001D909A_9606	compared	63	60	2	1	0.486	0.340	0.818
+in_vivo	tRNA_Gln-TTG-1-1	tRNA	URS000035EE7E_9606	compared	64	61	2	1	0.505	0.449	0.816
+in_vivo	tRNA_Met-CAT-2-1	tRNA	URS00006E998F_9606	compared	36	36	2	1	0.676	0.650	0.728
+in_vivo	tRNA_Ala-TGC-5-1	tRNA	URS000064B6FC_9606	compared	62	47	2	1	0.643	0.472	0.681
+in_vivo	tRNA_Arg-CCG-1-1	tRNA	URS00001D909A_9606	compared	63	52	2	1	0.571	0.408	0.775
 in_vivo	chrM	chrM		no sequence match	491						
 in_vivo	tRNA_Tyr-GTA-2-1	tRNA		no sequence match	31						
-in_vivo	snRNA_ENST00000383975.1	snRNA	URS000070FCA1_9606	compared	27	24	2	1	0.446	0.553	0.311
+in_vivo	snRNA_ENST00000383975.1	snRNA	URS000070FCA1_9606	no profile in our run	27						
 in_vivo	tRNA_Ile-AAT-8-1	tRNA		no sequence match	43						
-in_vivo	miRNA_MI0000264	miRNA	URS000075CAE5_9606	compared	24	24	1	1	nan	nan	
-in_vivo	tRNA_rna51710	tRNA	URS0000747665_9606	compared	69	68	2	1	0.500	0.807	0.837
+in_vivo	miRNA_MI0000264	miRNA	URS000075CAE5_9606	no profile in our run	24						
+in_vivo	tRNA_rna51710	tRNA	URS0000747665_9606	compared	69	68	2	1	0.579	0.861	0.801
 in_vivo	tRNA_Ser-GCT-3-1	tRNA		no sequence match	68						
-in_vivo	miRNA_MI0000263	miRNA	URS00002C5007_9606	compared	24	24	2	1	0.655	0.834	0.234
-in_vivo	snoRNA_ENST00000384693.1	snoRNA	URS00004E0FA9_9606	compared	64	64	2	1	0.815	0.707	0.957
-in_vivo	rRNA_5.8S	rRNA	URS0000ABD879_9606	compared	151	151	2	2	0.754	0.870	0.971
+in_vivo	miRNA_MI0000263	miRNA	URS00002C5007_9606	no profile in our run	24						
+in_vivo	snoRNA_ENST00000384693.1	snoRNA	URS00004E0FA9_9606	compared	64	64	2	1	0.797	0.718	0.946
+in_vivo	rRNA_5.8S	rRNA	URS0000ABD879_9606	compared	151	151	2	2	0.814	0.888	0.965
 in_vivo	snoRNA_ENST00000577988.2	snoRNA		no sequence match	23						
-in_vivo	tRNA_Met-CAT-3-1	tRNA	URS000025E031_9606	compared	59	41	2	1	0.628	0.738	0.886
-in_vivo	snoRNA_ENST00000365172.1	snoRNA	URS0000660E95_9606	compared	66	66	1	1	0.830	0.773	
+in_vivo	tRNA_Met-CAT-3-1	tRNA	URS000025E031_9606	compared	59	39	2	1	0.631	0.776	0.947
+in_vivo	snoRNA_ENST00000365172.1	snoRNA	URS0000660E95_9606	compared	66	66	1	1	0.811	0.764	
 in_vivo	tRNA_Gln-TTG-3-1	tRNA		no sequence match	64						
-in_vivo	snoRNA_ENST00000410433.1	snoRNA	URS0000643FAE_9606	compared	31	31	1	1	0.805	0.494	
+in_vivo	snoRNA_ENST00000410433.1	snoRNA	URS0000643FAE_9606	compared	31	29	1	1	0.828	0.524	
 in_vivo	miRNA_MI0000749	miRNA	URS000075C4DE_9606	no profile in our run	24						
-in_vivo	tRNA_Val-TAC-3-1	tRNA	URS000064D54F_9606	compared	17	17	2	1			0.850
-in_vivo	tRNA_Arg-CCT-4-1	tRNA	URS00003A4B65_9606	compared	64	59	2	1	0.442	0.826	0.882
-in_vivo	tRNA_Val-CAC-2-1	tRNA	URS000009DDCA_9606	compared	49	48	2	1	0.260	0.464	0.755
-in_vivo	snoRNA_ENST00000384262.1	snoRNA	URS00005BBB0D_9606	compared	61	61	2	1	0.776	0.629	0.946
-in_vivo	RNase_P_RNAExon_RPPH1_chr14_20343068_20343411_neg	RNase	URS000013F331_9606	compared	42	41	2	1	0.697	0.961	0.656
-in_vivo	tRNA_Ala-CGC-2-1	tRNA	URS00005B30A9_9606	compared	61	58	2	1	0.336	0.192	0.698
+in_vivo	tRNA_Val-TAC-3-1	tRNA	URS000064D54F_9606	compared	17	0	2	1			0.643
+in_vivo	tRNA_Arg-CCT-4-1	tRNA	URS00003A4B65_9606	compared	64	37	2	1	0.557	0.558	0.893
+in_vivo	tRNA_Val-CAC-2-1	tRNA	URS000009DDCA_9606	compared	49	45	2	1	0.571	0.541	0.782
+in_vivo	snoRNA_ENST00000384262.1	snoRNA	URS00005BBB0D_9606	compared	61	61	2	1	0.778	0.629	0.913
+in_vivo	RNase_P_RNAExon_RPPH1_chr14_20343068_20343411_neg	RNase	URS000013F331_9606	compared	42	40	2	1	0.699	0.955	0.583
+in_vivo	tRNA_Ala-CGC-2-1	tRNA	URS00005B30A9_9606	compared	61	58	2	1	0.415	0.266	0.603
 in_vivo	miRNA_MI0006444	miRNA	URS000075BD54_9606	no profile in our run	23						
 in_vivo	tRNA_Glu-TTC-5-1	tRNA	URS000062D4E8_9606	no profile in our run	42						
-in_vivo	tRNA_Glu-CTC-1-1	tRNA	URS00004F0321_9606	compared	63	61	2	1	0.536	0.921	0.921
+in_vivo	tRNA_Glu-CTC-1-1	tRNA	URS00004F0321_9606	compared	63	61	2	1	0.524	0.893	0.887
 in_vivo	tRNA_Asp-GTC-2-1	tRNA		no sequence match	63						
 in_vivo	miRNA_MI0000433	miRNA	URS00003DBD40_9606	no profile in our run	22						
 in_vivo	tRNA_Val-CAC-4-1	tRNA		no sequence match	49						
 in_vivo	miRNA_MI0000298	miRNA	URS0000245997_9606	no profile in our run	23						
-in_vivo	snoRNA_ENST00000625943.1	snoRNA	URS000040478E_9606	compared	63	63	2	1	0.543	0.841	0.981
-in_vivo	tRNA_Phe-GAA-1-1	tRNA	URS000029CCC5_9606	compared	63	60	2	1	0.209	0.067	0.657
-in_vivo	snoRNA_ENST00000391150.1	snoRNA	URS00006292A1_9606	compared	62	62	2	1	0.800	0.696	0.971
+in_vivo	snoRNA_ENST00000625943.1	snoRNA	URS000040478E_9606	compared	63	63	2	1	0.556	0.849	0.970
+in_vivo	tRNA_Phe-GAA-1-1	tRNA	URS000029CCC5_9606	compared	63	60	2	1	0.426	0.113	0.709
+in_vivo	snoRNA_ENST00000391150.1	snoRNA	URS00006292A1_9606	compared	62	61	2	1	0.769	0.681	0.963
 in_vivo	miRNA_MI0000082	miRNA	URS00000C85B2_9606	no profile in our run	22						
-in_vivo	snoRNA_ENST00000391002.1	snoRNA	URS00006B5455_9606	compared	76	76	2	1	0.731	0.684	0.926
-in_vivo	snRNA_ENST00000613956.1	snRNA	URS0000A90D33_9606	compared	63	61	2	1	0.757	0.951	0.734
+in_vivo	snoRNA_ENST00000391002.1	snoRNA	URS00006B5455_9606	compared	76	76	1	1	0.682	0.663	
+in_vivo	snRNA_ENST00000613956.1	snRNA	URS0000A90D33_9606	compared	63	55	2	1	0.754	0.960	0.736
 in_vivo	miRNA_MI0000734	miRNA	URS00000600E6_9606	no profile in our run	22						
-in_vivo	snoRNA_ENST00000408314.1	snoRNA	URS00006DA236_9606	compared	85	85	2	1	0.852	0.850	0.922
+in_vivo	snoRNA_ENST00000408314.1	snoRNA	URS00006DA236_9606	compared	85	61	2	1	0.827	0.819	0.918
 in_vitro	tRNA_Lys-CTT-5-1	tRNA		no sequence match	12						
 in_vitro	snRNA_ENST00000410135.1	snRNA		no sequence match	21						
-in_vitro	snoRNA_ENST00000383884.1	snoRNA	URS000052FCE0_9606	compared	69	69	2	1	0.805	0.600	0.996
-in_vitro	tRNA_Ala-AGC-2-1	tRNA	URS0000282AB2_9606	compared	58	55	2	1	0.461	0.074	0.667
+in_vitro	snoRNA_ENST00000383884.1	snoRNA	URS000052FCE0_9606	compared	69	69	2	1	0.809	0.607	0.987
+in_vitro	tRNA_Ala-AGC-2-1	tRNA	URS0000282AB2_9606	compared	58	55	2	1	0.481	0.198	0.667
 in_vitro	snoRNA_SNORD29_chr11_62853835_62853968_neg	snoRNA		no sequence match	61						
-in_vitro	snoRNA_ENST00000408573.1	snoRNA	URS00006B7869_9606	compared	67	67	2	1	0.848	0.885	0.967
-in_vitro	snoRNA_ENST00000365530.1	snoRNA	URS0000626A32_9606	compared	64	64	2	1	0.820	0.739	0.990
+in_vitro	snoRNA_ENST00000408573.1	snoRNA	URS00006B7869_9606	compared	67	67	2	1	0.850	0.888	0.947
+in_vitro	snoRNA_ENST00000365530.1	snoRNA	URS0000626A32_9606	compared	64	64	2	1	0.811	0.733	0.986
 in_vitro	tRNA_Glu-CTC-2-1	tRNA		no sequence match	51						
-in_vitro	miRNA_MI0000076	miRNA	URS0000507C9B_9606	compared	23	22	1	1	-0.509	-0.393	
+in_vitro	miRNA_MI0000076	miRNA	URS0000507C9B_9606	no profile in our run	23						
 in_vitro	snoRNA_SNORD103A_chr1_30935668_30935771_neg	snoRNA		no sequence match	80						
-in_vitro	tRNA_Lys-TTT-6-1	tRNA	URS000071C635_9606	compared	13	13	2	1			0.717
-in_vitro	tRNA_Ala-CGC-3-1	tRNA	URS00006F4537_9606	compared	46	32	2	1	0.738	0.355	0.715
+in_vitro	tRNA_Lys-TTT-6-1	tRNA	URS000071C635_9606	compared	13	13	1	1			
+in_vitro	tRNA_Ala-CGC-3-1	tRNA	URS00006F4537_9606	compared	46	45	1	1	0.405	0.322	
 in_vitro	tRNA_Leu-AAG-1-1	tRNA		no sequence match	69						
 in_vitro	tRNA_Ala-TGC-3-1	tRNA		no sequence match	61						
-in_vitro	snoRNA_SNORD138_chr5_86620503_86620566_po	snoRNA	URS000075C2C2_9606	compared	57	57	2	1	0.781	0.820	0.872
-in_vitro	tRNA_Met-CAT-1-1	tRNA	URS0000145C5E_9606	compared	54	53	2	1	0.538	0.606	0.669
+in_vitro	snoRNA_SNORD138_chr5_86620503_86620566_po	snoRNA	URS000075C2C2_9606	compared	57	55	2	1	0.739	0.818	0.758
+in_vitro	tRNA_Met-CAT-1-1	tRNA	URS0000145C5E_9606	compared	54	34	2	1	0.572	0.651	0.752
 in_vitro	tRNA_Gly-TCC-3-1	tRNA		no sequence match	64						
-in_vitro	tRNA_Lys-TTT-3-1	tRNA	URS000022DD4A_9606	compared	63	62	2	1	0.674	0.532	0.773
-in_vitro	snoRNA_ENST00000459584.1	snoRNA	URS00006F0D71_9606	compared	58	58	2	1	0.760	0.481	0.989
-in_vitro	snoRNA_ENST00000391232.1	snoRNA	URS0000679D94_9606	compared	73	73	2	1	0.811	0.721	0.981
-in_vitro	snoRNA_ENST00000362874.1	snoRNA	URS00007131DA_9606	compared	66	66	2	1	0.704	0.363	0.987
-in_vitro	tRNA_rna51505	tRNA	URS0000572B72_9606	compared	69	66	2	1	0.601	0.853	0.800
-in_vitro	snRNA_ENST00000384010.1	snRNA	URS000032B6B6_9606	compared	47	46	2	1	0.869	0.882	0.828
-in_vitro	miRNA_MI0001448	miRNA	URS000075EE47_9606	compared	25	25	2	1	-0.070	0.086	0.147
+in_vitro	tRNA_Lys-TTT-3-1	tRNA	URS000022DD4A_9606	compared	63	62	2	1	0.681	0.565	0.792
+in_vitro	snoRNA_ENST00000459584.1	snoRNA	URS00006F0D71_9606	compared	58	57	2	1	0.760	0.464	0.989
+in_vitro	snoRNA_ENST00000391232.1	snoRNA	URS0000679D94_9606	compared	73	73	2	1	0.803	0.727	0.967
+in_vitro	snoRNA_ENST00000362874.1	snoRNA	URS00007131DA_9606	compared	66	66	2	1	0.696	0.347	0.963
+in_vitro	tRNA_rna51505	tRNA	URS0000572B72_9606	compared	69	66	2	1	0.586	0.836	0.804
+in_vitro	snRNA_ENST00000384010.1	snRNA	URS000032B6B6_9606	compared	47	46	2	1	0.858	0.872	0.782
+in_vitro	miRNA_MI0001448	miRNA	URS000075EE47_9606	no profile in our run	25						
 in_vitro	miRNA_MI0000115	miRNA	URS000017EE98_9606	no profile in our run	22						
 in_vitro	snoRNA_SNORD119_chr20_2462942_2463035_neg	snoRNA		no sequence match	70						
-in_vitro	tRNA_Arg-CCG-2-1	tRNA	URS000059900F_9606	compared	64	62	2	1	0.600	0.804	0.327
-in_vitro	tRNA_Ala-AGC-1-1	tRNA	URS000063E4FD_9606	compared	58	57	2	1	0.356	0.692	0.629
-in_vitro	snoRNA_ENST00000630615.1	snoRNA	URS0000AA2284_9606	compared	62	62	2	1	0.756	0.784	0.873
+in_vitro	tRNA_Arg-CCG-2-1	tRNA	URS000059900F_9606	compared	64	49	2	1	0.678	0.802	0.385
+in_vitro	tRNA_Ala-AGC-1-1	tRNA	URS000063E4FD_9606	compared	58	57	2	1	0.333	0.703	0.542
+in_vitro	snoRNA_ENST00000630615.1	snoRNA	URS0000AA2284_9606	compared	62	62	2	1	0.740	0.763	0.797
 in_vitro	rRNA_5_spacer	rRNA		no sequence match	78						
-in_vitro	snoRNA_ENST00000390856.1	snoRNA	URS00006A65B9_9606	compared	70	70	2	1	0.809	0.785	0.976
+in_vitro	snoRNA_ENST00000390856.1	snoRNA	URS00006A65B9_9606	compared	70	70	2	1	0.791	0.780	0.965
 in_vitro	snoRNA_SNORD59B_chr12_56643661_56643750_neg	snoRNA		no sequence match	69						
-in_vitro	snoRNA_SNORD47_chr1_173864353_173864445_neg	snoRNA	URS0000507EBE_9606	compared	75	74	2	1	0.569	0.442	0.986
-in_vitro	tRNA_Trp-CCA-4-1	tRNA	URS000038F4B2_9606	compared	55	40	2	1	0.457	0.179	0.641
-in_vitro	snoRNA_ENST00000364009.1	snoRNA	URS000081501D_9606	compared	78	78	2	1	0.716	0.758	0.980
+in_vitro	snoRNA_SNORD47_chr1_173864353_173864445_neg	snoRNA	URS0000507EBE_9606	compared	75	74	2	1	0.543	0.438	0.962
+in_vitro	tRNA_Trp-CCA-4-1	tRNA	URS000038F4B2_9606	compared	55	18	2	1			
+in_vitro	snoRNA_ENST00000364009.1	snoRNA	URS000081501D_9606	compared	78	78	2	1	0.734	0.753	0.932
 in_vitro	miRNA_MI0000266	miRNA	URS000048795E_9606	no profile in our run	23						
 in_vitro	tRNA_Phe-GAA-2-1	tRNA		no sequence match	21						
-in_vitro	snoRNA_ENST00000408612.1	snoRNA	URS00006E3D71_9606	compared	68	68	2	1	0.903	0.846	0.995
+in_vitro	snoRNA_ENST00000408612.1	snoRNA	URS00006E3D71_9606	compared	68	68	2	1	0.903	0.848	0.987
 in_vitro	snoRNA_SNORD81_chr1_173864126_173864218_neg	snoRNA		no sequence match	65						
-in_vitro	tRNA_rna7134	tRNA	URS000047CD44_9606	compared	51	50	2	1	0.548	0.848	0.681
-in_vitro	snoRNA_ENST00000459386.1	snoRNA	URS00006457BC_9606	compared	68	68	2	1	0.725	0.714	0.946
-in_vitro	snoRNA_ENST00000384048.1	snoRNA	URS00000335D1_9606	compared	59	59	2	1	0.656	0.561	0.986
-in_vitro	tRNA_Gly-CCC-1-1	tRNA	URS00004BF687_9606	compared	62	61	2	1	0.811	0.888	0.913
+in_vitro	tRNA_rna7134	tRNA	URS000047CD44_9606	compared	51	45	2	1	0.429	0.622	0.567
+in_vitro	snoRNA_ENST00000459386.1	snoRNA	URS00006457BC_9606	compared	68	65	2	1	0.657	0.723	0.899
+in_vitro	snoRNA_ENST00000384048.1	snoRNA	URS00000335D1_9606	compared	59	59	2	1	0.661	0.521	0.975
+in_vitro	tRNA_Gly-CCC-1-1	tRNA	URS00004BF687_9606	compared	62	61	2	1	0.809	0.887	0.908
 in_vitro	miRNA_MI0001150	miRNA	URS000075D019_9606	no profile in our run	22						
-in_vitro	Y_RNA_NR_001571.2	Y	URS00004A2461_9606	compared	78	78	2	1	0.770	0.879	0.826
-in_vitro	snoRNA_ENST00000364805.1	snoRNA	URS00006D7506_9606	compared	78	78	2	1	0.808	0.751	0.992
+in_vitro	Y_RNA_NR_001571.2	Y	URS00004A2461_9606	compared	78	78	2	1	0.786	0.890	0.861
+in_vitro	snoRNA_ENST00000364805.1	snoRNA	URS00006D7506_9606	compared	78	78	2	1	0.801	0.737	0.989
 in_vitro	miRNA_MI0000786	miRNA	URS00006B86A6_9606	no profile in our run	21						
-in_vitro	snRNA_ENST00000516403.1	snRNA	URS000072D59F_9606	compared	25	25	2	1	0.349	0.333	0.643
+in_vitro	snRNA_ENST00000516403.1	snRNA	URS000072D59F_9606	compared	25	25	2	1	0.347	0.297	0.637
 in_vitro	tRNA_rna15496	tRNA		no sequence match	70						
-in_vitro	miRNA_MI0000071	miRNA	URS000032AA22_9606	compared	23	23	1	1	-0.008	-0.025	
+in_vitro	miRNA_MI0000071	miRNA	URS000032AA22_9606	no profile in our run	23						
 in_vitro	snoRNA_SNORD80_chr1_173864806_173864905_neg	snoRNA		no sequence match	72						
 in_vitro	snoRNA_ENST00000516978.2	snoRNA		no sequence match	59						
-in_vitro	snoRNA_ENST00000383875.1	snoRNA	URS000005BADB_9606	compared	59	59	2	1	0.664	0.643	0.992
-in_vitro	snoRNA_ENST00000386307.1	snoRNA	URS000071403B_9606	compared	78	77	2	1	0.869	0.792	0.971
-in_vitro	snoRNA_ENST00000362883.1	snoRNA	URS00006F39E7_9606	compared	64	64	2	1	0.712	0.587	0.996
-in_vitro	snoRNA_ENST00000364953.1	snoRNA	URS0000712944_9606	compared	58	58	2	1	0.731	0.688	0.992
-in_vitro	snRNA_ENST00000365668.1	snRNA	URS0002A14876_9606	compared	26	26	2	1	0.515	0.359	0.054
-in_vitro	tRNA_Thr-AGT-1-1	tRNA	URS00000A1A88_9606	compared	12	12	2	1			0.516
+in_vitro	snoRNA_ENST00000383875.1	snoRNA	URS000005BADB_9606	compared	59	59	2	1	0.643	0.621	0.973
+in_vitro	snoRNA_ENST00000386307.1	snoRNA	URS000071403B_9606	compared	78	78	2	1	0.835	0.805	0.957
+in_vitro	snoRNA_ENST00000362883.1	snoRNA	URS00006F39E7_9606	compared	64	64	2	1	0.719	0.572	0.979
+in_vitro	snoRNA_ENST00000364953.1	snoRNA	URS0000712944_9606	compared	58	58	2	1	0.728	0.682	0.970
+in_vitro	snRNA_ENST00000365668.1	snRNA	URS0002A14876_9606	compared	26	19	1	1			
+in_vitro	tRNA_Thr-AGT-1-1	tRNA	URS00000A1A88_9606	compared	12	9	2	1			
 in_vitro	tRNA_Val-TAC-1-1	tRNA		no sequence match	64						
 in_vitro	snoRNA_SNORD78_chr1_173865602_173865685_neg	snoRNA		no sequence match	60						
-in_vitro	miRNA_MI0033419	miRNA	URS0000D50918_9606	compared	57	57	2	1	0.716	0.506	0.995
-in_vitro	tRNA_Gly-GCC-3-1	tRNA	URS000009AC8B_9606	compared	48	47	2	1	0.780	0.678	0.923
-in_vitro	tRNA_Arg-TCG-1-1	tRNA	URS00000CC06A_9606	compared	35	34	2	1	0.723	0.879	0.442
+in_vitro	miRNA_MI0033419	miRNA	URS0000D50918_9606	compared	57	57	2	1	0.729	0.515	0.990
+in_vitro	tRNA_Gly-GCC-3-1	tRNA	URS000009AC8B_9606	compared	48	47	2	1	0.741	0.646	0.944
+in_vitro	tRNA_Arg-TCG-1-1	tRNA	URS00000CC06A_9606	compared	35	20	2	1	0.671	0.754	0.083
 in_vitro	tRNA_Met-CAT-6-1	tRNA		no sequence match	35						
 in_vitro	miRNA_MI0000070	miRNA	URS000056BFD0_9606	no profile in our run	22						
-in_vitro	tRNA_Ala-AGC-4-1	tRNA	URS0000209048_9606	compared	62	60	2	1	0.269	0.227	0.406
+in_vitro	tRNA_Ala-AGC-4-1	tRNA	URS0000209048_9606	compared	62	60	2	1	0.297	0.330	0.517
 in_vitro	Y_RNA_NR_004392.1	Y		no sequence match	85						
-in_vitro	snoRNA_ENST00000384769.1	snoRNA	URS0000446770_9606	compared	65	65	2	1	0.692	0.563	0.985
-in_vitro	snoRNA_ENST00000364533.1	snoRNA	URS000062548B_9606	compared	81	81	2	1	0.623	0.471	0.973
+in_vitro	snoRNA_ENST00000384769.1	snoRNA	URS0000446770_9606	compared	65	65	2	1	0.658	0.529	0.953
+in_vitro	snoRNA_ENST00000364533.1	snoRNA	URS000062548B_9606	compared	81	81	2	1	0.648	0.473	0.897
 in_vitro	tRNA_Val-AAC-1-1	tRNA		no sequence match	65						
 in_vitro	tRNA_Ser-TGA-3-1	tRNA		no sequence match	49						
 in_vitro	snoRNA_SNORD103B_chr1_30949096_30949200_neg	snoRNA		no sequence match	80						
-in_vitro	snoRNA_ENST00000448188.1	snoRNA	URS0000406CED_9606	compared	65	65	2	1	0.770	0.646	0.983
+in_vitro	snoRNA_ENST00000448188.1	snoRNA	URS0000406CED_9606	compared	65	65	2	1	0.763	0.635	0.975
 in_vitro	snoRNA_SNORD50A_chr6_85677268_85677368_neg	snoRNA		no sequence match	73						
-in_vitro	tRNA_Trp-CCA-2-1	tRNA	URS00001A72CE_9606	compared	61	47	2	1	0.545	0.464	0.593
+in_vitro	tRNA_Trp-CCA-2-1	tRNA	URS00001A72CE_9606	compared	61	28	2	1	0.506	0.633	0.671
 in_vitro	tRNA_Gly-GCC-2-1	tRNA		no sequence match	63						
-in_vitro	snoRNA_ENST00000363981.1	snoRNA	URS000041615F_9606	compared	66	66	2	1	0.768	0.510	0.991
+in_vitro	snoRNA_ENST00000363981.1	snoRNA	URS000041615F_9606	compared	66	66	2	1	0.784	0.511	0.961
 in_vitro	snoRNA_SNORD79_chr1_173865287_173865429_neg	snoRNA		no sequence match	77						
-in_vitro	snoRNA_ENST00000384229.1	snoRNA	URS00003B08B2_9606	compared	65	65	2	1	0.788	0.758	0.996
+in_vitro	snoRNA_ENST00000384229.1	snoRNA	URS00003B08B2_9606	compared	65	65	2	1	0.803	0.738	0.987
 in_vitro	snoRNA_SNORD103C_chr1_30968142_30968234_neg	snoRNA		no sequence match	67						
 in_vitro	tRNA_Pro-CGG-1-1	tRNA		no sequence match	60						
-in_vitro	snoRNA_ENST00000413522.1	snoRNA	URS0000434604_9606	compared	64	64	2	1	0.787	0.693	0.997
-in_vitro	snoRNA_ENST00000609620.2	snoRNA	URS0000A7E217_9606	compared	46	46	2	1	0.724	0.469	0.908
-in_vitro	tRNA_Asp-GTC-5-1	tRNA	URS000064A807_9606	compared	33	33	2	1	0.494	0.484	0.897
-in_vitro	tRNA_Trp-CCA-1-1	tRNA	URS00001618FC_9606	compared	17	17	2	1			0.614
-in_vitro	miRNA_MI0016008	miRNA	URS000075BA45_9606	compared	33	33	1	1	0.589	0.451	
-in_vitro	rRNA_RNA45SN1_chr21_8441144_8441323_po	rRNA	URS0000ABD87F_9606	compared	172	170	2	1	0.799	0.639	0.907
-in_vitro	snoRNA_ENST00000459124.2	snoRNA	URS000063A91D_9606	compared	77	77	2	1	0.830	0.593	0.982
-in_vitro	rRNA_5S	rRNA	URS00000F9D45_9606	compared	115	115	2	1	0.734	0.783	0.932
-in_vitro	snoRNA_ENST00000383903.1	snoRNA	URS000053336F_9606	compared	77	77	2	1	0.798	0.631	0.988
-in_vitro	tRNA_Leu-CAG-2-1	tRNA	URS00000FB60D_9606	compared	67	65	2	1	0.718	0.839	0.910
+in_vitro	snoRNA_ENST00000413522.1	snoRNA	URS0000434604_9606	compared	64	64	2	1	0.761	0.664	0.990
+in_vitro	snoRNA_ENST00000609620.2	snoRNA	URS0000A7E217_9606	no profile in our run	46						
+in_vitro	tRNA_Asp-GTC-5-1	tRNA	URS000064A807_9606	compared	33	33	2	1	0.496	0.482	0.850
+in_vitro	tRNA_Trp-CCA-1-1	tRNA	URS00001618FC_9606	compared	17	17	2	1			0.712
+in_vitro	miRNA_MI0016008	miRNA	URS000075BA45_9606	no profile in our run	33						
+in_vitro	rRNA_RNA45SN1_chr21_8441144_8441323_po	rRNA	URS0000ABD87F_9606	compared	172	169	2	1	0.807	0.634	0.892
+in_vitro	snoRNA_ENST00000459124.2	snoRNA	URS000063A91D_9606	compared	77	77	2	1	0.817	0.558	0.962
+in_vitro	rRNA_5S	rRNA	URS00000F9D45_9606	compared	115	115	2	1	0.750	0.793	0.918
+in_vitro	snoRNA_ENST00000383903.1	snoRNA	URS000053336F_9606	compared	77	77	2	1	0.785	0.629	0.972
+in_vitro	tRNA_Leu-CAG-2-1	tRNA	URS00000FB60D_9606	compared	67	65	2	1	0.744	0.814	0.871
 in_vitro	tRNA_Tyr-GTA-chr14-8	tRNA		no sequence match	28						
 in_vitro	tRNA_Trp-CCA-3-1	tRNA		no sequence match	48						
-in_vitro	snoRNA_ENST00000365607.2	snoRNA	URS00006B61AB_9606	compared	62	62	2	1	0.831	0.643	0.994
-in_vitro	snoRNA_ENST00000606577.1	snoRNA	URS000065235D_9606	compared	73	73	2	1	0.763	0.930	0.990
-in_vitro	snoRNA_ENST00000408061.1	snoRNA	URS00006611EB_9606	compared	85	85	2	1	0.826	0.563	0.991
-in_vitro	snoRNA_ENST00000459163.1	snoRNA	URS0000651282_9606	compared	61	61	2	1	0.798	0.956	0.993
+in_vitro	snoRNA_ENST00000365607.2	snoRNA	URS00006B61AB_9606	compared	62	62	2	1	0.841	0.646	0.975
+in_vitro	snoRNA_ENST00000606577.1	snoRNA	URS000065235D_9606	compared	73	73	2	1	0.778	0.924	0.970
+in_vitro	snoRNA_ENST00000408061.1	snoRNA	URS00006611EB_9606	compared	85	85	2	1	0.814	0.560	0.971
+in_vitro	snoRNA_ENST00000459163.1	snoRNA	URS0000651282_9606	compared	61	61	2	1	0.781	0.940	0.972
 in_vitro	tRNA_Ser-TGA-2-1	tRNA		no sequence match	54						
 in_vitro	snoRNA_SNORD31_chr11_62853301_62853393_neg	snoRNA		no sequence match	64						
 in_vitro	tRNA_Gln-CTG-5-1	tRNA	URS00006DA515_9606	no profile in our run	12						
-in_vitro	tRNA_Ala-TGC-4-1	tRNA	URS00006C8EDF_9606	compared	61	59	2	1	0.569	0.459	0.446
+in_vitro	tRNA_Ala-TGC-4-1	tRNA	URS00006C8EDF_9606	compared	61	59	2	1	0.591	0.421	0.625
 in_vitro	tRNA_Leu-CAG-1-1	tRNA		no sequence match	71						
-in_vitro	snoRNA_ENST00000384147.1	snoRNA	URS0000197BB5_9606	compared	67	67	2	1	0.701	0.724	0.975
+in_vitro	snoRNA_ENST00000384147.1	snoRNA	URS0000197BB5_9606	compared	67	67	2	1	0.706	0.706	0.932
 in_vitro	miRNA_MI0000299	miRNA	URS000075C381_9606	no profile in our run	21						
 in_vitro	tRNA_Gln-TTG-2-1	tRNA		no sequence match	51						
-in_vitro	tRNA_Leu-TAA-4-1	tRNA	URS0000716955_9606	compared	52	51	2	1	0.508	0.610	0.672
-in_vitro	snoRNA_ENST00000411292.1	snoRNA	URS00006A38AA_9606	compared	77	77	2	1	0.851	0.843	0.974
-in_vitro	snoRNA_ENST00000364995.1	snoRNA	URS000075DF75_9606	compared	64	64	2	1	0.941	0.829	0.947
-in_vitro	snoRNA_ENST00000386062.1	snoRNA	URS000051B5A1_9606	compared	56	56	2	1	0.701	0.735	0.956
-in_vitro	tRNA_Ile-AAT-5-1	tRNA	URS0000610FFE_9606	compared	35	30	2	1	0.277	0.067	0.791
+in_vitro	tRNA_Leu-TAA-4-1	tRNA	URS0000716955_9606	compared	52	13	2	1			
+in_vitro	snoRNA_ENST00000411292.1	snoRNA	URS00006A38AA_9606	compared	77	77	2	1	0.830	0.839	0.950
+in_vitro	snoRNA_ENST00000364995.1	snoRNA	URS000075DF75_9606	compared	64	64	2	1	0.911	0.832	0.910
+in_vitro	snoRNA_ENST00000386062.1	snoRNA	URS000051B5A1_9606	compared	56	56	2	1	0.672	0.706	0.944
+in_vitro	tRNA_Ile-AAT-5-1	tRNA	URS0000610FFE_9606	compared	35	30	2	1	0.259	0.096	0.865
 in_vitro	intergenic_chr17_35151217_35151287_neg	intergenic		no sequence match	35						
-in_vitro	tRNA_Gly-CCC-2-1	tRNA	URS0000502C74_9606	compared	64	64	2	1	0.771	0.681	0.911
+in_vitro	tRNA_Gly-CCC-2-1	tRNA	URS0000502C74_9606	compared	64	64	2	1	0.675	0.658	0.851
 in_vitro	rRNA_28S	rRNA		no sequence match	1841						
 in_vitro	tRNA_Pro-AGG-1-1	tRNA		no sequence match	59						
 in_vitro	RNase_MRP_RNAExon_RMRP_chr9_35657746_35658020_neg	RNase		no sequence match	51						
-in_vitro	snoRNA_ENST00000408189.1	snoRNA	URS000062ED01_9606	compared	69	69	2	1	0.833	0.838	0.991
+in_vitro	snoRNA_ENST00000408189.1	snoRNA	URS000062ED01_9606	compared	69	69	2	1	0.828	0.826	0.981
 in_vitro	tRNA_Leu-TAG-1-1	tRNA		no sequence match	69						
-in_vitro	miRNA_MI0000094	miRNA	URS00002E728C_9606	compared	22	22	1	1	-0.241	-0.199	
-in_vitro	Y_RNA_NR_004393.1	Y	URS0002316A23_9606	compared	90	55	2	1	0.418	0.384	0.696
-in_vitro	tRNA_Ser-AGA-1-1	tRNA	URS00006C14B2_9606	compared	52	49	2	1	0.228	0.098	0.828
-in_vitro	snoRNA_ENST00000577887.1	snoRNA	URS00006C2FB0_9606	compared	72	72	2	1	0.717	0.730	0.963
-in_vitro	snoRNA_ENST00000384252.1	snoRNA	URS0000313FF1_9606	compared	67	67	2	1	0.663	0.655	0.990
+in_vitro	miRNA_MI0000094	miRNA	URS00002E728C_9606	no profile in our run	22						
+in_vitro	Y_RNA_NR_004393.1	Y	URS0002316A23_9606	compared	90	63	1	1	0.476	0.474	
+in_vitro	tRNA_Ser-AGA-1-1	tRNA	URS00006C14B2_9606	compared	52	50	2	1	0.378	0.108	0.650
+in_vitro	snoRNA_ENST00000577887.1	snoRNA	URS00006C2FB0_9606	compared	72	72	2	1	0.705	0.747	0.945
+in_vitro	snoRNA_ENST00000384252.1	snoRNA	URS0000313FF1_9606	compared	67	67	2	1	0.648	0.628	0.973
 in_vitro	tRNA_Lys-CTT-1-1	tRNA		no sequence match	63						
-in_vitro	snoRNA_ENST00000384706.1	snoRNA	URS000015A7CF_9606	compared	69	69	2	1	0.780	0.647	0.986
-in_vitro	tRNA_Ala-AGC-6-1	tRNA	URS000071E903_9606	compared	57	55	2	1	0.429	0.345	0.590
+in_vitro	snoRNA_ENST00000384706.1	snoRNA	URS000015A7CF_9606	compared	69	69	2	1	0.761	0.628	0.986
+in_vitro	tRNA_Ala-AGC-6-1	tRNA	URS000071E903_9606	compared	57	5	2	1			
 in_vitro	miRNA_MI0000295	miRNA	URS00003735F0_9606	no profile in our run	22						
-in_vitro	tRNA_Gln-CTG-6-1	tRNA	URS000064F320_9606	compared	57	54	2	1	0.493	0.971	0.405
-in_vitro	snoRNA_ENST00000363389.1	snoRNA	URS000026935A_9606	compared	79	79	2	1	0.892	0.906	0.982
-in_vitro	tRNA_Asn-GTT-2-1	tRNA	URS000059D2BF_9606	compared	43	40	2	1	0.467	0.327	0.822
+in_vitro	tRNA_Gln-CTG-6-1	tRNA	URS000064F320_9606	compared	57	36	1	1	0.368	0.829	
+in_vitro	snoRNA_ENST00000363389.1	snoRNA	URS000026935A_9606	compared	79	78	2	1	0.884	0.892	0.977
+in_vitro	tRNA_Asn-GTT-2-1	tRNA	URS000059D2BF_9606	compared	43	40	2	1	0.494	0.368	0.875
 in_vitro	tRNA_Phe-GAA-3-1	tRNA		no sequence match	17						
-in_vitro	snoRNA_ENST00000383953.1	snoRNA	URS00002E0A2C_9606	compared	88	88	2	1	0.835	0.768	0.994
+in_vitro	snoRNA_ENST00000383953.1	snoRNA	URS00002E0A2C_9606	compared	88	87	2	1	0.829	0.765	0.979
 in_vitro	miRNA_MI0000072	miRNA	URS00003B0CDB_9606	no profile in our run	23						
-in_vitro	snoRNA_ENST00000458770.1	snoRNA	URS000064B8EB_9606	compared	69	69	2	1	0.779	0.555	0.983
-in_vitro	snoRNA_ENST00000584275.1	snoRNA	URS00002B7232_9606	compared	72	72	2	1	0.747	0.707	0.977
-in_vitro	miRNA_MI0000542	miRNA	URS0000D53E88_9606	compared	23	23	1	1	-0.255	-0.167	
+in_vitro	snoRNA_ENST00000458770.1	snoRNA	URS000064B8EB_9606	compared	69	69	2	1	0.785	0.533	0.958
+in_vitro	snoRNA_ENST00000584275.1	snoRNA	URS00002B7232_9606	compared	72	72	2	1	0.763	0.714	0.969
+in_vitro	miRNA_MI0000542	miRNA	URS0000D53E88_9606	no profile in our run	23						
 in_vitro	snRNA_ENST00000516946.1	snRNA		no sequence match	15						
-in_vitro	snoRNA_ENST00000362704.1	snoRNA	URS000062F4C6_9606	compared	62	62	2	1	0.624	0.699	0.970
+in_vitro	snoRNA_ENST00000362704.1	snoRNA	URS000062F4C6_9606	compared	62	62	2	1	0.609	0.674	0.947
 in_vitro	miRNA_MI0000465	miRNA	URS000075BBD9_9606	no profile in our run	22						
 in_vitro	tRNA_Ala-AGC-3-1	tRNA		no sequence match	46						
-in_vitro	snoRNA_ENST00000384390.1	snoRNA	URS000071EB91_9606	compared	81	81	2	1	0.725	0.773	0.988
-in_vitro	snoRNA_ENST00000516733.1	snoRNA	URS0000AA27D3_9606	compared	60	60	2	1	0.727	0.619	0.978
-in_vitro	tRNA_Leu-TAA-1-1	tRNA	URS000064E10F_9606	compared	70	67	2	1	0.664	0.967	0.862
+in_vitro	snoRNA_ENST00000384390.1	snoRNA	URS000071EB91_9606	compared	81	81	2	1	0.723	0.752	0.952
+in_vitro	snoRNA_ENST00000516733.1	snoRNA	URS0000AA27D3_9606	compared	60	60	2	1	0.723	0.622	0.962
+in_vitro	tRNA_Leu-TAA-1-1	tRNA	URS000064E10F_9606	compared	70	67	2	1	0.599	0.959	0.727
 in_vitro	tRNA_Ala-CGC-1-1	tRNA		no sequence match	61						
-in_vitro	tRNA_Leu-TAA-3-1	tRNA	URS00006F940C_9606	compared	69	67	2	1	0.555	0.430	0.857
+in_vitro	tRNA_Leu-TAA-3-1	tRNA	URS00006F940C_9606	compared	69	66	2	1	0.482	0.420	0.794
 in_vitro	snoRNA_SNORD76_chr1_173866571_173866713_neg	snoRNA		no sequence match	76						
-in_vitro	snoRNA_ENST00000410413.1	snoRNA	URS0000673CBC_9606	compared	65	65	2	1	0.881	0.712	0.987
+in_vitro	snoRNA_ENST00000410413.1	snoRNA	URS0000673CBC_9606	compared	65	65	2	1	0.864	0.693	0.973
 in_vitro	tRNA_Ser-AGA-2-1	tRNA		no sequence match	21						
-in_vitro	tRNA_Arg-ACG-2-1	tRNA	URS00002DDD59_9606	compared	61	59	2	1	0.636	0.889	0.760
+in_vitro	tRNA_Arg-ACG-2-1	tRNA	URS00002DDD59_9606	compared	61	59	2	1	0.687	0.899	0.766
 in_vitro	miRNA_MI0000095	miRNA	URS00000DDD35_9606	no profile in our run	23						
 in_vitro	snoRNA_SNORA103_chr1_173866278_173866473_neg	snoRNA		no sequence match	61						
-in_vitro	snoRNA_ENST00000459159.1	snoRNA	URS00006D4FDA_9606	compared	61	61	2	1	0.893	0.771	0.986
-in_vitro	tRNA_Leu-TAA-2-1	tRNA	URS0000625435_9606	compared	70	67	2	1	0.615	0.682	0.753
+in_vitro	snoRNA_ENST00000459159.1	snoRNA	URS00006D4FDA_9606	compared	61	61	2	1	0.900	0.789	0.972
+in_vitro	tRNA_Leu-TAA-2-1	tRNA	URS0000625435_9606	compared	70	67	2	1	0.586	0.689	0.714
 in_vitro	tRNA_Lys-CTT-3-1	tRNA		no sequence match	61						
 in_vitro	tRNA_Ala-TGC-2-1	tRNA		no sequence match	61						
 in_vitro	snRNA_ENST00000610976.1	snRNA		no sequence match	47						
 in_vitro	tRNA_Ala-AGC-5-1	tRNA		no sequence match	59						
-in_vitro	tRNA_Ser-AGA-4-1	tRNA	URS000071DF37_9606	compared	69	64	2	1	0.584	0.922	0.875
+in_vitro	tRNA_Ser-AGA-4-1	tRNA	URS000071DF37_9606	compared	69	64	2	1	0.481	0.925	0.795
 in_vitro	mRNAIntron_TCFL5_chr20_62850704_62850838_neg	mRNAIntron		no sequence match	53						
 in_vitro	tRNA_Leu-AAG-3-1	tRNA		no sequence match	56						
 in_vitro	tRNA_Arg-TCT-1-1	tRNA		no sequence match	30						
-in_vitro	snoRNA_ENST00000458892.1	snoRNA	URS000072E179_9606	compared	80	80	2	1	0.668	0.473	0.972
-in_vitro	tRNA_Arg-TCG-5-1	tRNA	URS00001F9D54_9606	compared	31	30	2	1	0.752	0.759	0.672
+in_vitro	snoRNA_ENST00000458892.1	snoRNA	URS000072E179_9606	compared	80	80	2	1	0.645	0.463	0.936
+in_vitro	tRNA_Arg-TCG-5-1	tRNA	URS00001F9D54_9606	compared	31	30	2	1	0.721	0.750	0.651
 in_vitro	tRNA_rna51504	tRNA		no sequence match	69						
-in_vitro	snRNA_ENST00000458811.1	snRNA	URS000036B0CC_9606	compared	41	41	2	1	0.792	0.406	0.804
-in_vitro	snoRNA_ENST00000386967.1	snoRNA	URS0000185C0B_9606	compared	64	64	2	1	0.685	0.709	0.994
-in_vitro	snoRNA_ENST00000384320.2	snoRNA	URS0000A77ED7_9606	compared	68	68	2	1	0.675	0.458	0.982
+in_vitro	snRNA_ENST00000458811.1	snRNA	URS000036B0CC_9606	compared	41	38	2	1	0.708	0.405	0.789
+in_vitro	snoRNA_ENST00000386967.1	snoRNA	URS0000185C0B_9606	compared	64	64	2	1	0.685	0.710	0.984
+in_vitro	snoRNA_ENST00000384320.2	snoRNA	URS0000A77ED7_9606	compared	68	68	2	1	0.632	0.459	0.843
 in_vitro	mRNAIntron_GPT2_chr16_46886417_46886473_po	mRNAIntron		no sequence match	50						
-in_vitro	snRNA_ENST00000363286.1	snRNA	URS000075B029_9606	compared	34	5	2	1			
-in_vitro	tRNA_Ala-AGC-8-1	tRNA	URS00003D2CC9_9606	compared	61	59	2	1	0.419	0.209	0.463
-in_vitro	snoRNA_ENST00000579879.1	snoRNA	URS00006CCF53_9606	compared	62	62	2	1	0.787	0.888	0.993
+in_vitro	snRNA_ENST00000363286.1	snRNA	URS000075B029_9606	compared	34	33	1	1	0.690	0.856	
+in_vitro	tRNA_Ala-AGC-8-1	tRNA	URS00003D2CC9_9606	compared	61	59	2	1	0.456	0.309	0.446
+in_vitro	snoRNA_ENST00000579879.1	snoRNA	URS00006CCF53_9606	compared	62	62	2	1	0.763	0.867	0.980
 in_vitro	snoRNA_SNORD44_chr1_173865895_173866028_neg	snoRNA		no sequence match	61						
-in_vitro	tRNA_Arg-TCG-3-1	tRNA	URS000066103F_9606	compared	61	57	2	1	0.681	0.800	0.644
-in_vitro	tRNA_Ala-TGC-1-1	tRNA	URS00006C6D0A_9606	compared	61	57	2	1	0.574	0.399	0.515
-in_vitro	snoRNA_ENST00000384550.1	snoRNA	URS000053D4AB_9606	compared	74	74	2	1	0.763	0.559	0.751
+in_vitro	tRNA_Arg-TCG-3-1	tRNA	URS000066103F_9606	compared	61	40	2	1	0.567	0.779	0.635
+in_vitro	tRNA_Ala-TGC-1-1	tRNA	URS00006C6D0A_9606	compared	61	44	2	1	0.597	0.404	0.661
+in_vitro	snoRNA_ENST00000384550.1	snoRNA	URS000053D4AB_9606	compared	74	74	2	1	0.781	0.558	0.788
 in_vitro	tRNA_Cys-GCA-2-1	tRNA		no sequence match	27						
 in_vitro	snoRNA_SNORD144_chr4_82898125_82898219_neg	snoRNA		no sequence match	71						
-in_vitro	snoRNA_ENST00000459623.1	snoRNA	URS0000698D61_9606	compared	65	65	2	1	0.829	0.623	0.923
-in_vitro	tRNA_Glu-TTC-2-1	tRNA	URS00003C9A26_9606	compared	64	62	2	1	0.567	0.372	0.491
+in_vitro	snoRNA_ENST00000459623.1	snoRNA	URS0000698D61_9606	compared	65	65	2	1	0.805	0.527	0.911
+in_vitro	tRNA_Glu-TTC-2-1	tRNA	URS00003C9A26_9606	compared	64	63	2	1	0.574	0.307	0.379
 in_vitro	tRNA_Gly-TCC-2-1	tRNA		no sequence match	63						
-in_vitro	snoRNA_ENST00000459174.1	snoRNA	URS000046CCFB_9606	compared	66	66	2	1	0.719	0.609	0.948
-in_vitro	snoRNA_ENST00000362803.1	snoRNA	URS0000679E95_9606	compared	88	88	2	1	0.774	0.918	0.786
-in_vitro	snoRNA_ENST00000365382.1	snoRNA	URS000066E3F5_9606	compared	82	82	2	1	0.714	0.833	0.992
+in_vitro	snoRNA_ENST00000459174.1	snoRNA	URS000046CCFB_9606	compared	66	66	2	1	0.725	0.596	0.915
+in_vitro	snoRNA_ENST00000362803.1	snoRNA	URS0000679E95_9606	compared	88	85	2	1	0.750	0.914	0.812
+in_vitro	snoRNA_ENST00000365382.1	snoRNA	URS000066E3F5_9606	compared	82	82	2	1	0.692	0.816	0.990
 in_vitro	miRNA_MI0001445	miRNA	URS000075B951_9606	no profile in our run	46						
 in_vitro	tRNA_Met-CAT-4-1	tRNA		no sequence match	53						
-in_vitro	tRNA_Gly-GCC-1-1	tRNA	URS000063FB43_9606	compared	64	62	2	1	0.834	0.790	0.937
-in_vitro	rRNA_RNA45SN3_chr21_8401641_8401747_po	rRNA	URS0000ABD879_9606	compared	32	30	2	1	0.723	0.762	0.781
+in_vitro	tRNA_Gly-GCC-1-1	tRNA	URS000063FB43_9606	compared	64	63	2	1	0.777	0.708	0.903
+in_vitro	rRNA_RNA45SN3_chr21_8401641_8401747_po	rRNA	URS0000ABD879_9606	compared	32	0	2	1			
 in_vitro	tRNA_Arg-ACG-1-1	tRNA		no sequence match	37						
-in_vitro	tRNA_Ser-TGA-4-1	tRNA	URS000024B38F_9606	compared	62	59	2	1	0.480	0.895	0.877
+in_vitro	tRNA_Ser-TGA-4-1	tRNA	URS000024B38F_9606	compared	62	58	2	1	0.484	0.897	0.892
 in_vitro	miRNA_MI0000093	miRNA	URS00002B6637_9606	no profile in our run	22						
 in_vitro	tRNA_Val-CAC-8-1	tRNA		no sequence match	64						
-in_vitro	snoRNA_ENST00000363593.1	snoRNA	URS00021EDA78_9606	compared	81	81	2	1	0.781	0.929	0.842
-in_vitro	snoRNA_ENST00000365223.1	snoRNA	URS00006ADC79_9606	compared	58	58	2	1	0.765	0.706	0.984
-in_vitro	tRNA_Val-TAC-2-1	tRNA	URS000038803E_9606	compared	62	60	2	1	0.634	0.779	0.691
-in_vitro	snoRNA_ENST00000607707.1	snoRNA	URS0000653FA4_9606	compared	80	80	2	1	0.740	0.736	0.926
+in_vitro	snoRNA_ENST00000363593.1	snoRNA	URS00021EDA78_9606	compared	81	81	2	1	0.700	0.915	0.829
+in_vitro	snoRNA_ENST00000365223.1	snoRNA	URS00006ADC79_9606	compared	58	58	2	1	0.766	0.710	0.959
+in_vitro	tRNA_Val-TAC-2-1	tRNA	URS000038803E_9606	compared	62	60	2	1	0.676	0.827	0.660
+in_vitro	snoRNA_ENST00000607707.1	snoRNA	URS0000653FA4_9606	no profile in our run	80						
 in_vitro	miRNA_MI0000294	miRNA	URS0000332092_9606	no profile in our run	22						
-in_vitro	snoRNA_ENST00000365444.1	snoRNA	URS0000691595_9606	compared	66	66	2	1	0.780	0.906	0.964
-in_vitro	snoRNA_ENST00000364043.1	snoRNA	URS0000650132_9606	compared	98	98	2	1	0.859	0.929	0.968
-in_vitro	tRNA_His-GTG-1-1	tRNA	URS000044BAE3_9606	compared	63	62	2	1	0.561	0.346	0.387
-in_vitro	snoRNA_ENST00000391007.1	snoRNA	URS0000666DC3_9606	compared	71	70	2	1	0.843	0.833	0.953
-in_vitro	snoRNA_ENST00000364617.1	snoRNA	URS0000725609_9606	compared	64	23	1	1	0.440	0.505	
-in_vitro	tRNA_Leu-TAG-2-1	tRNA	URS0000637E4A_9606	compared	70	64	2	1	0.814	0.870	0.921
-in_vitro	snoRNA_ENST00000411005.1	snoRNA	URS00006E0396_9606	compared	63	63	2	1	0.809	0.782	0.941
-in_vitro	snoRNA_ENST00000459299.1	snoRNA	URS000064F355_9606	compared	84	84	2	1	0.859	0.778	0.992
-in_vitro	tRNA_Leu-TAG-3-1	tRNA	URS000005AEAB_9606	compared	71	64	2	1	0.755	0.754	0.879
-in_vitro	snoRNA_ENST00000386910.1	snoRNA	URS0000467AB5_9606	compared	70	70	2	1	0.787	0.746	0.954
+in_vitro	snoRNA_ENST00000365444.1	snoRNA	URS0000691595_9606	compared	66	66	2	1	0.753	0.898	0.924
+in_vitro	snoRNA_ENST00000364043.1	snoRNA	URS0000650132_9606	compared	98	98	2	1	0.841	0.919	0.943
+in_vitro	tRNA_His-GTG-1-1	tRNA	URS000044BAE3_9606	compared	63	59	2	1	0.623	0.444	0.690
+in_vitro	snoRNA_ENST00000391007.1	snoRNA	URS0000666DC3_9606	compared	71	70	2	1	0.811	0.822	0.972
+in_vitro	snoRNA_ENST00000364617.1	snoRNA	URS0000725609_9606	no profile in our run	64						
+in_vitro	tRNA_Leu-TAG-2-1	tRNA	URS0000637E4A_9606	compared	70	65	2	1	0.816	0.825	0.898
+in_vitro	snoRNA_ENST00000411005.1	snoRNA	URS00006E0396_9606	compared	63	63	2	1	0.815	0.757	0.917
+in_vitro	snoRNA_ENST00000459299.1	snoRNA	URS000064F355_9606	compared	84	84	2	1	0.846	0.756	0.961
+in_vitro	tRNA_Leu-TAG-3-1	tRNA	URS000005AEAB_9606	compared	71	65	2	1	0.767	0.725	0.846
+in_vitro	snoRNA_ENST00000386910.1	snoRNA	URS0000467AB5_9606	compared	70	70	2	1	0.799	0.737	0.935
 in_vitro	tRNA_iMet-CAT-2-1	tRNA		no sequence match	54						
 in_vitro	tRNA_Ala-AGC-13-1	tRNA		no sequence match	45						
-in_vitro	tRNA_Gly-TCC-1-1	tRNA	URS00000AED6F_9606	compared	63	60	2	1	0.752	0.503	0.852
-in_vitro	snRNA_ENST00000362477.1	snRNA	URS0003422613_9606	compared	13	13	2	1			0.884
+in_vitro	tRNA_Gly-TCC-1-1	tRNA	URS00000AED6F_9606	compared	63	61	2	1	0.747	0.513	0.814
+in_vitro	snRNA_ENST00000362477.1	snRNA	URS0003422613_9606	compared	13	13	1	1			
 in_vitro	tRNA_Pro-CGG-2-1	tRNA		no sequence match	58						
-in_vitro	tRNA_Ala-TGC-6-1	tRNA	URS00006C133C_9606	compared	28	24	2	1	0.523	0.110	0.835
+in_vitro	tRNA_Ala-TGC-6-1	tRNA	URS00006C133C_9606	compared	28	26	1	1	0.608	0.442	
 in_vitro	snoRNA_SNORD74_chr1_173867632_173867743_neg	snoRNA		no sequence match	66						
-in_vitro	snoRNA_ENST00000363214.1	snoRNA	URS0000714052_9606	compared	68	68	2	1	0.551	0.303	0.979
+in_vitro	snoRNA_ENST00000363214.1	snoRNA	URS0000714052_9606	compared	68	68	2	1	0.520	0.280	0.967
 in_vitro	tRNA_Ile-AAT-2-1	tRNA		no sequence match	35						
-in_vitro	snRNA_ENST00000611544.1	snRNA	URS00006A3E7F_9606	compared	95	94	2	1	0.747	0.874	0.821
-in_vitro	snoRNA_ENST00000459538.1	snoRNA	URS000068C891_9606	compared	69	69	2	1	0.864	0.840	0.895
-in_vitro	tRNA_Gln-CTG-4-1	tRNA	URS00006365BC_9606	compared	64	60	2	1	0.397	0.908	0.603
+in_vitro	snRNA_ENST00000611544.1	snRNA	URS00006A3E7F_9606	compared	95	92	2	1	0.741	0.871	0.839
+in_vitro	snoRNA_ENST00000459538.1	snoRNA	URS000068C891_9606	compared	69	69	2	1	0.829	0.817	0.859
+in_vitro	tRNA_Gln-CTG-4-1	tRNA	URS00006365BC_9606	compared	64	60	2	1	0.477	0.936	0.614
 in_vitro	tRNA_Pro-TGG-3-1	tRNA		no sequence match	59						
-in_vitro	snoRNA_ENST00000459342.1	snoRNA	URS0000694F71_9606	compared	67	67	2	1	0.806	0.730	0.946
-in_vitro	snoRNA_ENST00000363753.1	snoRNA	URS0000651CAB_9606	compared	65	65	2	1	0.487	0.389	0.994
+in_vitro	snoRNA_ENST00000459342.1	snoRNA	URS0000694F71_9606	compared	67	67	2	1	0.814	0.764	0.916
+in_vitro	snoRNA_ENST00000363753.1	snoRNA	URS0000651CAB_9606	compared	65	65	2	1	0.490	0.382	0.989
 in_vitro	intergenic_chr11_123003600_123003663_po	intergenic		no sequence match	33						
-in_vitro	tRNA_Asp-GTC-1-1	tRNA	URS000013899F_9606	compared	63	61	2	1	0.542	0.391	0.934
-in_vitro	tRNA_Lys-CTT-2-1	tRNA	URS00001AD596_9606	compared	63	59	2	1	0.878	0.717	0.784
-in_vitro	snoRNA_ENST00000391196.1	snoRNA	URS00003D103A_9606	compared	80	80	2	1	0.913	0.719	0.939
-in_vitro	snoRNA_ENST00000458893.1	snoRNA	URS000020C605_9606	compared	61	61	2	1	0.435	0.511	0.954
+in_vitro	tRNA_Asp-GTC-1-1	tRNA	URS000013899F_9606	compared	63	61	2	1	0.565	0.577	0.841
+in_vitro	tRNA_Lys-CTT-2-1	tRNA	URS00001AD596_9606	compared	63	59	2	1	0.813	0.727	0.760
+in_vitro	snoRNA_ENST00000391196.1	snoRNA	URS00003D103A_9606	compared	80	80	2	1	0.904	0.716	0.894
+in_vitro	snoRNA_ENST00000458893.1	snoRNA	URS000020C605_9606	compared	61	60	2	1	0.440	0.561	0.973
 in_vitro	tRNA_Pro-TGG-1-1	tRNA		no sequence match	36						
-in_vitro	snoRNA_ENST00000384512.1	snoRNA	URS00000A3335_9606	compared	78	78	2	1	0.889	0.869	0.951
+in_vitro	snoRNA_ENST00000384512.1	snoRNA	URS00000A3335_9606	compared	78	78	2	1	0.879	0.851	0.919
 in_vitro	tRNA_Ala-AGC-7-1	tRNA		no sequence match	44						
 in_vitro	lncRNAIntron_LOC107986560_chr6_4427982_4428083_po	lncRNAIntron		no sequence match	66						
-in_vitro	snoRNA_ENST00000459475.1	snoRNA	URS00006DE18B_9606	compared	70	70	2	1	0.829	0.858	0.992
-in_vitro	tRNA_Val-AAC-3-1	tRNA	URS0000750232_9606	compared	20	20	2	1	0.519	0.554	0.578
+in_vitro	snoRNA_ENST00000459475.1	snoRNA	URS00006DE18B_9606	compared	70	70	2	1	0.826	0.860	0.939
+in_vitro	tRNA_Val-AAC-3-1	tRNA	URS0000750232_9606	compared	20	20	2	1	0.199	0.201	0.499
 in_vitro	tRNA_Lys-CTT-4-1	tRNA		no sequence match	63						
 in_vitro	miRNA_MI0019116	miRNA	URS000075DAD1_9606	no profile in our run	16						
 in_vitro	tRNA_Thr-TGT-4-1	tRNA		no sequence match	61						
 in_vitro	tRNA_Asn-GTT-3-1	tRNA		no sequence match	43						
-in_vitro	snoRNA_ENST00000384304.1	snoRNA	URS00004BEE5E_9606	compared	69	69	2	1	0.743	0.550	0.990
-in_vitro	snoRNA_ENST00000408587.1	snoRNA	URS0000729A81_9606	compared	73	73	2	1	0.819	0.702	0.933
-in_vitro	snoRNA_ENST00000428514.1	snoRNA	URS00004D7B5D_9606	compared	80	80	2	1	0.727	0.669	0.910
-in_vitro	snoRNA_ENST00000384027.1	snoRNA	URS000034C57A_9606	compared	67	67	2	1	0.751	0.508	0.988
-in_vitro	snoRNA_ENST00000607313.1	snoRNA	URS00004BB247_9606	compared	59	59	2	1	0.749	0.768	0.973
-in_vitro	tRNA_Ala-CGC-4-1	tRNA	URS000038D768_9606	compared	60	56	2	1	0.295	0.007	0.544
-in_vitro	snoRNA_ENST00000581525.1	snoRNA	URS00003941F3_9606	compared	73	73	2	1	0.784	0.824	0.991
-in_vitro	tRNA_Leu-AAG-2-1	tRNA	URS0000120E41_9606	compared	70	66	2	1	0.753	0.788	0.929
-in_vitro	snoRNA_ENST00000458838.1	snoRNA	URS00006826C4_9606	compared	69	69	2	1	0.764	0.766	0.964
-in_vitro	snoRNA_ENST00000363091.1	snoRNA	URS0000634240_9606	compared	76	76	2	1	0.672	0.704	0.938
-in_vitro	tRNA_Val-AAC-2-1	tRNA	URS0000161979_9606	compared	61	59	2	1	0.541	0.544	0.609
+in_vitro	snoRNA_ENST00000384304.1	snoRNA	URS00004BEE5E_9606	compared	69	69	2	1	0.725	0.538	0.976
+in_vitro	snoRNA_ENST00000408587.1	snoRNA	URS0000729A81_9606	compared	73	73	2	1	0.795	0.712	0.907
+in_vitro	snoRNA_ENST00000428514.1	snoRNA	URS00004D7B5D_9606	compared	80	80	2	1	0.728	0.662	0.879
+in_vitro	snoRNA_ENST00000384027.1	snoRNA	URS000034C57A_9606	compared	67	67	2	1	0.745	0.501	0.939
+in_vitro	snoRNA_ENST00000607313.1	snoRNA	URS00004BB247_9606	compared	59	59	2	1	0.728	0.765	0.933
+in_vitro	tRNA_Ala-CGC-4-1	tRNA	URS000038D768_9606	compared	60	43	2	1	0.437	0.159	0.455
+in_vitro	snoRNA_ENST00000581525.1	snoRNA	URS00003941F3_9606	compared	73	73	2	1	0.793	0.727	0.986
+in_vitro	tRNA_Leu-AAG-2-1	tRNA	URS0000120E41_9606	compared	70	67	2	1	0.764	0.780	0.863
+in_vitro	snoRNA_ENST00000458838.1	snoRNA	URS00006826C4_9606	compared	69	69	2	1	0.763	0.772	0.913
+in_vitro	snoRNA_ENST00000363091.1	snoRNA	URS0000634240_9606	compared	76	76	2	1	0.628	0.736	0.872
+in_vitro	tRNA_Val-AAC-2-1	tRNA	URS0000161979_9606	compared	61	59	2	1	0.510	0.606	0.597
 in_vitro	tRNA_Tyr-GTA-chr1-127	tRNA		no sequence match	29						
-in_vitro	tRNA_Pro-TGG-2-1	tRNA	URS000062C4DE_9606	compared	58	44	2	1	0.625	0.800	0.659
-in_vitro	snoRNA_ENST00000364884.1	snoRNA	URS0000632610_9606	compared	61	61	2	1	0.695	0.547	0.987
-in_vitro	Y_RNA_NR_004391.1	Y	URS0000103047_9606	compared	20	0	1	1			
-in_vitro	snoRNA_SNORD169_chr14_69978133_69978191_po	snoRNA	URS0000ABD8CD_9606	compared	51	51	2	1	0.889	0.796	0.913
+in_vitro	tRNA_Pro-TGG-2-1	tRNA	URS000062C4DE_9606	compared	58	38	2	1	0.529	0.294	0.354
+in_vitro	snoRNA_ENST00000364884.1	snoRNA	URS0000632610_9606	compared	61	61	2	1	0.715	0.519	0.948
+in_vitro	Y_RNA_NR_004391.1	Y	URS0000103047_9606	no profile in our run	20						
+in_vitro	snoRNA_SNORD169_chr14_69978133_69978191_po	snoRNA	URS0000ABD8CD_9606	compared	51	50	2	1	0.871	0.787	0.850
 in_vitro	tRNA_Lys-TTT-5-1	tRNA		no sequence match	29						
-in_vitro	snoRNA_ENST00000386745.1	snoRNA	URS000027315D_9606	compared	87	87	2	1	0.847	0.758	0.981
-in_vitro	tRNA_Asp-GTC-3-1	tRNA	URS00006D74B2_9606	compared	51	51	2	1	0.737	0.655	0.963
-in_vitro	snoRNA_ENST00000583861.1	snoRNA	URS000063F175_9606	compared	58	58	2	1	0.726	0.697	0.986
+in_vitro	snoRNA_ENST00000386745.1	snoRNA	URS000027315D_9606	compared	87	87	2	1	0.839	0.743	0.960
+in_vitro	tRNA_Asp-GTC-3-1	tRNA	URS00006D74B2_9606	compared	51	51	2	1	0.743	0.598	0.949
+in_vitro	snoRNA_ENST00000583861.1	snoRNA	URS000063F175_9606	compared	58	58	2	1	0.724	0.681	0.969
 in_vitro	tRNA_Ala-AGC-11-1	tRNA		no sequence match	46						
 in_vitro	tRNA_Ser-ACT-1-1	tRNA		no sequence match	68						
-in_vitro	snoRNA_ENST00000365633.1	snoRNA	URS00006283BD_9606	compared	65	65	2	1	0.802	0.580	0.989
-in_vitro	snoRNA_ENST00000365012.1	snoRNA	URS000070F968_9606	compared	34	34	1	1	0.440	0.603	
-in_vitro	snoRNA_ENST00000365161.1	snoRNA	URS000067EB9D_9606	compared	64	64	2	1	0.775	0.705	0.991
-in_vitro	tRNA_Cys-GCA-4-1	tRNA	URS000014D40F_9606	compared	25	23	2	1	0.329	0.021	0.795
+in_vitro	snoRNA_ENST00000365633.1	snoRNA	URS00006283BD_9606	compared	65	65	2	1	0.801	0.559	0.953
+in_vitro	snoRNA_ENST00000365012.1	snoRNA	URS000070F968_9606	no profile in our run	34						
+in_vitro	snoRNA_ENST00000365161.1	snoRNA	URS000067EB9D_9606	compared	64	64	2	1	0.792	0.721	0.977
+in_vitro	tRNA_Cys-GCA-4-1	tRNA	URS000014D40F_9606	compared	25	20	2	1	0.379	0.130	0.458
 in_vitro	tRNA_Ile-AAT-7-1	tRNA		no sequence match	36						
 in_vitro	tRNA_Gln-CTG-3-1	tRNA		no sequence match	64						
-in_vitro	tRNA_Pro-AGG-2-1	tRNA	URS00005DB87D_9606	compared	61	59	2	1	0.681	0.641	0.828
+in_vitro	tRNA_Pro-AGG-2-1	tRNA	URS00005DB87D_9606	compared	61	59	2	1	0.694	0.644	0.787
 in_vitro	snoRNA_ENST00000584923.1	snoRNA		no sequence match	17						
-in_vitro	tRNA_Glu-TTC-1-1	tRNA	URS0000639DBE_9606	compared	48	46	2	1	0.396	0.193	0.419
-in_vitro	snoRNA_ENST00000364849.1	snoRNA	URS000062C5D9_9606	compared	80	80	2	1	0.724	0.659	0.984
-in_vitro	snoRNA_ENST00000386747.1	snoRNA	URS000054DD16_9606	compared	88	88	2	1	0.794	0.926	0.986
+in_vitro	tRNA_Glu-TTC-1-1	tRNA	URS0000639DBE_9606	compared	48	45	2	1	0.435	0.173	0.502
+in_vitro	snoRNA_ENST00000364849.1	snoRNA	URS000062C5D9_9606	compared	80	79	2	1	0.714	0.647	0.975
+in_vitro	snoRNA_ENST00000386747.1	snoRNA	URS000054DD16_9606	compared	88	88	2	1	0.790	0.930	0.977
 in_vitro	rRNA_18S	rRNA		no sequence match	442						
-in_vitro	snoRNA_ENST00000459083.1	snoRNA	URS0000692106_9606	compared	66	66	2	1	0.789	0.724	0.989
+in_vitro	snoRNA_ENST00000459083.1	snoRNA	URS0000692106_9606	compared	66	64	2	1	0.786	0.699	0.964
 in_vitro	tRNA_Glu-TTC-4-1	tRNA		no sequence match	61						
 in_vitro	snoRNA_SNORD75_chr1_173866805_173866938_neg	snoRNA		no sequence match	60						
-in_vitro	tRNA_iMet-CAT-1-1	tRNA	URS000030BAD5_9606	compared	63	62	2	1	0.700	0.843	0.858
-in_vitro	snoRNA_ENST00000363315.1	snoRNA	URS0000686085_9606	compared	72	72	2	1	0.841	0.801	0.989
+in_vitro	tRNA_iMet-CAT-1-1	tRNA	URS000030BAD5_9606	compared	63	62	2	1	0.696	0.825	0.868
+in_vitro	snoRNA_ENST00000363315.1	snoRNA	URS0000686085_9606	compared	72	72	2	1	0.847	0.797	0.971
 in_vitro	tRNA_Ile-AAT-6-1	tRNA		no sequence match	20						
-in_vitro	tRNA_Gly-CCC-4-1	tRNA	URS00006B479B_9606	compared	61	61	2	1	0.754	0.701	0.894
-in_vitro	snoRNA_ENST00000363961.1	snoRNA	URS0000687979_9606	compared	66	66	2	1	0.660	0.514	0.932
-in_vitro	snoRNA_ENST00000391079.1	snoRNA	URS00006B6C71_9606	compared	67	67	2	1	0.718	0.729	0.987
-in_vitro	snoRNA_ENST00000391145.1	snoRNA	URS00006BB86E_9606	compared	83	83	2	1	0.748	0.825	0.865
+in_vitro	tRNA_Gly-CCC-4-1	tRNA	URS00006B479B_9606	compared	61	61	2	1	0.745	0.693	0.936
+in_vitro	snoRNA_ENST00000363961.1	snoRNA	URS0000687979_9606	compared	66	66	2	1	0.605	0.498	0.831
+in_vitro	snoRNA_ENST00000391079.1	snoRNA	URS00006B6C71_9606	compared	67	67	2	1	0.682	0.708	0.967
+in_vitro	snoRNA_ENST00000391145.1	snoRNA	URS00006BB86E_9606	compared	83	82	2	1	0.726	0.821	0.802
 in_vitro	intergenic_chr11_10509189_10509254_neg	intergenic		no sequence match	45						
-in_vitro	snoRNA_ENST00000365659.1	snoRNA	URS000072BDC5_9606	compared	66	66	2	1	0.724	0.803	0.968
+in_vitro	snoRNA_ENST00000365659.1	snoRNA	URS000072BDC5_9606	compared	66	66	2	1	0.699	0.821	0.952
 in_vitro	tRNA_Gln-CTG-2-1	tRNA		no sequence match	63						
-in_vitro	snoRNA_ENST00000585078.1	snoRNA	URS0000706C1B_9606	compared	79	79	2	1	0.739	0.417	0.901
-in_vitro	tRNA_Gln-CTG-1-1	tRNA	URS0000415026_9606	compared	64	62	2	1	0.610	0.870	0.561
-in_vitro	snoRNA_ENST00000364722.1	snoRNA	URS0000716A37_9606	compared	27	27	2	1	0.718	0.718	0.851
-in_vitro	tRNA_Val-CAC-3-1	tRNA	URS00002B4CE5_9606	compared	50	47	2	1	0.617	0.686	0.672
+in_vitro	snoRNA_ENST00000585078.1	snoRNA	URS0000706C1B_9606	compared	79	79	1	1	0.702	0.441	
+in_vitro	tRNA_Gln-CTG-1-1	tRNA	URS0000415026_9606	compared	64	62	2	1	0.609	0.746	0.724
+in_vitro	snoRNA_ENST00000364722.1	snoRNA	URS0000716A37_9606	compared	27	24	2	1	0.594	0.610	0.845
+in_vitro	tRNA_Val-CAC-3-1	tRNA	URS00002B4CE5_9606	compared	50	46	2	1	0.698	0.771	0.731
 in_vitro	tRNA_Val-CAC-1-1	tRNA		no sequence match	64						
-in_vitro	tRNA_Gln-TTG-1-1	tRNA	URS000035EE7E_9606	compared	64	62	2	1	0.573	0.506	0.537
-in_vitro	tRNA_Met-CAT-2-1	tRNA	URS00006E998F_9606	compared	31	31	2	1	0.234	0.264	0.461
-in_vitro	tRNA_Ala-TGC-5-1	tRNA	URS000064B6FC_9606	compared	62	60	2	1	0.449	0.185	0.452
-in_vitro	tRNA_Arg-CCG-1-1	tRNA	URS00001D909A_9606	compared	63	60	2	1	0.580	0.667	0.646
+in_vitro	tRNA_Gln-TTG-1-1	tRNA	URS000035EE7E_9606	compared	64	61	2	1	0.476	0.505	0.536
+in_vitro	tRNA_Met-CAT-2-1	tRNA	URS00006E998F_9606	compared	31	31	2	1	0.510	0.470	0.644
+in_vitro	tRNA_Ala-TGC-5-1	tRNA	URS000064B6FC_9606	compared	62	46	2	1	0.573	0.178	0.417
+in_vitro	tRNA_Arg-CCG-1-1	tRNA	URS00001D909A_9606	compared	63	55	2	1	0.545	0.697	0.670
 in_vitro	chrM	chrM		no sequence match	3018						
-in_vitro	snRNA_ENST00000383975.1	snRNA	URS000070FCA1_9606	compared	27	24	2	1	0.200	0.148	0.368
-in_vitro	tRNA_rna51710	tRNA	URS0000747665_9606	compared	69	68	2	1	0.849	0.843	0.828
+in_vitro	snRNA_ENST00000383975.1	snRNA	URS000070FCA1_9606	no profile in our run	27						
+in_vitro	tRNA_rna51710	tRNA	URS0000747665_9606	compared	69	68	2	1	0.831	0.824	0.808
 in_vitro	tRNA_Ser-GCT-3-1	tRNA		no sequence match	68						
 in_vitro	miRNA_MI0000263	miRNA	URS00002C5007_9606	no profile in our run	23						
-in_vitro	snoRNA_ENST00000459577.1	snoRNA	URS000062A15C_9606	compared	80	80	2	1	0.795	0.832	0.774
-in_vitro	snoRNA_ENST00000384693.1	snoRNA	URS00004E0FA9_9606	compared	64	64	2	1	0.841	0.802	0.989
-in_vitro	rRNA_5.8S	rRNA	URS0000ABD879_9606	compared	151	151	2	2	0.833	0.859	0.989
+in_vitro	snoRNA_ENST00000459577.1	snoRNA	URS000062A15C_9606	compared	80	78	1	1	0.764	0.818	
+in_vitro	snoRNA_ENST00000384693.1	snoRNA	URS00004E0FA9_9606	compared	64	64	2	1	0.854	0.820	0.965
+in_vitro	rRNA_5.8S	rRNA	URS0000ABD879_9606	compared	151	151	2	2	0.819	0.843	0.984
 in_vitro	snoRNA_ENST00000577988.2	snoRNA		no sequence match	11						
-in_vitro	tRNA_Met-CAT-3-1	tRNA	URS000025E031_9606	compared	59	59	2	1	0.773	0.912	0.611
-in_vitro	snoRNA_ENST00000365172.1	snoRNA	URS0000660E95_9606	compared	66	66	2	1	0.875	0.762	0.994
+in_vitro	tRNA_Met-CAT-3-1	tRNA	URS000025E031_9606	compared	59	43	2	1	0.761	0.807	0.661
+in_vitro	snoRNA_ENST00000365172.1	snoRNA	URS0000660E95_9606	compared	66	66	2	1	0.868	0.756	0.985
 in_vitro	tRNA_Gln-TTG-3-1	tRNA		no sequence match	64						
-in_vitro	snoRNA_ENST00000410433.1	snoRNA	URS0000643FAE_9606	compared	78	78	2	1	0.725	0.599	0.977
-in_vitro	tRNA_Val-TAC-3-1	tRNA	URS000064D54F_9606	compared	16	16	2	1			0.810
-in_vitro	snoRNA_ENST00000606526.1	snoRNA	URS00006F7FE3_9606	compared	83	83	2	1	0.610	0.550	0.983
-in_vitro	tRNA_Arg-CCT-4-1	tRNA	URS00003A4B65_9606	compared	64	61	2	1	0.687	0.817	0.758
-in_vitro	snoRNA_ENST00000383893.1	snoRNA	URS0000668E0B_9606	compared	73	73	2	1	0.837	0.797	0.858
-in_vitro	tRNA_Val-CAC-2-1	tRNA	URS000009DDCA_9606	compared	39	38	2	1	0.679	0.735	0.710
-in_vitro	snoRNA_ENST00000384262.1	snoRNA	URS00005BBB0D_9606	compared	61	61	2	1	0.655	0.647	0.995
-in_vitro	RNase_P_RNAExon_RPPH1_chr14_20343068_20343411_neg	RNase	URS000013F331_9606	compared	59	59	2	1	0.814	0.881	0.893
-in_vitro	tRNA_Ala-CGC-2-1	tRNA	URS00005B30A9_9606	compared	61	58	2	1	0.435	0.230	0.599
-in_vitro	snoRNA_ENST00000364915.1	snoRNA	URS00002F13BD_9606	compared	70	70	2	1	0.690	0.748	0.986
-in_vitro	snoRNA_ENST00000362761.1	snoRNA	URS00006F4F8C_9606	compared	79	79	2	1	0.835	0.796	0.977
+in_vitro	snoRNA_ENST00000410433.1	snoRNA	URS0000643FAE_9606	compared	78	78	2	1	0.696	0.613	0.948
+in_vitro	tRNA_Val-TAC-3-1	tRNA	URS000064D54F_9606	compared	16	0	2	1			
+in_vitro	snoRNA_ENST00000606526.1	snoRNA	URS00006F7FE3_9606	compared	83	83	2	1	0.602	0.557	0.970
+in_vitro	tRNA_Arg-CCT-4-1	tRNA	URS00003A4B65_9606	compared	64	54	2	1	0.721	0.822	0.783
+in_vitro	snoRNA_ENST00000383893.1	snoRNA	URS0000668E0B_9606	compared	73	72	1	1	0.808	0.742	
+in_vitro	tRNA_Val-CAC-2-1	tRNA	URS000009DDCA_9606	compared	39	37	2	1	0.598	0.665	0.742
+in_vitro	snoRNA_ENST00000384262.1	snoRNA	URS00005BBB0D_9606	compared	61	61	2	1	0.673	0.669	0.985
+in_vitro	RNase_P_RNAExon_RPPH1_chr14_20343068_20343411_neg	RNase	URS000013F331_9606	compared	59	58	2	1	0.812	0.888	0.884
+in_vitro	tRNA_Ala-CGC-2-1	tRNA	URS00005B30A9_9606	compared	61	58	2	1	0.475	0.231	0.546
+in_vitro	snoRNA_ENST00000364915.1	snoRNA	URS00002F13BD_9606	compared	70	70	2	1	0.676	0.728	0.972
+in_vitro	snoRNA_ENST00000362761.1	snoRNA	URS00006F4F8C_9606	compared	79	79	2	1	0.825	0.791	0.954
 in_vitro	miRNA_MI0006444	miRNA	URS000075BD54_9606	no profile in our run	23						
 in_vitro	intergenic_chr1_630685_630750_po	intergenic		no sequence match	56						
-in_vitro	tRNA_Glu-TTC-5-1	tRNA	URS000062D4E8_9606	compared	65	64	2	1	0.791	0.784	0.904
-in_vitro	snoRNA_ENST00000363660.1	snoRNA	URS00006561BE_9606	compared	77	77	2	1	0.779	0.926	0.937
-in_vitro	tRNA_Glu-CTC-1-1	tRNA	URS00004F0321_9606	compared	63	61	2	1	0.656	0.826	0.722
+in_vitro	tRNA_Glu-TTC-5-1	tRNA	URS000062D4E8_9606	compared	65	64	2	1	0.809	0.788	0.886
+in_vitro	snoRNA_ENST00000363660.1	snoRNA	URS00006561BE_9606	compared	77	77	2	1	0.764	0.918	0.899
+in_vitro	tRNA_Glu-CTC-1-1	tRNA	URS00004F0321_9606	compared	63	61	2	1	0.659	0.837	0.704
 in_vitro	tRNA_Asp-GTC-2-1	tRNA		no sequence match	63						
 in_vitro	tRNA_Val-CAC-4-1	tRNA		no sequence match	64						
-in_vitro	snoRNA_ENST00000625943.1	snoRNA	URS000040478E_9606	compared	63	63	2	1	0.722	0.735	0.988
-in_vitro	tRNA_Phe-GAA-1-1	tRNA	URS000029CCC5_9606	compared	63	60	2	1	0.636	0.396	0.791
-in_vitro	snoRNA_ENST00000391150.1	snoRNA	URS00006292A1_9606	compared	67	67	2	1	0.755	0.785	0.937
-in_vitro	snoRNA_ENST00000391002.1	snoRNA	URS00006B5455_9606	compared	80	80	2	1	0.816	0.631	0.986
-in_vitro	snRNA_ENST00000613956.1	snRNA	URS0000A90D33_9606	compared	95	95	2	1	0.775	0.876	0.843
+in_vitro	snoRNA_ENST00000625943.1	snoRNA	URS000040478E_9606	compared	63	63	2	1	0.724	0.677	0.988
+in_vitro	tRNA_Phe-GAA-1-1	tRNA	URS000029CCC5_9606	compared	63	60	2	1	0.664	0.417	0.800
+in_vitro	snoRNA_ENST00000391150.1	snoRNA	URS00006292A1_9606	compared	67	64	2	1	0.748	0.783	0.918
+in_vitro	snoRNA_ENST00000391002.1	snoRNA	URS00006B5455_9606	compared	80	79	2	1	0.801	0.607	0.960
+in_vitro	snRNA_ENST00000613956.1	snRNA	URS0000A90D33_9606	compared	95	94	2	1	0.804	0.883	0.810
 in_vitro	miRNA_MI0000734	miRNA	URS00000600E6_9606	no profile in our run	22						
-in_vitro	snoRNA_ENST00000408314.1	snoRNA	URS00006DA236_9606	compared	85	85	2	1	0.845	0.769	0.967
+in_vitro	snoRNA_ENST00000408314.1	snoRNA	URS00006DA236_9606	compared	85	85	2	1	0.833	0.731	0.948

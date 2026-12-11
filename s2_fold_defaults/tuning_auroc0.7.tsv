@@ -1,0 +1,16 @@
+dataset	chemistry	organism	structures	mfmi_default	mfmi_heldout	mfmi_insample	change_heldout	change_insample
+rnastruct00035	DMS	Saccharomyces cerevisiae	3	0.8033	0.7960	0.8200	-0.0073	0.0167
+rnastruct00063	DMS	Homo sapiens	6	0.7493	0.7488	0.7985	-0.0005	0.0492
+rnastruct00085	DMS	Escherichia coli	5	0.8558	0.8494	0.8810	-0.0064	0.0252
+rnastruct00139	DMS	Escherichia coli	6	0.7993	0.7339	0.8463	-0.0654	0.0470
+rnastruct00025	NAI	SARS-CoV-2	3	0.9100	0.8347	0.9100	-0.0753	0.0000
+rnastruct00046	NAI	Dengue virus	4	0.9640	0.9640	0.9640	0.0000	0.0000
+rnastruct00047	NAI	Dengue virus	5	0.9294	0.9040	0.9558	-0.0254	0.0264
+rnastruct00048	NAI	Dengue virus	4	0.8815	0.9570	0.9692	0.0755	0.0877
+rnastruct00049	NAI	Dengue virus	4	0.8758	0.8822	0.9673	0.0065	0.0915
+rnastruct00072	NAI	SARS-CoV-2	3	0.8510	0.8860	0.8860	0.0350	0.0350
+rnastruct00136	NAI	West Nile virus	5	0.7292	0.8011	0.8339	0.0719	0.1046
+rnastruct00113	2A3	Dengue virus	3	0.9614	0.9614	0.9700	0.0000	0.0086
+rnastruct00114	2A3	Dengue virus	3	0.9637	0.9180	0.9637	-0.0457	0.0000
+rnastruct00116	2A3	Dengue virus	3	0.8513	0.8513	0.9647	0.0000	0.1133
+rnastruct00040	NAI-N3	Homo sapiens	3	0.8478	0.7558	0.8942	-0.0920	0.0465

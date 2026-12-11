@@ -351,14 +351,14 @@ def panel_a(ax, un):
     n = len(STUDIES)
     ax.axis("off")
     ax.set_xlim(0, 1)
-    ax.set_ylim(-n - 0.2, 1.6)
+    ax.set_ylim(-n - 0.2, 1.15)
     xs = [0.03] * 5
     cols = [[] for _ in xs]  # text pieces per cell, placed once their widths are known
     for j, c in enumerate(["datasets", "organism", "probe", "context", "published\nanalysis"]):
-        cols[j].append([ax.text(0, 1.4, c, fontweight="bold", va="center", color=INK, fontsize=FS_A, linespacing=1.0)])
+        cols[j].append([ax.text(0, 0.95, c, fontweight="bold", va="center", color=INK, fontsize=FS_A, linespacing=1.0)])
     x0, x1 = 0.825, 0.995
     pos = lambda v: x0 + (v + 0.1) / 1.1 * (x1 - x0)
-    ax.text((x0 + x1) / 2, 1.4, "Spearman ρ,\nours vs published", fontweight="bold", va="center", ha="center", color=INK, fontsize=FS_A, linespacing=1.0)
+    ax.text((x0 + x1) / 2, 0.95, "Spearman ρ,\nours vs published", fontweight="bold", va="center", ha="center", color=INK, fontsize=FS_A, linespacing=1.0)
     for v in (0, 0.25, 0.5, 0.75, 1):  # axis runs from -0.1: miRNAs in vitro (00040) fall below 0
         ax.plot([pos(v)] * 2, [-n + 0.3, 0.55], color=GRID, lw=0.5, zorder=0)
         ax.text(pos(v), -n - 0.1, f"{v:g}", ha="center", va="top", fontsize=5.2, color=MUTED)
@@ -544,11 +544,15 @@ def scaled(prof, idx):
     return np.clip(v / np.nanpercentile(v, 95), 0, 1)
 
 
+COL_LABELS = []
+
+
 def draw_structure(ax, v, pts, idx, cmap, vmin, title, color):
     from matplotlib.collections import LineCollection
     seg = [(pts[j], pts[j + 1]) for j in range(len(idx) - 1) if idx[j + 1] == idx[j] + 1]
     ax.add_collection(LineCollection(seg, colors=GRID, linewidths=0.5, zorder=1))
-    size = 3.2 * (1500 / len(idx)) ** 0.6
+    # dot size grows for shorter RNAs, capped so small structures like 5S rRNA do not look bloated
+    size = min(3.2 * (1500 / len(idx)) ** 0.6, 6)
     nod = np.isnan(v)
     ax.scatter(pts[nod, 0], pts[nod, 1], s=size * 0.3, color="#c9c8c3", lw=0, zorder=2)
     sc = ax.scatter(pts[~nod, 0], pts[~nod, 1], s=size, c=v[~nod], cmap=cmap, vmin=vmin, vmax=1, lw=0, zorder=3)
@@ -556,7 +560,7 @@ def draw_structure(ax, v, pts, idx, cmap, vmin, title, color):
     ax.set_anchor("N")
     ax.axis("off")
     ax.margins(0.03)
-    ax.set_title(title, fontsize=6.5, color=color, fontweight="bold", pad=1)
+    COL_LABELS.append((ax, title, color))
     return sc
 
 
@@ -574,9 +578,9 @@ def panel_structures(rows_ax, data):
         draw_structure(ax_p, sp, pts, idx, seq_cmap, 0, "published", MUTED)
         dc = draw_structure(ax_d, so - sp, pts, idx, div_cmap, -1, "difference", INK)
         box = ax_p.get_subplotspec().get_position(ax_p.figure)
-        x = (box.x0 + box.x1) / 2
-        ax_p.figure.text(x, box.y1 + 0.03, f"{ds}  {label}", ha="center", fontsize=7, color=INK, fontweight="bold")
-        ax_p.figure.text(x, box.y1 + 0.016, f"{chem} · ρ = {rho:.2f} · AUROC {ao:.2f} ours, {ap:.2f} published", ha="center", fontsize=6, color=MUTED)
+        x = TITLE_X
+        ax_p.figure.text(x, box.y1 + 0.32 / ax_p.figure.get_figheight(), f"{ds}  {label}", ha="left", fontsize=7, color=INK, fontweight="bold")
+        ax_p.figure.text(x, box.y1 + 0.17 / ax_p.figure.get_figheight(), f"{chem} · ρ = {rho:.2f} · AUROC {ao:.2f} ours, {ap:.2f} published", ha="left", fontsize=6, color=MUTED)
     return sc, dc
 
 
@@ -625,41 +629,54 @@ for x in COV_MISSING:
     print("   missing", *x)
 un = units()
 ec = ecoli_16s()
-A_IN, B_IN, D_IN, SP1, SP2 = len(STUDIES) * 0.165 + 0.75, 3.0, 4.0, 0.55, 1.0
-H = A_IN + SP1 + B_IN + SP2 + D_IN + 1.45
+A_IN, B_IN, D_IN, SP1, SP2 = len(STUDIES) * 0.165 + 0.65, 1.85, 2.8, 0.35, 0.95
+H = A_IN + SP1 + B_IN + SP2 + D_IN + 0.85
 fig = plt.figure(figsize=(7.1, H))
-gs = fig.add_gridspec(5, 1, height_ratios=[A_IN, SP1, B_IN, SP2, D_IN], hspace=0, top=1 - 0.25 / H, bottom=1.2 / H, left=0.02, right=0.99)
+gs = fig.add_gridspec(5, 1, height_ratios=[A_IN, SP1, B_IN, SP2, D_IN], hspace=0, top=1 - 0.25 / H, bottom=0.6 / H, left=0.02, right=0.99)
 # a: the table with its agreement strip, and the AUROC scatter on its right
 ag = gs[0].subgridspec(2, 2, width_ratios=[3.2, 1], height_ratios=[1, 0.62], wspace=0.14, hspace=0)
 axes = {"a": fig.add_subplot(ag[:, 0]), "c": fig.add_subplot(ag[0, 1])}
-bg = gs[2].subgridspec(2, 1, hspace=0.75)
+bg = gs[2].subgridspec(2, 1, hspace=0.85)
 axes["b"], axes["b2"] = fig.add_subplot(bg[0]), fig.add_subplot(bg[1])
+# tracks narrower than the page, left-aligned, so 300 nt are not stretched
+for k in ("b", "b2"):
+    pb = axes[k].get_position()
+    axes[k].set_position([pb.x0, pb.y0, pb.width * 0.86, pb.height])
 # c: 5S rRNA row shorter than the 18S rRNA row
-cg = gs[4].subgridspec(2, 3, wspace=0.04, hspace=0.32, height_ratios=[0.6, 1])
+cg = gs[4].subgridspec(2, 3, wspace=0.04, hspace=0.43, height_ratios=[0.6, 1])
 rows_ax = [tuple(fig.add_subplot(cg[r, c]) for c in range(3)) for r in (0, 1)]
 axes["d"] = rows_ax[0][0]
+pa = axes["a"].get_position()
+axes["a"].set_position([pa.x0 - 0.025, pa.y0, pa.width, pa.height])
 panel_a(axes["a"], un)
 panel_b([axes["b"], axes["b2"]], ec)
+fig.canvas.draw()
+TITLE_X = axes["b"].get_position().x0
 sc, dc = panel_structures(rows_ax, data)
 fy = lambda inches: inches / H
 for (x0, mapp, ticks, labels) in ((0.16, sc, [0, 1], ["low", "high (95th percentile)"]),
                                   (0.58, dc, [-1, 0, 1], ["published higher", "equal", "ours higher"])):
-    cax = fig.add_axes([x0, fy(0.75), 0.28, fy(0.05)])
+    cax = fig.add_axes([x0, fy(0.22), 0.28, fy(0.05)])
     cb = fig.colorbar(mapp, cax=cax, orientation="horizontal")
     cb.set_ticks(ticks, labels=labels)
     cb.outline.set_visible(False)
     cb.ax.tick_params(length=0, labelsize=6, pad=2)
-fig.text(0.30, fy(0.88), "reactivity (scaled)", ha="center", fontsize=6, color=INK)
-fig.text(0.72, fy(0.88), "difference, ours − published", ha="center", fontsize=6, color=INK)
-fig.text(0.52, fy(0.45), "grey dots: positions without a value (G/U for DMS)", ha="center", fontsize=6, color=MUTED)
+fig.text(0.30, fy(0.35), "reactivity (scaled)", ha="center", fontsize=6, color=INK)
+fig.text(0.72, fy(0.35), "difference, ours − published", ha="center", fontsize=6, color=INK)
 panel_scatter(axes["c"], data)
 # panel letters share the figure's left edge: a (table and AUROC scatter), b (tracks), c (structures)
 fig.canvas.draw()
 inv = fig.transFigure.inverted()
+# column labels: one x per column (the leftmost drawing's edge), just above each drawing
+for c in range(3):
+    xc = min(rows_ax[r][c].get_position().x0 for r in range(2))
+    for ax_s, title, color in COL_LABELS:
+        if any(ax_s is rows_ax[r][c] for r in range(2)):
+            fig.text(xc, ax_s.get_position().y1 + 0.02 / H, title, ha="left", va="bottom", fontsize=6.5, color=color, fontweight="bold")
 for k, a in (("a", "a"), ("b", "b"), ("c", "d")):
     y = (axes[a].title.get_window_extent() if axes[a].get_title(loc="left") else axes[a].get_window_extent()).transformed(inv).y1
     if a == "d":
-        y = axes[a].get_window_extent().transformed(inv).y1 + 0.035
+        y = axes[a].get_window_extent().transformed(inv).y1 + 0.32 / H
     fig.text(0.0, y + 0.003, k, fontsize=9, fontweight="bold", va="bottom", ha="left")
 for ext in ("pdf", "png"):
     fig.savefig(os.path.join(HERE, f"agreement.{ext}"), dpi=300, bbox_inches="tight")
