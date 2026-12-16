@@ -17,7 +17,7 @@ REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 PIPE_RES = os.path.join(REPO, "shared/data/release28")
 REFS = os.path.join(REPO, "shared/data/references")
 PIPE, RF, SM, INK, MUTED, GRID = "#2a78d6", "#eb6834", "#1baf7a", "#0b0b0b", "#6f6e69", "#e4e3df"
-TOOLS = [("pipeline", "this pipeline", PIPE, "o"), ("rnaframework", "RNA Framework", RF, "s"), ("shapemapper", "ShapeMapper 2", SM, "D")]
+TOOLS = [("pipeline", "nf-core/rnastructurome", PIPE, "o"), ("rnaframework", "RNA Framework", RF, "s"), ("shapemapper", "ShapeMapper 2", SM, "D")]
 plt.rcParams.update({"font.family": "Arial", "font.size": 7, "axes.labelsize": 7, "axes.titlesize": 8,
                      "xtick.labelsize": 6.5, "ytick.labelsize": 6.5, "axes.edgecolor": MUTED, "axes.labelcolor": INK,
                      "xtick.color": MUTED, "ytick.color": MUTED, "axes.linewidth": 0.6, "pdf.fonttype": 42})
@@ -115,7 +115,7 @@ def scatter(ax, other, label, color):
     ax.set_ylim(*lims)
     ax.set_aspect("equal")
     ax.set_xlabel(f"AUROC, {label}")
-    ax.set_ylabel("AUROC, this pipeline")
+    ax.set_ylabel("AUROC, nf-core/rnastructurome")
     ax.set_title(f"vs {label}", loc="left", fontsize=7, color=INK)
     ax.grid(color=GRID, lw=0.5)
     ax.set_axisbelow(True)

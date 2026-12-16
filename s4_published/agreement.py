@@ -452,7 +452,7 @@ def track(ax, om, pm, unp, s0, xlabel, title, pub_label, first):
         ax.spines[sp].set_visible(False)
     r = spearman(om[lo:hi], pm[lo:hi], 15)[0]
     ax.set_title(title + f"; ρ = {r:.2f}", loc="left", fontsize=7, color=INK)
-    ax.text(lo, 2.0, "this pipeline", color=OURS, va="top", fontweight="bold")
+    ax.text(lo, 2.0, "nf-core/rnastructurome", color=OURS, va="top", fontweight="bold")
     ax.text(lo, -2.0, pub_label, color=MUTED, va="bottom", fontweight="bold")
     return lo, hi
 
@@ -574,7 +574,7 @@ def panel_structures(rows_ax, data):
         idx = np.array(sorted(i for i in xy if 0 <= i < len(om)))
         pts = np.array([xy[i] for i in idx])
         so, sp = scaled(om, idx), scaled(pm, idx)
-        sc = draw_structure(ax_o, so, pts, idx, seq_cmap, 0, "this pipeline", OURS)
+        sc = draw_structure(ax_o, so, pts, idx, seq_cmap, 0, "nf-core/rnastructurome", OURS)
         draw_structure(ax_p, sp, pts, idx, seq_cmap, 0, "published", MUTED)
         dc = draw_structure(ax_d, so - sp, pts, idx, div_cmap, -1, "difference", INK)
         box = ax_p.get_subplotspec().get_position(ax_p.figure)
@@ -601,7 +601,7 @@ def panel_scatter(ax, data):
     ax.set_yticks([0.5, 0.6, 0.7, 0.8, 0.9])
     ax.set_aspect("equal")
     ax.set_xlabel("AUROC, published profile")
-    ax.set_ylabel("AUROC, this pipeline")
+    ax.set_ylabel("AUROC, nf-core/rnastructurome")
     ax.grid(color=GRID, lw=0.5)
     ax.set_axisbelow(True)
     for sp in ("top", "right"):
