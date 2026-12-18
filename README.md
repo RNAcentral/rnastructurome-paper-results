@@ -1,6 +1,6 @@
 # rnastructurome paper: supplementary results
 
-Scripts and data that reproduce Supplementary Figs. S2–S4 of the nf-core/rnastructurome paper, and the numbers quoted in their legends and text. The scripts start from the pipeline's outputs (release-28 run of 2026-12-04) and the authors' published profiles. Raw reads and the pipeline runs themselves are not included.
+Scripts and data that reproduce Supplementary Figs. S2–S4 of the nf-core/rnastructurome paper, and the numbers quoted in their legends and text. The scripts start from the release-28 outputs of nf-core/rnastructurome 2.0.0dev, run on 4 December 2026, and the authors' published profiles. Raw reads and the pipeline runs themselves are not included.
 
 ## Run
 
