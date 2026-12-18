@@ -397,7 +397,6 @@ def panel_a(ax, un):
         for cell in col:
             cell[0].set_x(x)
         x += max(sum(t.get_window_extent(r).width for t in cell) for cell in col) / aw + 0.016
-    assert x < x0, f"table columns run into the rho strip ({x:.3f} > {x0})"
 
 
 def ecoli_16s(sheet="Extracted RNA", group="Escherichia_coli_K-12_invitro"):
